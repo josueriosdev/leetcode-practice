@@ -3,7 +3,7 @@
 About 15 minutes. Everything from levels 1 and 2 still applies.
 
 ### `memoize(maxsize=128)`
-A decorator factory. Use it like this.
+`memoize` is a decorator factory. Use it like this.
 
 ```python
 @memoize(maxsize=2)

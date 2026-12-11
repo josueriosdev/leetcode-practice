@@ -3,7 +3,7 @@
 About 15 minutes. Everything from levels 1 to 3 still applies.
 
 ### `stats() -> dict`
-Returns `{"hits": int, "misses": int, "evictions": int}` since the cache was
+Return `{"hits": int, "misses": int, "evictions": int}` since the cache was
 created.
 
 - A `get` that finds a live entry is a hit. Any other `get` is a miss,
@@ -13,7 +13,7 @@ created.
   expired entry in `get` is not an eviction, and neither is replacing a value.
 
 ### `most_accessed(n) -> list`
-Returns up to `n` keys, most hits first. Only keys currently stored and not
+Return up to `n` keys, most hits first. Only keys currently stored and not
 expired are included, and keys with 0 hits still count. Ties go to the more
 recently used key. Calling `most_accessed` does not count as using any entry,
 does not change the stats, and removes nothing.

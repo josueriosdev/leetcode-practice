@@ -12,10 +12,10 @@ every deeper frame have ended, even if a function with the same name shows up
 again at that depth or deeper.
 
 ### `to_events(samples, finish=None) -> list[tuple[str, float, str]]`
-Same as level 1, with one new argument. If `finish` is a number, every frame
-still running after the last sample ends at `finish`, innermost first. If it
-is `None`, nothing extra ends, as before. `finish` is never smaller than the
-last sample's timestamp.
+It works as in level 1, with one new argument. If `finish` is a number, every
+frame still running after the last sample ends at `finish`, innermost first.
+If it is `None`, nothing extra ends, as before. `finish` is never smaller than
+the last sample's timestamp.
 
 Two identical samples in a row produce no events between them.
 

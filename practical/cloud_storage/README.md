@@ -26,35 +26,22 @@ There are no timestamps in this one. Every call happens right away.
 ## Helpful to know
 
 - Python tools that help here are `dict`, `sorted(..., key=...)`, `str.startswith`,
-  `heapq.nsmallest`, `copy` and `dataclasses.dataclass`.
+  `copy` and `dataclasses.dataclass`.
 - File names are unique across the whole service, not per user.
 - Later levels care about who owns a file. Ask yourself early what you would
-  need to answer "how much space is this user using?" cheaply.
+  need to answer "how much space is this user using?" quickly.
 - Every method has a "what if it does not exist" case. The level files say
   what to return.
 
 ## Resources
 
-- Python docs for [heapq.nsmallest](https://docs.python.org/3/library/heapq.html#heapq.nsmallest), [copy](https://docs.python.org/3/library/copy.html), [dataclasses](https://docs.python.org/3/library/dataclasses.html)
+- Python docs for [copy](https://docs.python.org/3/library/copy.html), [dataclasses](https://docs.python.org/3/library/dataclasses.html)
 - Reported in [Anthropic CodeSignal guide (sundeepteki.org)](https://www.sundeepteki.org/advice/anthropic-codesignal-assessment-guide), [CodeSignal assessments 2026 (crackthatoffer.com)](https://crackthatoffer.com/questions/codesignal-interview-process-2026)
-
-<details>
-<summary>Topics this covers (open after you try it)</summary>
-
-- hash maps keyed by name
-- prefix filtering and top-N sorting
-- per-user accounting (capacity used)
-- snapshots and restore with copies
-- rules that change as levels add ownership
-</details>
 
 ## Notes
 
 
 
-## Follow-ups (after all levels pass)
+## Follow-ups
 
-1. `get_n_largest` is called a thousand times a second over millions of files. What would you change?
-2. Two users upload the same file name at the same time. How do you make sure only one wins?
-3. How would you store a backup if a user had a million files and backed up every hour?
-4. What would change if names were full paths like `docs/2026/report.pdf` and you had to list a folder?
+These appear when every level passes (`./lc.py practical cloud_storage`).

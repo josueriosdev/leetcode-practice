@@ -27,7 +27,7 @@ clock, so nothing happens between calls unless a timestamp says so.
 
 ## Helpful to know
 
-- Python tools that help here are `dict`, `sorted(..., key=...)`, `heapq`, `bisect`,
+- Python tools that help here are `dict`, `sorted(..., key=...)`,
   `itertools.count` and `dataclasses.dataclass`.
 - An account will gain more state at every level. Ask what an account is
   before deciding how to store one.
@@ -39,26 +39,13 @@ clock, so nothing happens between calls unless a timestamp says so.
 
 ## Resources
 
-- Python docs for [heapq](https://docs.python.org/3/library/heapq.html), [itertools.count](https://docs.python.org/3/library/itertools.html#itertools.count), [bisect](https://docs.python.org/3/library/bisect.html), [dataclasses](https://docs.python.org/3/library/dataclasses.html)
+- Python docs for [itertools.count](https://docs.python.org/3/library/itertools.html#itertools.count), [dataclasses](https://docs.python.org/3/library/dataclasses.html)
 - Reported in [Anthropic CodeSignal guide (sundeepteki.org)](https://www.sundeepteki.org/advice/anthropic-codesignal-assessment-guide), [CodeSignal assessments 2026 (crackthatoffer.com)](https://crackthatoffer.com/questions/codesignal-interview-process-2026)
-
-<details>
-<summary>Topics this covers (open after you try it)</summary>
-
-- hash maps of account objects
-- sorting with tie-breaks
-- events that run at a future time (a heap or ordered queue)
-- recording history so past states can be read back
-- merging two records without losing data
-</details>
 
 ## Notes
 
 
 
-## Follow-ups (after all levels pass)
+## Follow-ups
 
-1. Why do real banks store money as integer cents rather than floats?
-2. Two transfers out of the same account run at the same moment on two threads. What breaks, and how would you stop it?
-3. A scheduled payment fails for lack of funds. What would a real product do instead of skipping it silently?
-4. How would your balance history behave with ten years of daily activity? What would you change?
+These appear when every level passes (`./lc.py practical banking_system`).

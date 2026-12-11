@@ -6,7 +6,7 @@ About 12 minutes.
 A task may be tried at most `max_attempts` times. `max_attempts` is at least 1.
 
 ### `add(timestamp, task_id) -> bool`
-Add a task, waiting to be run, and return `True`. Return `False` and change
+Add a task in the waiting state and return `True`. Return `False` and change
 nothing if a task with that id was already added, whatever its state is now.
 
 ### `reserve(timestamp) -> str | None`

@@ -29,8 +29,7 @@ step.
 
 ### `history(car=0) -> list[int]`
 Return every floor where that car opened its doors, in order, since it was
-created.
-This includes the extra opening when it was taken out of service.
+created. This includes the extra opening when it was taken out of service.
 
 ## Example
 

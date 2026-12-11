@@ -19,8 +19,8 @@ the usual order, and only those (not ones returned by earlier calls).
 
 ### `finish(timestamp) -> list[tuple[str, float, str]]`
 End every frame that is still running and whose run has reached
-`min_samples`, at `timestamp`, innermost first. Return those events. Raise `ValueError` if `timestamp` is smaller
-than the last sample's.
+`min_samples`, at `timestamp`, innermost first. Return those events. Raise
+`ValueError` if `timestamp` is smaller than the last sample's.
 
 Feeding every sample to `add` and then calling `finish(f)`, and joining all
 the returned lists, must give exactly `to_events(samples, finish=f,

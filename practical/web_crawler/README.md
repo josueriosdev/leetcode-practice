@@ -27,7 +27,7 @@ linked from that page. Unknown pages return an empty list.
 
 ## Helpful to know
 
-- Python tools that help here are `collections.deque`, `urllib.parse` (`urlparse`, `urldefrag`),
+- Python tools that help here are `urllib.parse` (`urlparse`, `urldefrag`),
   `concurrent.futures`, `threading` and `queue`.
 - Fetching is the slow part. Count how many times you call `get_urls`, and
   for which URLs. The tests do.
@@ -44,27 +44,10 @@ linked from that page. Unknown pages return an empty list.
 - Python docs for [urllib.parse](https://docs.python.org/3/library/urllib.parse.html), [concurrent.futures](https://docs.python.org/3/library/concurrent.futures.html), [threading](https://docs.python.org/3/library/threading.html), [queue](https://docs.python.org/3/library/queue.html)
 - Reported in [Anthropic coding questions (linkjob.ai)](https://www.linkjob.ai/interview-questions/anthropic-coding-interview/), [OpenAI coding questions (hellointerview.com)](https://www.hellointerview.com/blog/openai-coding-questions)
 
-<details>
-<summary>Topics this covers (open after you try it)</summary>
-
-- BFS over links
-- URL parsing and normalization (`urllib.parse`)
-- visited sets
-- thread pools and futures
-- shared state and locks
-- knowing when concurrent work is finished
-- retries
-</details>
-
 ## Notes
 
 
 
-## Follow-ups (after all levels pass)
+## Follow-ups
 
-Talk through these out loud, as you would with an interviewer.
-
-1. Threads or processes or asyncio for this job? Why?
-2. How would you add politeness, meaning at most N requests per second to one host?
-3. How would you crawl a billion pages across many machines? What does the "seen" set become?
-4. A page links to an infinite calendar (`/day/1`, `/day/2`, ...). How do you avoid crawling forever?
+These appear when every level passes (`./lc.py practical web_crawler`).

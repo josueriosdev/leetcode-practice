@@ -3,8 +3,8 @@
 About 15 minutes. Everything from levels 1 and 2 still applies.
 
 ### `add_user(user_id, capacity) -> bool`
-Add a user who may store up to `capacity` bytes in total. Return `True`, or
-`False` and change nothing if the user already exists.
+Add a user who may store up to `capacity` bytes in total. Return `False`,
+and change nothing, if the user already exists. Return `True` otherwise.
 
 ### `add_file_by(user_id, name, size) -> int | None`
 Add a file owned by `user_id`. Return the user's remaining capacity after

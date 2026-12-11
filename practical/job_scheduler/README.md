@@ -29,47 +29,26 @@ says so. Level 4 runs for real, on threads.
 
 ## Helpful to know
 
-- Python tools that help here are `dict`, `collections.deque`, `heapq`,
-  `itertools.count`, `dataclasses.dataclass`, `threading` and
-  `concurrent.futures`.
+- Python tools that help here are `dict`, `itertools.count`,
+  `dataclasses.dataclass`, `threading` and `concurrent.futures`.
 - A task moves through a few states. Write them down, with every arrow
   between them, before you write any code.
 - Ask what happens to a token after it has been used once, and after its
   task has been handed to someone else.
 - When something "expires at" a time, ask what should happen if no method is
   called at exactly that time.
-- If you keep a heap, decide what breaks a tie, and what you do with entries
-  that are no longer valid.
 - For the threaded level, ask how the runner knows it is finished, as opposed
   to every task waiting on one that is still running.
 
 ## Resources
 
-- Python docs for [heapq](https://docs.python.org/3/library/heapq.html), [collections.deque](https://docs.python.org/3/library/collections.html#collections.deque), [threading](https://docs.python.org/3/library/threading.html), [concurrent.futures](https://docs.python.org/3/library/concurrent.futures.html)
+- Python docs for [threading](https://docs.python.org/3/library/threading.html), [concurrent.futures](https://docs.python.org/3/library/concurrent.futures.html)
 - Reported in [Rubrik L4 interview (LeetCode)](https://leetcode.com/discuss/interview-experience/6730864/), [PhonePe workflow engine round (LeetCode)](https://leetcode.com/discuss/post/7770543/phonepe-software-engineer-5-7-years-bang-tppy/), [OpenAI fault-tolerant task queue (prachub.com)](https://prachub.com/interview-questions/fault-tolerant-task-queue-with-retries-a-dead-letter-queue-and-task-dependencies)
-- Once you have solved it, read [Topological sorting (Wikipedia)](https://en.wikipedia.org/wiki/Topological_sorting)
-
-<details>
-<summary>Topics this covers (open after you try it)</summary>
-
-- Topological sort and cycle detection on a dependency graph
-- Queues, and a heap ordered by time
-- Hash maps for task and token state
-- Leases and timeouts against a logical clock
-- Threads, locks and condition variables (or `concurrent.futures`)
-- Idempotency, for a report that arrives twice or too late
-</details>
 
 ## Notes
 
 
 
-## Follow-ups (after all levels pass)
+## Follow-ups
 
-Talk through these out loud, as you would with an interviewer.
-
-1. The process crashes and restarts. What would you need to save so that no task is lost and none runs twice by mistake?
-2. A worker's lease expires, but the worker was only slow and finishes the task anyway. The task has already been handed to someone else. What goes wrong, and how do real queues deal with it?
-3. Tasks send emails. How do you make sure a retried task does not send the same email twice?
-4. Workers now run on other machines and talk to the queue over a network. What changes?
-5. Some tasks are more urgent than others. How would you add priorities without starving the rest?
+These appear when every level passes (`./lc.py practical job_scheduler`).

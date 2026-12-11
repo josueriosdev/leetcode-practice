@@ -16,8 +16,8 @@ like `"A1"`, `"C7"` or `"B12"`.
 Setting a cell replaces whatever it held before.
 
 ### `get_cell(cell) -> int`
-Returns the cell's number, or the result of its formula. A cell that was never set is
-`0`, both when you read it and when a formula refers to it.
+Returns the cell's number, or the result of its formula. A cell that was
+never set is `0`, both when you read it and when a formula refers to it.
 
 In this level, no test changes a cell after a formula that refers to it has
 been set.

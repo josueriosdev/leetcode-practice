@@ -3,8 +3,8 @@
 About 10 minutes. Everything from level 1 still applies.
 
 ### `top_spenders(timestamp, n) -> list[tuple[str, int]]`
-The `n` accounts that have sent the most money, as `(account_id, total_out)`
-pairs.
+Return the `n` accounts that have sent the most money, as
+`(account_id, total_out)` pairs.
 
 - `total_out` is the sum of every successful transfer out of the account.
   Deposits and incoming transfers do not count. Failed transfers do not count.

@@ -46,28 +46,11 @@ problem is off by one tick.
 
 - Python docs for [enum](https://docs.python.org/3/library/enum.html), [dataclasses](https://docs.python.org/3/library/dataclasses.html), [typing.Protocol](https://docs.python.org/3/library/typing.html#typing.Protocol)
 - Reported in [Microsoft SDE II (L61) interview with an elevator LLD round (GeeksforGeeks)](https://www.geeksforgeeks.org/interview-experiences/microsoft-interview-experience-for-sde-ii-level-61/), [Microsoft Software Engineer II onsite (interviewexperiences.in)](https://interviewexperiences.in/experience/microsoft/microsoft-software-engineer-ii-interview-experience-eu-on-side-rejection)
-- Once you have solved it, read [The State pattern (refactoring.guru)](https://refactoring.guru/design-patterns/state), [Elevator algorithm (Wikipedia)](https://en.wikipedia.org/wiki/Elevator_algorithm)
-
-<details>
-<summary>Topics this covers (open after you try it)</summary>
-
-- State machines, with a small set of states and the rules that move between them
-- Enums for states and directions
-- The strategy pattern, with a dispatcher that can be swapped without touching the cars
-- Sets of stops and what is ahead or behind (a set, then `any()` / `min()` over it)
-- Tick-based simulation and deterministic tests
-- Keeping rules (direction, dispatch) separate from mechanics (moving, doors)
-
-</details>
 
 ## Notes
 
 
 
-## Follow-ups (after all levels pass)
+## Follow-ups
 
-1. A car now needs two ticks to stop, so it must decide to stop one floor early. What changes?
-2. Cars have a capacity. A full car should not take new hall calls. Where does that check go?
-3. Write a dispatcher that minimises the average wait. What would it need to know that the snapshot does not give it?
-4. `call` and `step` now run on different threads. What can go wrong, and what is the smallest fix?
-5. How would you test that no call is ever lost, across thousands of random calls?
+These appear when every level passes (`./lc.py practical elevator`).

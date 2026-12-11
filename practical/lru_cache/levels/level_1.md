@@ -3,11 +3,11 @@
 About 15 minutes.
 
 ### `LRUCache(capacity)`
-Holds at most `capacity` entries. Raise `ValueError` if `capacity` is less
+The cache holds at most `capacity` entries. Raise `ValueError` if `capacity` is less
 than 1.
 
 ### `get(key) -> value | None`
-Returns the value stored for `key`, or `None` if there is none. A successful
+Return the value stored for `key`, or `None` if there is none. A successful
 `get` counts as using the entry.
 
 ### `put(key, value) -> None`

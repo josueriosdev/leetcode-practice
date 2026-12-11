@@ -27,7 +27,7 @@ real clock, so nothing changes between calls unless a timestamp says so.
 ## Helpful to know
 
 - Python tools that help here are `dict`, `sorted(..., key=...)`,
-  `str.startswith`, `bisect` and `dataclasses.dataclass`.
+  `str.startswith` and `dataclasses.dataclass`.
 - You will extend this class three times. Before writing level 1, ask what
   you would need to change if each value later carried extra information.
 - For every method, decide what happens when the key exists but the field does
@@ -36,29 +36,13 @@ real clock, so nothing changes between calls unless a timestamp says so.
 
 ## Resources
 
-- Python docs for [bisect](https://docs.python.org/3/library/bisect.html), [dataclasses](https://docs.python.org/3/library/dataclasses.html)
+- Python docs for [dataclasses](https://docs.python.org/3/library/dataclasses.html)
 - Reported in [Anthropic CodeSignal guide (sundeepteki.org)](https://www.sundeepteki.org/advice/anthropic-codesignal-assessment-guide), [CodeSignal assessments 2026 (crackthatoffer.com)](https://crackthatoffer.com/questions/codesignal-interview-process-2026), [In-memory KV problem (returnzero.dev)](https://returnzero.dev/problems/in-memory-kv)
-- Once you have solved it, read [How Redis expires keys (redis.io)](https://redis.io/docs/latest/commands/expire/)
-
-<details>
-<summary>Topics this covers (open after you try it)</summary>
-
-- nested hash maps (record -> field -> value)
-- sorting with a key
-- half-open time windows for expiry (TTL)
-- keeping a history of values and searching it by time (`bisect`)
-- designing a class that grows over four levels
-</details>
 
 ## Notes
 
 
 
-## Follow-ups (after all levels pass)
+## Follow-ups
 
-Talk through these out loud, as you would with an interviewer.
-
-1. How much memory does your history use after a million writes to one field? How could you cap it?
-2. Two threads call `compare_and_set` on the same field at once. What can go wrong, and what is the smallest fix?
-3. How would you save this database to disk and load it back?
-4. Some expired data is never read again. Does your design ever free it?
+These appear when every level passes (`./lc.py practical in_memory_db`).

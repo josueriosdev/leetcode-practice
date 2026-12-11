@@ -9,8 +9,8 @@ States are now saved to disk between runs. These rules apply to both
   `set_state` accepts. So a state may only be built from `dict`, `list`,
   `str`, `int`, `float`, `bool` and `None`. JSON turns tuples into lists and
   every dict key into a string.
-- That state must work on a brand new iterator built over equal input, in a
-  fresh object that has never been advanced.
+- That state must work on a new iterator built over equal input, one that
+  has never been advanced.
 - A state taken after the last item has been returned (or after
   `StopIteration`) restores to the end, so the next call raises
   `StopIteration`.

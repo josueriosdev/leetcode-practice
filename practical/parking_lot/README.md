@@ -8,9 +8,9 @@
 
 Build the software behind a parking lot, with spots of different sizes,
 vehicles that need a spot that fits, tickets, fees, and later more than one
-floor.
-Interviewers watch the class design as much as the result. A single class
-that does everything works, but it is the most common way to lose points.
+floor. Interviewers watch the class design as much as the result. A single
+class that does everything works, but it is the most common way to lose
+points.
 
 ## How to work it
 
@@ -23,9 +23,9 @@ Open `levels/level_N.md` only when the runner sends you there. Write
 everything in `solution.py`. The tests only call the classes named in the
 level files, so any other classes you add are up to you.
 
-`park` and `leave` take a `timestamp` first, in minutes. Level 1 does not use
-it yet. `park` and `leave` timestamps never go down from one call to the next.
-`fee` may be called with any timestamp.
+`park` and `leave` take a `timestamp` in minutes as their first argument, and
+it never goes down from one of these calls to the next. Level 1 does not use
+it yet. `fee` may be called with any timestamp.
 
 ## Helpful to know
 
@@ -42,27 +42,11 @@ it yet. `park` and `leave` timestamps never go down from one call to the next.
 
 - Python docs for [dataclasses](https://docs.python.org/3/library/dataclasses.html), [enum](https://docs.python.org/3/library/enum.html), [typing.Protocol](https://docs.python.org/3/library/typing.html#typing.Protocol), [abc](https://docs.python.org/3/library/abc.html)
 - Reported in [Top low-level design questions (lowleveldesignmastery.com)](https://www.lowleveldesignmastery.com/blog/low-level-design-interview-questions/)
-- Once you have solved it, read [The Strategy pattern (refactoring.guru)](https://refactoring.guru/design-patterns/strategy)
-
-<details>
-<summary>Topics this covers (open after you try it)</summary>
-
-- object-oriented class design
-- choosing the smallest spot that fits
-- a pluggable pricing rule (strategy pattern)
-- enums
-- searching across floors
-- validating input
-</details>
 
 ## Notes
 
 
 
-## Follow-ups (after all levels pass)
+## Follow-ups
 
-1. Add electric vehicle spots that only electric cars may use. Which classes change?
-2. Prices now differ on weekends. Where does that logic go?
-3. Two entrance gates call `park` at the same moment for the last spot. What happens, and how would you prevent it?
-4. A car is parked in a large spot because medium was full. Should it be moved when a medium spot frees up? What would that take?
-5. Change the rule to fill the highest floor first, or the spot nearest the entrance. How many places in your code change?
+These appear when every level passes (`./lc.py practical parking_lot`).

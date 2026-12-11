@@ -16,8 +16,8 @@ Returns the same result as `crawl(start_url, get_urls)` from levels 1 and 2
 - Return once every reachable page is fetched. The function must always
   finish, including for a site of one page with no links.
 - The tests check the speed. A 40-page site where each fetch takes 0.05
-  seconds must finish in under 1 second with 8 workers. One at a time, it would take
-  2 seconds.
+  seconds must finish in under 1 second with 8 workers. One fetch at a time
+  would take 2 seconds.
 
 ## Example
 

@@ -25,8 +25,7 @@ Park a vehicle and return a ticket id.
 ### `leave(timestamp, ticket) -> bool`
 The vehicle with that ticket leaves, its spot is free again, and `leave`
 returns `True`. Return `False` if the ticket does not exist or was already
-used to leave. A vehicle that has
-left can park again and gets a new ticket.
+used to leave. A vehicle that has left can park again and gets a new ticket.
 
 ### `available(size) -> int`
 Returns how many spots of that size are free. Raise `ValueError` for an unknown size.

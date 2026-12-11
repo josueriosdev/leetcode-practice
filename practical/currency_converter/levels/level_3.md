@@ -6,8 +6,8 @@ Real rates are not consistent. Going through a third currency can be better
 or worse than converting directly.
 
 ### `best_rate(from_currency, to_currency) -> tuple[float, list[str]] | None`
-The highest rate you can get from `from_currency` to `to_currency`, together
-with the currencies along the way, starting with `from_currency` and ending
+Return the highest rate you can get from `from_currency` to `to_currency`,
+together with the currencies along the way, starting with `from_currency` and ending
 with `to_currency`.
 
 - A path may not visit the same currency twice.

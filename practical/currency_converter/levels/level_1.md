@@ -14,16 +14,15 @@ About 10 minutes.
   direction, and every item is well formed.
 
 ### `get_rate(from_currency, to_currency) -> float | None`
-How many units of `to_currency` one unit of `from_currency` buys, using a
-rate given directly in the input.
+Return how many units of `to_currency` one unit of `from_currency` buys,
+using a rate given directly in the input.
 
 - A rate works in both directions.
 - A currency converted to itself is `1.0` if that currency appears anywhere
   in the rates.
 - Return `None` if either currency never appears in the rates.
 
-In this level you only need pairs that have a direct rate. Two known
-currencies with no direct rate are not tested here.
+This level only tests pairs that have a direct rate.
 
 ## Example
 

@@ -9,8 +9,8 @@ type, not only `ConnectionError`. These rules apply to both `crawl` and
 - If a call raises, call `get_urls` for that URL once more.
 - If the second call works, treat the page as normal.
 - If the second call also raises, leave the URL out of the result and do not
-  follow anything from it. It is never tried again, even if other pages link
-  to it later.
+  follow anything from it. It is never fetched again, even if other pages
+  link to it later.
 - This includes `start_url`. If it fails twice, the result is `[]`.
 - The rest of the crawl carries on, and the function still always finishes.
   An exception from `get_urls` never escapes.

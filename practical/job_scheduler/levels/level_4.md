@@ -9,8 +9,8 @@ status of every task in the queue once nothing more can run.
 - `handler(task_id)` does the work. It runs on a worker thread. If it returns,
   the task is done. If it raises any exception, that attempt failed, and the
   retry rules and `max_attempts` from level 1 apply. Attempts used before
-  `run_all` count toward `max_attempts`. A failed task is retried
-  in the same `run_all` call.
+  `run_all` count toward `max_attempts`. A failed task is retried in the
+  same `run_all` call.
 - Dependencies and the "dead tasks take their dependents with them" rule
   still apply. A task is never started before all its dependencies are done.
 - At most `workers` handlers run at the same time, and one task never has two

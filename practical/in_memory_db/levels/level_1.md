@@ -7,8 +7,8 @@ Store `value` in `field` of record `key`. Create the record if it does not
 exist. Replace the value if the field already exists.
 
 ### `get(timestamp, key, field) -> str | None`
-The value of `field` in record `key`, or `None` if the record or the field
-does not exist.
+Return the value of `field` in record `key`, or `None` if the record or the
+field does not exist.
 
 ### `delete(timestamp, key, field) -> bool`
 Remove `field` from record `key`. Return `True` if the field existed and was

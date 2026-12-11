@@ -27,7 +27,7 @@ next, but several calls can share one timestamp. There is no real clock.
 
 ## Helpful to know
 
-- Python tools that help here are `collections.deque`, `dict`, `//` and `%`.
+- Python tools that help here are `dict`, `//` and `%`.
 - Draw a timeline with a window boundary on it before you code. Mark which
   requests count at a given moment. Off-by-one errors live at the boundary.
 - Decide early what a rejected request costs the client. The level files say.
@@ -36,27 +36,12 @@ next, but several calls can share one timestamp. There is no real clock.
 
 ## Resources
 
-- Python docs for [collections.deque](https://docs.python.org/3/library/collections.html#collections.deque)
 - Reported in [Stripe interview rounds (calibrd.com)](https://www.calibrd.com/interview-prep/stripe-interview), [Stripe interview experience (intervue.io)](https://www.intervue.io/blog/stripe-interview-experience)
-- Once you have solved it, read [How Cloudflare counts requests at scale (blog.cloudflare.com)](https://blog.cloudflare.com/counting-things-a-lot-of-different-things/)
-
-<details>
-<summary>Topics this covers (open after you try it)</summary>
-
-- fixed windows vs sliding windows
-- queues of timestamps (`deque`)
-- integer division to find a window
-- per-key state in a dict keyed by a tuple
-- swapping an algorithm behind one interface (strategy pattern)
-</details>
 
 ## Notes
 
 
 
-## Follow-ups (after all levels pass)
+## Follow-ups
 
-1. Your limiter remembers some data per client. How much, and what happens with ten million clients?
-2. The API runs on twenty servers. How do they share one limit per client?
-3. What are the trade-offs between the two counting rules you built? When would you pick each?
-4. Two requests from one client arrive on two threads at the same instant. What can go wrong?
+These appear when every level passes (`./lc.py practical rate_limiter`).

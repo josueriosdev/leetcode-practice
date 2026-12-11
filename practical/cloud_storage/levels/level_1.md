@@ -8,7 +8,7 @@ Add a file. Return `False`, and change nothing, if a file with that name
 already exists. Return `True` otherwise.
 
 ### `get_file_size(name) -> int | None`
-The size of the file, or `None` if it does not exist.
+Return the size of the file, or `None` if it does not exist.
 
 ### `delete_file(name) -> int | None`
 Delete the file and return its size, or `None` if it does not exist.

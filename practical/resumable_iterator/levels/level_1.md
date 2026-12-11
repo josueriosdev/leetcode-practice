@@ -8,9 +8,9 @@ in a `for` loop. When it runs out it raises `StopIteration`, and keeps
 raising it on every later call.
 
 ### `get_state() -> state`
-Returns a snapshot of the current position. Calling it does not move the iterator.
-The state can be anything you like, but it must stay valid while the
-iterator keeps moving.
+Returns a snapshot of the current position. Calling it does not move the
+iterator. The state can be anything you like, but it must stay valid while
+the iterator keeps moving.
 
 ### `set_state(state) -> None`
 Move to the position recorded in `state`. This works on the iterator the

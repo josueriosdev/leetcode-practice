@@ -15,10 +15,10 @@ cell inside a range flows through, and a range that contains the cell being
 set is circular.
 
 ### Big sheets
-Sheets can now hold long chains (thousands of cells each referring to the
+Sheets can now hold long chains (thousands of cells, each referring to the
 previous one) and stacks of diamonds (row after row where both cells refer to
-both cells of the row above), and be read many times. The tests check two
-things.
+both cells of the row above), and cells can be read many times. The tests
+check two things.
 
 - Reading a cell is fast, even at the end of a long chain.
 - Setting a cell is still correct and finishes in reasonable time.

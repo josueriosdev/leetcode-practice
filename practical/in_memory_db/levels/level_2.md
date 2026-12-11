@@ -3,12 +3,12 @@
 About 10 minutes. Everything from level 1 still applies.
 
 ### `scan(timestamp, key) -> list[tuple[str, str]]`
-Every `(field, value)` pair in record `key`, sorted by field name in plain
-string order (what Python's `sorted` gives). An empty list if the record does
-not exist.
+Return every `(field, value)` pair in record `key`, sorted by field name in
+plain string order (what Python's `sorted` gives). Return an empty list if the
+record does not exist.
 
 ### `scan_by_prefix(timestamp, key, prefix) -> list[tuple[str, str]]`
-Same as `scan`, but only fields whose name starts with `prefix`. An empty
+Like `scan`, but return only fields whose name starts with `prefix`. An empty
 prefix matches every field.
 
 ## Example

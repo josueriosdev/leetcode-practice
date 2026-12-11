@@ -37,23 +37,10 @@ everything in `solution.py`. Each level adds to the same class.
 - Python docs for [str.split](https://docs.python.org/3/library/stdtypes.html#str.split), [float](https://docs.python.org/3/library/functions.html#float), [math.isfinite](https://docs.python.org/3/library/math.html#math.isfinite)
 - Reported in [Stripe interview rounds (calibrd.com)](https://www.calibrd.com/interview-prep/stripe-interview), [Stripe interview experience (intervue.io)](https://www.intervue.io/blog/stripe-interview-experience)
 
-<details>
-<summary>Topics this covers (open after you try it)</summary>
-
-- string parsing and input validation
-- graphs with weighted edges and their inverses
-- BFS or DFS to find a path
-- searching all simple paths (backtracking)
-- comparing floats with a tolerance
-</details>
-
 ## Notes
 
 
 
-## Follow-ups (after all levels pass)
+## Follow-ups
 
-1. How does your converter scale to 200 currencies with rates between every pair?
-2. Real rates change every second. What would you cache, and when would you throw it away?
-3. If going around a loop of conversions returns more money than you started with, what does that mean, and how could you detect it?
-4. Why do payment systems usually store money as integers of the smallest unit instead of floats?
+These appear when every level passes (`./lc.py practical currency_converter`).

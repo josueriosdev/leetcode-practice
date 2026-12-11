@@ -44,25 +44,10 @@ comes out next.
 - Python docs for [Iterator types](https://docs.python.org/3/library/stdtypes.html#iterator-types), [json](https://docs.python.org/3/library/json.html), [io: tell and seek](https://docs.python.org/3/library/io.html#io.TextIOBase.tell)
 - Reported in [OpenAI coding questions (hellointerview.com)](https://www.hellointerview.com/blog/openai-coding-questions), [OpenAI question bank (linkjob.ai)](https://www.linkjob.ai/interview-questions/openai-coding-interview/)
 
-<details>
-<summary>Topics this covers (open after you try it)</summary>
-
-- the iterator protocol
-- encoding a position as plain data
-- state that survives a JSON round trip
-- file positions with `tell` and `seek`
-- composing iterators from other iterators
-</details>
-
 ## Notes
 
 
 
-## Follow-ups (after all levels pass)
+## Follow-ups
 
-Talk through these out loud, as you would with an interviewer.
-
-1. Your file iterator is restored on a file that changed since the state was saved. What happens, and how could you detect it?
-2. How would you make the iterator safe to share between two threads?
-3. How would an async version look, where reading the next line is a coroutine?
-4. How would you extend the multi-source iterator to nested lists of any depth?
+These appear when every level passes (`./lc.py practical resumable_iterator`).

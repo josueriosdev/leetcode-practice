@@ -3,8 +3,8 @@
 About 15 minutes. Everything from levels 1 to 3 still applies.
 
 ### `get_when(timestamp, key, field, at_timestamp) -> str | None`
-The value `get(at_timestamp, key, field)` would have returned if it had been
-called back at `at_timestamp`.
+Return the value that `get(at_timestamp, key, field)` would have returned if
+it had been called at `at_timestamp`.
 
 - `at_timestamp` is always between `1` and `timestamp`.
 - Count every change made at or before `at_timestamp`. That means sets,

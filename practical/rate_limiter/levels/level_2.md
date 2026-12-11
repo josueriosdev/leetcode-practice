@@ -1,9 +1,9 @@
-# Level 2: sliding windows
+# Level 2: counting the last `window` time units
 
 About 15 minutes. Keep `FixedWindowLimiter` working.
 
 ### `SlidingWindowLimiter(limit, window)`
-Same arguments as before.
+It takes the same arguments as `FixedWindowLimiter`.
 
 ### `allow(timestamp, client_id) -> bool`
 Return `True` if this client has had fewer than `limit` requests **allowed**

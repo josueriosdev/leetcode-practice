@@ -16,7 +16,7 @@ After a merge, these hold.
   be created again later as a new account with balance 0 and nothing spent.
 
 ### `get_balance(timestamp, account_id, time_at) -> int | None`
-The account's balance at time `time_at`, counting everything that happened at
+Return the account's balance at time `time_at`, counting everything that happened at
 or before `time_at`, including payments that ran then. Return `None` if the
 account did not exist at `time_at`. `time_at` is at most `timestamp`.
 

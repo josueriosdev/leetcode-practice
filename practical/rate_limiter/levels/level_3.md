@@ -8,8 +8,8 @@ About 15 minutes. Keep the level 1 and 2 classes working.
 - `default` is a `(limit, window)` used for any endpoint not in `rules`.
 
 ### `check(timestamp, client_id, endpoint) -> tuple[bool, int]`
-Apply the level 2 sliding window counting rule to this client on this
-endpoint.
+Apply the level 2 counting rule (the last `window` time units) to this
+client on this endpoint.
 
 - Every `(client_id, endpoint)` pair has its own count. Different endpoints
   never share a count, including two endpoints that both use `default`.

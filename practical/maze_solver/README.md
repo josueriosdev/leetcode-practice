@@ -54,34 +54,16 @@ or right.
   interviewers watch how you debug as much as the fix.
 - Python's default recursion limit is 1000, and a recursive search can go
   thousands of calls deep on the big mazes.
-- Python tools that help here are `collections.deque`, `dict`, and a `tuple`
-  as a dict key.
+- Python tools that help here are `dict` and a `tuple` as a dict key.
 
 ## Resources
 
-- Python docs for [collections.deque](https://docs.python.org/3/library/collections.html#collections.deque), [heapq](https://docs.python.org/3/library/heapq.html)
 - Reported in [Meta's AI-enabled coding interview (hellointerview.com)](https://www.hellointerview.com/blog/meta-ai-enabled-coding), [AI Coding: Maze Solver (1point3acres.com)](https://www.1point3acres.com/interview/problems/company/meta/ai-coding-maze-solver)
-- Once you have solved it, read [Breadth-first search (Wikipedia)](https://en.wikipedia.org/wiki/Breadth-first_search), [Dijkstra's algorithm (Wikipedia)](https://en.wikipedia.org/wiki/Dijkstra%27s_algorithm)
-
-<details>
-<summary>Topics this covers (open after you try it)</summary>
-
-- Reading an unfamiliar multi-file codebase
-- Debugging from failing tests
-- Grid BFS and visited sets
-- Move rules that depend on the current cell (one-way arrows)
-- State-space search (position plus keys held, as a bitmask)
-- Dijkstra with a heap
-</details>
 
 ## Notes
 
 
 
-## Follow-ups (after all levels pass)
+## Follow-ups
 
-1. The interviewer asks why the original code had a step limit. What problem was it hiding, and what does your version do instead?
-2. How much memory does your level 4 search use with all four keys in a 1000 by 1000 maze? How would you cut it?
-3. Every cell now costs something. Would plain BFS ever give the right answer for level 5? When?
-4. The maze is too big to load at once and arrives one row at a time. What changes?
-5. How would you test this code if you could not see the expected answers?
+These appear when every level passes (`./lc.py practical maze_solver`).
