@@ -29,7 +29,7 @@ def test_cases(args, expected):
     assert sol.Solution().minEatingSpeed(*args) == expected
 
 
-def test_large_piles_need_a_fast_search():
+def test_large_piles():
     piles = [10**9] * 100
     start = time.perf_counter()
     assert sol.Solution().minEatingSpeed(piles, 10**6) == 100_000
