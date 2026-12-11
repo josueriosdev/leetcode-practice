@@ -10,9 +10,13 @@
   ./lc.py next                                      the next unsolved LeetCode problem
   ./lc.py reset <number | practical name>           put a problem back to its starting code
   ./lc.py hint <number | practical name>            show the next hint, one at a time
+  ./lc.py calendar                                  activity grid for the past year, like GitHub's
+  ./lc.py history [number | practical name]         every day you practiced and what you solved
 """
 
 import argparse
+import datetime as dt
+import os
 import shutil
 import json
 import re
@@ -22,6 +26,8 @@ import urllib.request
 from concurrent.futures import ThreadPoolExecutor
 from html.parser import HTMLParser
 from pathlib import Path
+
+from common import history
 
 ROOT = Path(__file__).resolve().parent
 PROBLEMS = ROOT / "problems"
@@ -409,7 +415,8 @@ def pytest_counts(path):
     """(passed, not passed) for one test file or folder, without printing anything."""
     try:
         r = subprocess.run([sys.executable, "-m", "pytest", str(path), "--tb=no", "-p", "no:cacheprovider"],
-                           cwd=ROOT, capture_output=True, text=True, timeout=120)
+                           cwd=ROOT, capture_output=True, text=True, timeout=120,
+                           env={**os.environ, "LC_RECORD": "solves"})
     except subprocess.TimeoutExpired:
         return 0, 1
     n = {k: int(v) for v, k in re.findall(r"(\d+) (passed|failed|errors?|skipped)", r.stdout)}
@@ -527,7 +534,8 @@ def cmd_home(_args):
     folders = practical_folders()
     with ThreadPoolExecutor(8) as pool:
         prog = list(pool.map(practical_progress, folders))
-    print("LeetCode problems")
+    print_calendar()
+    print("\nLeetCode problems")
     for level in DIFFICULTIES:
         rows = [r for i, r in lc if i["difficulty"] == level]
         if rows:
@@ -594,6 +602,7 @@ def cmd_reset(args):
             shutil.copytree(original, target, ignore=shutil.ignore_patterns("__pycache__"))
         else:
             shutil.copy2(original, target)
+    history.forget(folder)
     progress = load_hint_progress()
     keys = [k for k in progress if k == folder.name or k.startswith(folder.name + ":")]
     for k in keys:
@@ -647,6 +656,73 @@ def cmd_hint(args):
         print("That was the last hint.")
 
 
+def print_calendar():
+    days = history.activity(history.load())
+    today = dt.date.today()
+    year = {d: n for d, n in days.items() if (today - d).days < 365}
+    solves = sum(1 for s in history.load()["solves"] if (today - dt.date.fromisoformat(s["date"])).days < 365)
+    current, longest = history.streaks(days, today)
+    print(f"{solves} solved in the past year, {len(year)} active day{'s' * (len(year) != 1)}, "
+          f"streak {current} day{'s' * (current != 1)} (longest {longest})\n")
+    print(history.calendar(days, today, color=history.use_color()))
+
+
+def catch_up():
+    """Notice solves made before history existed, testing only edited problems not yet marked solved."""
+    solved = set(history.load()["solved"])
+    todo = [i["path"] for i in read_problems() if i["path"].name not in solved and history.changed(i["path"])]
+    todo += [f for f in practical_folders() if history.changed(f)]
+    with ThreadPoolExecutor(8) as pool:
+        list(pool.map(lambda f: practical_progress(f) if f.parent == PRACTICAL else pytest_counts(f), todo))
+
+
+def cmd_calendar(_args):
+    catch_up()
+    print_calendar()
+
+
+def describe(key, titles):
+    if key.startswith("practical/"):
+        name, level = key.split("/", 1)[1].split(":")
+        return f"{name}, level {level}"
+    return titles.get(key, key)
+
+
+def cmd_history(args):
+    catch_up()
+    data = history.load()
+    titles = {i["path"].name: f"{i['id']}. {i['title']} ({i['difficulty']})" for i in read_problems()}
+    match = None
+    if args.target:
+        folder = find_problem(args.target)
+        match = lambda k: history.folder_for(k) == folder
+    solves, worked, seen = {}, {}, set()
+    for s in sorted(data["solves"], key=lambda s: s["date"]):
+        if not match or match(s["key"]):
+            again = " (again)" if s["key"] in seen else ""
+            solves.setdefault(s["date"], []).append((s["key"], again))
+            seen.add(s["key"])
+    for day, problems in data["runs"].items():
+        for k, n in problems.items():
+            if not match or match(k):
+                worked.setdefault(day, {})[k] = n
+    if not solves and not worked:
+        print("No history yet. Runs are saved each time you run tests, from ./lc.py or Cursor's test panel.")
+        return
+    for day in sorted(set(solves) | set(worked), reverse=True):
+        runs = sum(worked.get(day, {}).values())
+        weekday = dt.date.fromisoformat(day).strftime("%a")
+        print(f"{day}  {weekday}  {runs} test run{'s' * (runs != 1)}")
+        for k, again in solves.get(day, []):
+            print(f"  solved     {describe(k, titles)}{again}")
+        for k in sorted(worked.get(day, {})):
+            if k not in {k for k, _ in solves.get(day, [])}:
+                print(f"  worked on  {describe(k, titles)}")
+        print()
+    total = sum(len(v) for v in solves.values())
+    print(f"{total} solve{'s' * (total != 1)} on {len(solves)} day{'s' * (len(solves) != 1)}.")
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     sub = ap.add_subparsers(dest="cmd")
@@ -663,6 +739,9 @@ def main():
     h = sub.add_parser("hint", help="show the next hint for a problem, one at a time")
     h.add_argument("target")
     h.add_argument("level", nargs="?", type=int, help="practical problems only: which level (default: the one you are on)")
+    sub.add_parser("calendar", help="activity grid for the past year")
+    y = sub.add_parser("history", help="every day you practiced and what you solved")
+    y.add_argument("target", nargs="?")
     p = sub.add_parser("practical", help="build-it problems: runs levels in order, stops at the first failing one")
     p.add_argument("name", nargs="?")
     p.add_argument("level", nargs="?", type=int)
@@ -675,7 +754,7 @@ def main():
     elif extra:
         ap.error(f"unrecognized arguments: {' '.join(extra)}")
     {None: cmd_home, "add": cmd_add, "status": cmd_status, "index": cmd_index, "next": cmd_next, "reset": cmd_reset,
-     "hint": cmd_hint}[args.cmd](args)
+     "hint": cmd_hint, "calendar": cmd_calendar, "history": cmd_history}[args.cmd](args)
 
 
 if __name__ == "__main__":

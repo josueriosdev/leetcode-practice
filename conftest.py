@@ -1,0 +1,44 @@
+"""Records each test run in .history.json for ./lc.py calendar and ./lc.py history."""
+
+from common import history
+
+_results, _partial = {}, set()
+
+
+def _key(nodeid_or_path):
+    return history.key_for(history.ROOT / str(nodeid_or_path).split("::")[0])
+
+
+def pytest_deselected(items):
+    for item in items:
+        _partial.add(_key(item.nodeid))
+
+
+def pytest_collectreport(report):
+    if report.failed:
+        k = _key(report.nodeid)
+        if k:
+            passed, failed = _results.get(k, (0, 0))
+            _results[k] = (passed, failed + 1)
+
+
+def pytest_runtest_logreport(report):
+    k = _key(report.nodeid)
+    if not k or report.skipped:
+        return
+    passed, failed = _results.get(k, (0, 0))
+    if report.failed:
+        _results[k] = (passed, failed + 1)
+    elif report.when == "call":
+        _results[k] = (passed + 1, failed)
+
+
+def pytest_sessionfinish(session):
+    if session.config.option.collectonly:
+        return
+    whole = not any("::" in a for a in session.config.args)
+    can_solve = {k for k in _results if whole and k not in _partial}
+    try:
+        history.record(_results, can_solve)
+    except OSError:
+        pass

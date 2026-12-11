@@ -32,6 +32,7 @@ Requires Python 3.10+ and pytest. No other dependencies.
 | I want to... | Go to |
 |---|---|
 | see my progress | `./lc.py` (or `./lc.py status`, `./lc.py practical`) |
+| see which days I practiced | `./lc.py calendar` or `./lc.py history` |
 | learn the habits for build-it rounds | [docs/practical-rounds.md](docs/practical-rounds.md) |
 | get unstuck on a problem | `./lc.py hint 78` or `./lc.py hint maze_solver` |
 | learn a technique, with diagrams | [docs/learn/](docs/learn/README.md) |
@@ -57,6 +58,8 @@ Requires Python 3.10+ and pytest. No other dependencies.
 | `./lc.py add <url or slug>` | add a LeetCode problem (question, diagrams, stub, test file) |
 | `./lc.py reset 78` or `./lc.py reset maze_solver` | put a problem back to its starting code and hide its hints again (asks first) |
 | `./lc.py index` | rebuild the index below |
+| `./lc.py calendar` | a grid of the past year, one box per day, darker green on busier days |
+| `./lc.py history` or `./lc.py history 49` | each day you practiced, newest first, with what you solved and worked on |
 
 Cursor's test panel also finds every test.
 
@@ -67,6 +70,7 @@ leetcode-practice/
 ├── README.md            this page
 ├── NOTES.md             your questions, mistakes and interview log
 ├── lc.py                the runner
+├── conftest.py          saves each test run to .history.json, for the calendar and history
 ├── docs/                algorithms guide (learn/), templates, practical-round habits, 20-day plan, adding problems
 ├── .vscode/             Cursor settings: hides the .start/ copies, hint files and caches, sets up the test panel
 ├── common/              helpers the tests use (trees, graphs, loading solutions)
