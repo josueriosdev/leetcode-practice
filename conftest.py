@@ -1,8 +1,32 @@
 """Records each test run in .history.json for ./lc.py calendar and ./lc.py history."""
 
+import signal
+
+import pytest
+
 from common import history
 
+TIME_LIMIT_SECONDS = 6
+
 _results, _partial = {}, set()
+
+
+@pytest.hookimpl(hookwrapper=True)
+def pytest_runtest_call(item):
+    if not hasattr(signal, "SIGALRM"):
+        yield
+        return
+
+    def stop(signum, frame):
+        raise TimeoutError(f"test ran longer than {TIME_LIMIT_SECONDS}s: a loop may never end, or the code is too slow for this input")
+
+    previous = signal.signal(signal.SIGALRM, stop)
+    signal.setitimer(signal.ITIMER_REAL, TIME_LIMIT_SECONDS)
+    try:
+        yield
+    finally:
+        signal.setitimer(signal.ITIMER_REAL, 0)
+        signal.signal(signal.SIGALRM, previous)
 
 
 def _key(nodeid_or_path):
