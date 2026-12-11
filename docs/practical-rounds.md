@@ -48,13 +48,13 @@ cannot see what you do there.
 The level files spell out every rule and the tests are handed to you. Real
 rounds are vaguer, and part of the grade is how you work.
 
-- Ask before you code. Before reading a level's examples, write down the
-  questions you would ask the interviewer, then check whether the level file
-  answers them.
+- Ask before you code. Write down the questions you would ask the
+  interviewer before you read a level's examples, then check whether the
+  level file answers them.
 - Write two or three tests of your own for each level before running the given
   ones. Atlassian, Stripe and OpenAI candidates report writing their own.
 - Talk out loud. Say your plan and trade-offs as if someone is listening, or
-  run the problem as a mock with a friend or an AI playing the interviewer.
+  run the problem as a mock with a friend or an AI as the interviewer.
 - Read AI output line by line on the codebase problems. Meta and Shopify allow
   an AI assistant and grade whether you understand what you accept.
 - When time runs out, write down where you got to in the problem's Notes

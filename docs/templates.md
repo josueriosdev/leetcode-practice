@@ -1,10 +1,9 @@
-# Templates and pattern picker
+# Templates
 
 [Back to README](../README.md)
 
-
-Generic skeletons for the common patterns. Names like `done`, `neighbors` and
-`valid` are placeholders.
+These are generic skeletons for the common patterns. Names like `done`,
+`neighbors` and `valid` are placeholders.
 
 ## Backtracking
 
@@ -97,7 +96,7 @@ for dr, dc in ((1, 0), (-1, 0), (0, 1), (0, -1)):
 ```
 
 DFS finds components, paths and cycles. BFS gives the fewest steps when edges
-are unweighted. Cloning or copying a graph needs a dict from old node to new node.
+are unweighted. Cloning a graph needs a dict from each old node to its copy.
 
 ## Multi-source BFS
 
@@ -143,8 +142,8 @@ def union(a, b):
     return True
 ```
 
-Good for "are these connected" and "group these" when pairs arrive one at a
-time. Add union by size for near O(1).
+Use it for "are these connected" and "group these" when pairs arrive one at a
+time. Add union by size to get near O(1) per call.
 
 ## Dijkstra
 
@@ -164,7 +163,7 @@ while heap:
             heapq.heappush(heap, (nd, nxt))
 ```
 
-Needs non-negative weights.
+Dijkstra needs non-negative edge weights.
 
 ## Binary search
 
@@ -203,7 +202,7 @@ def f(i, j):
     return best_of(f(i + 1, j), f(i, j + 1))
 ```
 
-Define the state first (what two or three numbers fully describe a
+Define the state first (the two or three numbers that fully describe a
 sub-problem), then the transition, then the base case.
 
 ## Heap / top-k
@@ -216,17 +215,3 @@ for x in items:
     if len(heap) > k:
         heapq.heappop(heap)              # heap[0] is the kth largest
 ```
-
-## Which pattern?
-
-| The question says | Think |
-|---|---|
-| all subsets, permutations, combinations | backtracking |
-| connected, grouped, merge | union-find or DFS |
-| order, dependencies, prerequisites | topological sort |
-| fewest steps, unweighted | BFS |
-| cheapest or fastest, weighted | Dijkstra |
-| validate, ancestor, depth, path in a tree | tree DFS |
-| by level, left to right | tree BFS |
-| sorted, or "minimum value that works" | binary search |
-| longest or shortest subarray or substring | sliding window |
