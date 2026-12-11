@@ -58,7 +58,7 @@ Requires Python 3.10+ and pytest. No other dependencies.
 | `./lc.py add <url or slug>` | add a LeetCode problem (question, diagrams, stub, test file) |
 | `./lc.py reset 78` or `./lc.py reset maze_solver` | put a problem back to its starting code and hide its hints again (asks first) |
 | `./lc.py index` | rebuild the index below |
-| `./lc.py calendar` | a grid of the past year, one box per day, darker green on busier days |
+| `./lc.py calendar` | a grid of the past 30 days, one box per day, darker green on busier days |
 | `./lc.py history` or `./lc.py history 49` | each day you practiced, newest first, with what you solved and worked on |
 
 Cursor's test panel also finds every test.

@@ -8,7 +8,6 @@ import datetime as dt
 import fcntl
 import json
 import os
-import shutil
 import sys
 from contextlib import contextmanager
 from pathlib import Path
@@ -173,6 +172,7 @@ def streaks(days, today):
     return current, longest
 
 
+SPAN = 30
 GREENS = (238, 22, 28, 34, 46)
 PLAIN = ("·", "░", "▒", "▓", "█")
 
@@ -191,32 +191,30 @@ def cell(lvl, color):
     return f"\033[38;5;{GREENS[lvl]}m■\033[0m" if color else PLAIN[lvl]
 
 
-def calendar(days, today=None, weeks=None, color=False):
-    """GitHub-style grid: one column per week (Sunday on top), one cell per day, ending today."""
+def calendar(days, today=None, color=False):
+    """GitHub-style grid of the last SPAN days: one column per week (Sunday on top), one cell per day."""
     today = today or dt.date.today()
-    if weeks is None:
-        weeks = max(4, min(53, (shutil.get_terminal_size((110, 20)).columns - 5) // 2))
-    end = today + dt.timedelta(days=(5 - today.weekday()) % 7)  # the Saturday of this week
-    start = end - dt.timedelta(days=7 * weeks - 1)
-    in_range = [n for d, n in days.items() if start <= d <= today]
-    top = max(in_range, default=0)
+    first = today - dt.timedelta(days=SPAN - 1)
+    start = first - dt.timedelta(days=(first.weekday() + 1) % 7)  # the Sunday on or before `first`
+    weeks = (today - start).days // 7 + 1
+    top = max((n for d, n in days.items() if first <= d <= today), default=0)
 
     months = [" "] * (2 * weeks + 2)
     last = None
     for w in range(weeks):
-        first = start + dt.timedelta(days=7 * w)
-        if first.month != last and (w == 0 or first.day <= 7):
-            label = first.strftime("%b")
-            if all(c == " " for c in months[2 * w:2 * w + 4]) and (w == 0 or months[2 * w - 1] == " "):
+        day = max(start + dt.timedelta(days=7 * w), first)
+        if day.month != last:
+            label = day.strftime("%b")
+            if w == 0 or months[2 * w - 1] == " ":
                 months[2 * w:2 * w + 3] = label
-            last = first.month
+            last = day.month
     lines = ["     " + "".join(months).rstrip()]
     for row in range(7):
         name = {1: "Mon", 3: "Wed", 5: "Fri"}.get(row, "")
         cells = []
         for w in range(weeks):
             d = start + dt.timedelta(days=7 * w + row)
-            cells.append(" " if d > today else cell(level(days.get(d, 0), top), color))
+            cells.append(cell(level(days.get(d, 0), top), color) if first <= d <= today else " ")
         lines.append(f"{name:<4} " + " ".join(cells).rstrip())
     legend = " ".join(cell(i, color) for i in range(5))
     lines.append(f"     Less {legend} More")

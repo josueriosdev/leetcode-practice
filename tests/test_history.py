@@ -70,12 +70,14 @@ def test_busiest_day_is_darkest():
     assert [history.level(n, 3) for n in (0, 1, 2, 3)] == [0, 2, 3, 4]
 
 
-def test_calendar_grid():
-    days = {DAY: 4, DAY - dt.timedelta(days=1): 1}
-    lines = history.calendar(days, DAY, weeks=5).splitlines()
+def test_calendar_grid_covers_30_days():
+    days = {DAY: 4, DAY - dt.timedelta(days=1): 1, DAY - dt.timedelta(days=40): 9}
+    grid = history.calendar(days, DAY)
+    lines = grid.splitlines()
     assert len(lines) == 9  # months, 7 weekdays, legend
+    cells = "".join(line[5:] for line in lines[1:8]).replace(" ", "")
+    assert len(cells) == 30
     wednesday, thursday, friday = (line[5:] for line in lines[4:7])
-    assert thursday.split()[-1] == "█"  # the busiest day is darkest
+    assert thursday.split()[-1] == "█"  # the busiest day is darkest; the 9 from 40 days ago is not shown
     assert wednesday.split()[-1] == "░"
-    assert len(thursday.split()) == 5 and len(friday.split()) == 4  # tomorrow is not drawn
-    assert friday.split()[-1] == "·"  # a day with no activity is an empty box
+    assert len(friday.split()) == len(thursday.split()) - 1  # tomorrow is not drawn

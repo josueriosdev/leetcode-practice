@@ -10,7 +10,7 @@
   ./lc.py next                                      the next unsolved LeetCode problem
   ./lc.py reset <number | practical name>           put a problem back to its starting code
   ./lc.py hint <number | practical name>            show the next hint, one at a time
-  ./lc.py calendar                                  activity grid for the past year, like GitHub's
+  ./lc.py calendar                                  activity grid for the past 30 days, like GitHub's
   ./lc.py history [number | practical name]         every day you practiced and what you solved
 """
 
@@ -659,25 +659,16 @@ def cmd_hint(args):
 def print_calendar():
     days = history.activity(history.load())
     today = dt.date.today()
-    year = {d: n for d, n in days.items() if (today - d).days < 365}
-    solves = sum(1 for s in history.load()["solves"] if (today - dt.date.fromisoformat(s["date"])).days < 365)
+    recent = {d: n for d, n in days.items() if 0 <= (today - d).days < history.SPAN}
+    solves = sum(1 for s in history.load()["solves"]
+                 if 0 <= (today - dt.date.fromisoformat(s["date"])).days < history.SPAN)
     current, longest = history.streaks(days, today)
-    print(f"{solves} solved in the past year, {len(year)} active day{'s' * (len(year) != 1)}, "
+    print(f"Past {history.SPAN} days: {solves} solved, {len(recent)} active day{'s' * (len(recent) != 1)}, "
           f"streak {current} day{'s' * (current != 1)} (longest {longest})\n")
     print(history.calendar(days, today, color=history.use_color()))
 
 
-def catch_up():
-    """Notice solves made before history existed, testing only edited problems not yet marked solved."""
-    solved = set(history.load()["solved"])
-    todo = [i["path"] for i in read_problems() if i["path"].name not in solved and history.changed(i["path"])]
-    todo += [f for f in practical_folders() if history.changed(f)]
-    with ThreadPoolExecutor(8) as pool:
-        list(pool.map(lambda f: practical_progress(f) if f.parent == PRACTICAL else pytest_counts(f), todo))
-
-
 def cmd_calendar(_args):
-    catch_up()
     print_calendar()
 
 
@@ -689,7 +680,6 @@ def describe(key, titles):
 
 
 def cmd_history(args):
-    catch_up()
     data = history.load()
     titles = {i["path"].name: f"{i['id']}. {i['title']} ({i['difficulty']})" for i in read_problems()}
     match = None
@@ -739,7 +729,7 @@ def main():
     h = sub.add_parser("hint", help="show the next hint for a problem, one at a time")
     h.add_argument("target")
     h.add_argument("level", nargs="?", type=int, help="practical problems only: which level (default: the one you are on)")
-    sub.add_parser("calendar", help="activity grid for the past year")
+    sub.add_parser("calendar", help="activity grid for the past 30 days")
     y = sub.add_parser("history", help="every day you practiced and what you solved")
     y.add_argument("target", nargs="?")
     p = sub.add_parser("practical", help="build-it problems: runs levels in order, stops at the first failing one")
