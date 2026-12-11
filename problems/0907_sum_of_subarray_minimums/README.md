@@ -2,6 +2,8 @@
 
 Medium, [LeetCode](https://leetcode.com/problems/sum-of-subarray-minimums/)
 
+Write your code in [solution.py](solution.py) and run `./lc.py test 907`. The tests are in [test_solution.py](test_solution.py).
+
 Asked at 4 of the 54 companies tracked (LeetCode company tags, October 2026), most often at Morgan Stanley, Amazon, Google, Microsoft.
 
 Given an array of integers arr, find the sum of `min(b)`, where `b` ranges over every (contiguous) subarray of `arr`. Since the answer may be large, return the answer **modulo** `10^9 + 7`.

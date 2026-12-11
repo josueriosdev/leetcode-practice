@@ -2,6 +2,8 @@
 
 Medium, [LeetCode](https://leetcode.com/problems/design-circular-queue/)
 
+Write your code in [solution.py](solution.py) and run `./lc.py test 622`. The tests are in [test_solution.py](test_solution.py).
+
 Asked at 12 of the 54 companies tracked (LeetCode company tags, October 2026), most often at Cloudflare, Tesla, Datadog, Qualcomm, Waymo, Nvidia, Coinbase, Citadel.
 
 Design your implementation of the circular queue. The circular queue is a linear data structure in which the operations are performed based on FIFO (First In First Out) principle, and the last position is connected back to the first position to make a circle. It is also called "Ring Buffer".

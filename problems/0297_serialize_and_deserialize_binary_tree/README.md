@@ -2,6 +2,8 @@
 
 Hard, [LeetCode](https://leetcode.com/problems/serialize-and-deserialize-binary-tree/)
 
+Write your code in [solution.py](solution.py) and run `./lc.py test 297`. The tests are in [test_solution.py](test_solution.py).
+
 Asked at 13 of the 54 companies tracked (LeetCode company tags, October 2026), most often at Nutanix, LinkedIn, Citadel, DoorDash, Microsoft, PayPal, Nvidia, Atlassian.
 
 Serialization is the process of converting a data structure or object into a sequence of bits so that it can be stored in a file or memory buffer, or transmitted across a network connection link to be reconstructed later in the same or another computer environment.

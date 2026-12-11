@@ -2,6 +2,8 @@
 
 Medium, [LeetCode](https://leetcode.com/problems/capacity-to-ship-packages-within-d-days/)
 
+Write your code in [solution.py](solution.py) and run `./lc.py test 1011`. The tests are in [test_solution.py](test_solution.py).
+
 Asked at 7 of the 54 companies tracked (LeetCode company tags, October 2026), most often at Amazon, Microsoft, Snap, Oracle, Bloomberg, Visa, Google.
 
 A conveyor belt has packages that must be shipped from one port to another within `days` days.

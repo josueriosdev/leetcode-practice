@@ -2,6 +2,8 @@
 
 Medium, [LeetCode](https://leetcode.com/problems/basic-calculator-ii/)
 
+Write your code in [solution.py](solution.py) and run `./lc.py test 227`. The tests are in [test_solution.py](test_solution.py).
+
 Asked at 14 of the 54 companies tracked (LeetCode company tags, October 2026), most often at Snap, Tesla, Airbnb, ByteDance, Adobe, TikTok, DoorDash, Apple.
 
 Given a string `s` which represents an expression, evaluate this expression and return its value.

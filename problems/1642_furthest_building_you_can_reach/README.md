@@ -2,6 +2,8 @@
 
 Medium, [LeetCode](https://leetcode.com/problems/furthest-building-you-can-reach/)
 
+Write your code in [solution.py](solution.py) and run `./lc.py test 1642`. The tests are in [test_solution.py](test_solution.py).
+
 Asked at 1 of the 54 companies tracked (LeetCode company tags, October 2026), only at Amazon.
 
 You are given an integer array `heights` representing the heights of buildings, some `bricks`, and some `ladders`.

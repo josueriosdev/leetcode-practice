@@ -12,6 +12,8 @@ floor. Interviewers watch the class design as much as the result. A single
 class that does everything works, but it is the most common way to lose
 points.
 
+Write your code in [solution.py](solution.py). The tests for each level are in [tests/](tests/).
+
 ## How to work it
 
 ```bash

@@ -2,6 +2,8 @@
 
 Medium, [LeetCode](https://leetcode.com/problems/subarray-sums-divisible-by-k/)
 
+Write your code in [solution.py](solution.py) and run `./lc.py test 974`. The tests are in [test_solution.py](test_solution.py).
+
 Asked at 5 of the 54 companies tracked (LeetCode company tags, October 2026), most often at TikTok, Meta, Amazon, Google, Bloomberg.
 
 Given an integer array `nums` and an integer `k`, return the number of non-empty **subarrays** that have a sum divisible by `k`.

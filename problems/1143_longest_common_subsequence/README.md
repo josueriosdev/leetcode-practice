@@ -2,6 +2,8 @@
 
 Medium, [LeetCode](https://leetcode.com/problems/longest-common-subsequence/)
 
+Write your code in [solution.py](solution.py) and run `./lc.py test 1143`. The tests are in [test_solution.py](test_solution.py).
+
 Asked at 11 of the 54 companies tracked (LeetCode company tags, October 2026), most often at Apple, ByteDance, ServiceNow, Morgan Stanley, DoorDash, Visa, Microsoft, Meta.
 
 Given two strings `text1` and `text2`, return the length of their longest **common subsequence**. If there is no **common subsequence**, return `0`.

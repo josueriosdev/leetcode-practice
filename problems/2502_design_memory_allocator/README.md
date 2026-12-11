@@ -2,6 +2,8 @@
 
 Medium, [LeetCode](https://leetcode.com/problems/design-memory-allocator/)
 
+Write your code in [solution.py](solution.py) and run `./lc.py test 2502`. The tests are in [test_solution.py](test_solution.py).
+
 Asked at 11 of the 54 companies tracked (LeetCode company tags, October 2026), most often at OpenAI, Capital One, Two Sigma, ByteDance, Apple, Hudson River Trading, Tesla, Roblox.
 
 You are given an integer `n` representing the size of a **0-indexed** memory array. All memory units are initially free.

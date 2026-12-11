@@ -13,6 +13,8 @@ dispatcher you can swap out, then taking a car out of service. Interviewers
 watch whether the movement rules, the per-car state and the choice of car stay
 in separate places as the requirements grow.
 
+Write your code in [solution.py](solution.py). The tests for each level are in [tests/](tests/).
+
 ## How to work it
 
 ```bash

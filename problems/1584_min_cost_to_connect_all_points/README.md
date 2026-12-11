@@ -2,6 +2,8 @@
 
 Medium, [LeetCode](https://leetcode.com/problems/min-cost-to-connect-all-points/)
 
+Write your code in [solution.py](solution.py) and run `./lc.py test 1584`. The tests are in [test_solution.py](test_solution.py).
+
 Asked at 3 of the 54 companies tracked (LeetCode company tags, October 2026), most often at Nutanix, IBM, Google.
 
 You are given an array `points` representing integer coordinates of some points on a 2D-plane, where `points[i] = [x_i, y_i]`.

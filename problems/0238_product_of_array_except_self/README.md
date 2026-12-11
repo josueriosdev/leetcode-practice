@@ -2,6 +2,8 @@
 
 Medium, [LeetCode](https://leetcode.com/problems/product-of-array-except-self/)
 
+Write your code in [solution.py](solution.py) and run `./lc.py test 238`. The tests are in [test_solution.py](test_solution.py).
+
 Asked at 13 of the 54 companies tracked (LeetCode company tags, October 2026), most often at PayPal, Nvidia, Amazon, Meta, Bloomberg, Adobe, ServiceNow, Microsoft.
 
 Given an integer array `nums`, return an array `answer` such that `answer[i]` is equal to the product of all the elements of `nums` except `nums[i]`.

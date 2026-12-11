@@ -2,6 +2,8 @@
 
 Medium, [LeetCode](https://leetcode.com/problems/rotting-oranges/)
 
+Write your code in [solution.py](solution.py) and run `./lc.py test 994`. The tests are in [test_solution.py](test_solution.py).
+
 Asked at 23 of the 54 companies tracked (LeetCode company tags, October 2026), most often at Lyft, OpenAI, Amazon, ByteDance, Adobe, Microsoft, Oracle, Salesforce.
 
 You are given an `m x n` `grid` where each cell can have one of three values:

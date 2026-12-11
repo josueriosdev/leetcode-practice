@@ -2,6 +2,8 @@
 
 Medium, [LeetCode](https://leetcode.com/problems/kth-largest-element-in-an-array/)
 
+Write your code in [solution.py](solution.py) and run `./lc.py test 215`. The tests are in [test_solution.py](test_solution.py).
+
 Asked at 14 of the 54 companies tracked (LeetCode company tags, October 2026), most often at Meta, Morgan Stanley, LinkedIn, Qualcomm, ServiceNow, Amazon, IBM, Oracle.
 
 Given an integer array `nums` and an integer `k`, return the `k^th` largest element in the array.

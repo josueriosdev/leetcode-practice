@@ -2,6 +2,8 @@
 
 Medium, [LeetCode](https://leetcode.com/problems/gas-station/)
 
+Write your code in [solution.py](solution.py) and run `./lc.py test 134`. The tests are in [test_solution.py](test_solution.py).
+
 Asked at 10 of the 54 companies tracked (LeetCode company tags, October 2026), most often at Adobe, ServiceNow, Visa, TikTok, Oracle, Goldman Sachs, Bloomberg, Amazon.
 
 There are `n` gas stations along a circular route, where the amount of gas at the `i^th` station is `gas[i]`.

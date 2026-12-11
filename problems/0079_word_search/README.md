@@ -2,6 +2,8 @@
 
 Medium, [LeetCode](https://leetcode.com/problems/word-search/)
 
+Write your code in [solution.py](solution.py) and run `./lc.py test 79`. The tests are in [test_solution.py](test_solution.py).
+
 Asked at 14 of the 54 companies tracked (LeetCode company tags, October 2026), most often at PayPal, Netflix, Uber, Atlassian, Snap, Morgan Stanley, Amazon, Oracle.
 
 Given an `m x n` grid of characters `board` and a string `word`, return `true` if `word` exists in the grid.

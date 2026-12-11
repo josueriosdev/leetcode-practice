@@ -2,6 +2,8 @@
 
 Medium, [LeetCode](https://leetcode.com/problems/subsets/)
 
+Write your code in [solution.py](solution.py) and run `./lc.py test 78`. The tests are in [test_solution.py](test_solution.py).
+
 Asked at 7 of the 54 companies tracked (LeetCode company tags, October 2026), most often at Amazon, Meta, Microsoft, Bloomberg, PayPal, Google, Oracle.
 
 Given an integer array `nums` of **unique** elements, return all possible subsets (the power set).

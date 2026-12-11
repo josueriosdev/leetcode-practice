@@ -2,6 +2,8 @@
 
 Medium, [LeetCode](https://leetcode.com/problems/search-in-rotated-sorted-array/)
 
+Write your code in [solution.py](solution.py) and run `./lc.py test 33`. The tests are in [test_solution.py](test_solution.py).
+
 Asked at 16 of the 54 companies tracked (LeetCode company tags, October 2026), most often at Nvidia, Oracle, Amazon, LinkedIn, Adobe, PayPal, Bloomberg, ByteDance.
 
 There is an integer array `nums` sorted in ascending order (with **distinct** values).

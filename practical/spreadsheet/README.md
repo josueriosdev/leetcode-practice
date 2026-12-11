@@ -11,6 +11,8 @@ that add up other cells. When a cell changes, everything that depends on it
 must show the new result. Later levels reject circular formulas, add range
 sums, and need to stay fast on big sheets.
 
+Write your code in [solution.py](solution.py). The tests for each level are in [tests/](tests/).
+
 ## How to work it
 
 ```bash

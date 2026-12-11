@@ -11,6 +11,8 @@ longest time. Then give entries an expiry time, wrap the cache in a decorator
 that remembers a function's results, and finally make it report how well it
 is working.
 
+Write your code in [solution.py](solution.py). The tests for each level are in [tests/](tests/).
+
 ## How to work it
 
 ```bash

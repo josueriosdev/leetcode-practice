@@ -11,6 +11,8 @@ the same site. You never touch the real internet. A fake web in `fake_web.py`
 answers "which links are on this page?". Later levels add dropping `#fragments`,
 a page limit, a concurrent version, and pages that fail.
 
+Write your code in [solution.py](solution.py). The tests for each level are in [tests/](tests/).
+
 ## How to work it
 
 ```bash

@@ -2,6 +2,8 @@
 
 Medium, [LeetCode](https://leetcode.com/problems/number-of-islands/)
 
+Write your code in [solution.py](solution.py) and run `./lc.py test 200`. The tests are in [test_solution.py](test_solution.py).
+
 Asked at 32 of the 54 companies tracked (LeetCode company tags, October 2026), most often at Snap, TikTok, Qualcomm, Tesla, ByteDance, ServiceNow, Oracle, Waymo.
 
 Given an `m x n` 2D binary grid `grid` which represents a map of `'1'`s (land) and `'0'`s (water), return the number of islands.

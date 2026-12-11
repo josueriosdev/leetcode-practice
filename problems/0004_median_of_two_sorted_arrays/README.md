@@ -2,6 +2,8 @@
 
 Hard, [LeetCode](https://leetcode.com/problems/median-of-two-sorted-arrays/)
 
+Write your code in [solution.py](solution.py) and run `./lc.py test 4`. The tests are in [test_solution.py](test_solution.py).
+
 Asked at 16 of the 54 companies tracked (LeetCode company tags, October 2026), most often at Rippling, Dropbox, Adobe, Meta, Bloomberg, Amazon, Google, VMware.
 
 Given two sorted arrays `nums1` and `nums2` of size `m` and `n` respectively, return **the median** of the two sorted arrays.

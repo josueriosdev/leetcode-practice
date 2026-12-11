@@ -2,6 +2,8 @@
 
 Medium, [LeetCode](https://leetcode.com/problems/network-delay-time/)
 
+Write your code in [solution.py](solution.py) and run `./lc.py test 743`. The tests are in [test_solution.py](test_solution.py).
+
 Asked at 4 of the 54 companies tracked (LeetCode company tags, October 2026), most often at Netflix, Nvidia, Google, Amazon.
 
 You are given a network of `n` nodes, labeled from `1` to `n`. You are also given `times`, a list of travel times as directed edges `times[i] = (u_i, v_i, w_i)`, where `u_i` is the source node, `v_i` is the target node, and `w_i` is the time it takes for a signal to travel from source to target.

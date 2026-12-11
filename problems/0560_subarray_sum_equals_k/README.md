@@ -2,6 +2,8 @@
 
 Medium, [LeetCode](https://leetcode.com/problems/subarray-sum-equals-k/)
 
+Write your code in [solution.py](solution.py) and run `./lc.py test 560`. The tests are in [test_solution.py](test_solution.py).
+
 Asked at 17 of the 54 companies tracked (LeetCode company tags, October 2026), most often at IBM, Bloomberg, Microsoft, Amazon, Meta, Visa, Nvidia, Apple.
 
 Given an array of integers `nums` and an integer `k`, return the total number of subarrays whose sum equals to `k`.

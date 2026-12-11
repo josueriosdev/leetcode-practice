@@ -11,6 +11,8 @@ in by deposit and moves between accounts by transfer. Later levels rank
 accounts by spending, add payments that run in the future, merge accounts, and
 look up past balances.
 
+Write your code in [solution.py](solution.py). The tests for each level are in [tests/](tests/).
+
 ## How to work it
 
 ```bash

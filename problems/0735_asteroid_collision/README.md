@@ -2,6 +2,8 @@
 
 Medium, [LeetCode](https://leetcode.com/problems/asteroid-collision/)
 
+Write your code in [solution.py](solution.py) and run `./lc.py test 735`. The tests are in [test_solution.py](test_solution.py).
+
 Asked at 15 of the 54 companies tracked (LeetCode company tags, October 2026), most often at Salesforce, Oracle, PayPal, Nutanix, Amazon, Nvidia, ServiceNow, OpenAI.
 
 We are given an array `asteroids` of integers representing asteroids in a row. The indices of the asteroid in the array represent their relative position in space.

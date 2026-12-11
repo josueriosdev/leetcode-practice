@@ -2,6 +2,8 @@
 
 Medium, [LeetCode](https://leetcode.com/problems/random-pick-with-weight/)
 
+Write your code in [solution.py](solution.py) and run `./lc.py test 528`. The tests are in [test_solution.py](test_solution.py).
+
 Asked at 10 of the 54 companies tracked (LeetCode company tags, October 2026), most often at Two Sigma, Waymo, Coinbase, LinkedIn, PayPal, Goldman Sachs, Apple, Roblox.
 
 You are given a **0-indexed** array of positive integers `w` where `w[i]` describes the **weight** of the `i^th` index.

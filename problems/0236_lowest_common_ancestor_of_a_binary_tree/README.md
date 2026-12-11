@@ -2,6 +2,8 @@
 
 Medium, [LeetCode](https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree/)
 
+Write your code in [solution.py](solution.py) and run `./lc.py test 236`. The tests are in [test_solution.py](test_solution.py).
+
 Asked at 9 of the 54 companies tracked (LeetCode company tags, October 2026), most often at Atlassian, Adobe, Amazon, LinkedIn, Oracle, Intuit, Bloomberg, Microsoft.
 
 Given a binary tree, find the lowest common ancestor (LCA) of two given nodes in the tree.

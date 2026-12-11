@@ -2,6 +2,8 @@
 
 Medium, [LeetCode](https://leetcode.com/problems/combination-sum/)
 
+Write your code in [solution.py](solution.py) and run `./lc.py test 39`. The tests are in [test_solution.py](test_solution.py).
+
 Asked at 14 of the 54 companies tracked (LeetCode company tags, October 2026), most often at Snap, ByteDance, Airbnb, ServiceNow, Bloomberg, Citadel, Meta, Google.
 
 Given an array of **distinct** integers `candidates` and a target integer `target`, return a list of all **unique combinations** of `candidates` where the chosen numbers sum to `target`. You may return the combinations in **any order**.

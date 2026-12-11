@@ -12,6 +12,8 @@ limit, and tasks that keep failing are set aside. Later levels add workers
 that go silent, waiting longer between retries, tasks that must wait for
 other tasks, and finally running everything for real on threads.
 
+Write your code in [solution.py](solution.py). The tests for each level are in [tests/](tests/).
+
 ## How to work it
 
 ```bash

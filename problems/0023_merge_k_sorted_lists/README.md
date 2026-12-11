@@ -2,6 +2,8 @@
 
 Hard, [LeetCode](https://leetcode.com/problems/merge-k-sorted-lists/)
 
+Write your code in [solution.py](solution.py) and run `./lc.py test 23`. The tests are in [test_solution.py](test_solution.py).
+
 Asked at 22 of the 54 companies tracked (LeetCode company tags, October 2026), most often at Nvidia, Oracle, Rippling, Cloudflare, Snowflake, Two Sigma, Airbnb, Amazon.
 
 You are given an array of `k` linked-lists `lists`, each linked-list is sorted in ascending order.

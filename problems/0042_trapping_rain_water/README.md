@@ -2,6 +2,8 @@
 
 Hard, [LeetCode](https://leetcode.com/problems/trapping-rain-water/)
 
+Write your code in [solution.py](solution.py) and run `./lc.py test 42`. The tests are in [test_solution.py](test_solution.py).
+
 Asked at 23 of the 54 companies tracked (LeetCode company tags, October 2026), most often at Goldman Sachs, ServiceNow, Snowflake, Amazon, Tesla, Qualcomm, Visa, Adobe.
 
 Given `n` non-negative integers representing an elevation map where the width of each bar is `1`, compute how much water it can trap after raining.

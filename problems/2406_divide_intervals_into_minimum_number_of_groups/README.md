@@ -2,6 +2,8 @@
 
 Medium, [LeetCode](https://leetcode.com/problems/divide-intervals-into-minimum-number-of-groups/)
 
+Write your code in [solution.py](solution.py) and run `./lc.py test 2406`. The tests are in [test_solution.py](test_solution.py).
+
 Asked at 1 of the 54 companies tracked (LeetCode company tags, October 2026), only at Adobe.
 
 You are given a 2D integer array `intervals` where `intervals[i] = [left_i, right_i]` represents the **inclusive** interval `[left_i, right_i]`.

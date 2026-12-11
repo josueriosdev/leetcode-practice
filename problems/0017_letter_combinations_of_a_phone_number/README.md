@@ -2,6 +2,8 @@
 
 Medium, [LeetCode](https://leetcode.com/problems/letter-combinations-of-a-phone-number/)
 
+Write your code in [solution.py](solution.py) and run `./lc.py test 17`. The tests are in [test_solution.py](test_solution.py).
+
 Asked at 18 of the 54 companies tracked (LeetCode company tags, October 2026), most often at Dropbox, LinkedIn, Tesla, Microsoft, Uber, Amazon, ServiceNow, Snap.
 
 Given a string containing digits from `2-9` inclusive, return all possible letter combinations that the number could represent. Return the answer in **any order**.

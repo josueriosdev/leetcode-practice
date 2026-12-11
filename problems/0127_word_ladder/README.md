@@ -2,6 +2,8 @@
 
 Hard, [LeetCode](https://leetcode.com/problems/word-ladder/)
 
+Write your code in [solution.py](solution.py) and run `./lc.py test 127`. The tests are in [test_solution.py](test_solution.py).
+
 Asked at 16 of the 54 companies tracked (LeetCode company tags, October 2026), most often at Snap, Yelp, LinkedIn, Apple, ByteDance, Citadel, Tesla, Adobe.
 
 A **transformation sequence** from word `beginWord` to word `endWord` using a dictionary `wordList` is a sequence of words `beginWord -> s_1 -> s_2 -> ... -> s_k` such that:

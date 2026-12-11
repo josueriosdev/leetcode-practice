@@ -2,6 +2,8 @@
 
 Medium, [LeetCode](https://leetcode.com/problems/house-robber/)
 
+Write your code in [solution.py](solution.py) and run `./lc.py test 198`. The tests are in [test_solution.py](test_solution.py).
+
 Asked at 16 of the 54 companies tracked (LeetCode company tags, October 2026), most often at Databricks, Datadog, Apple, Airbnb, ByteDance, Bloomberg, Microsoft, Amazon.
 
 You are a professional robber planning to rob houses along a street. Each house has a certain amount of money stashed, the only constraint stopping you from robbing each of them is that adjacent houses have security systems connected and **it will automatically contact the police if two adjacent houses were broken into on the same night**.

@@ -2,6 +2,8 @@
 
 Medium, [LeetCode](https://leetcode.com/problems/longest-increasing-subsequence/)
 
+Write your code in [solution.py](solution.py) and run `./lc.py test 300`. The tests are in [test_solution.py](test_solution.py).
+
 Asked at 12 of the 54 companies tracked (LeetCode company tags, October 2026), most often at PayPal, ByteDance, Morgan Stanley, Intuit, Microsoft, Nvidia, Oracle, Visa.
 
 Given an integer array `nums`, return the length of the longest **strictly increasing subsequence**.

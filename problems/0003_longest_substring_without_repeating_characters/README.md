@@ -2,6 +2,8 @@
 
 Medium, [LeetCode](https://leetcode.com/problems/longest-substring-without-repeating-characters/)
 
+Write your code in [solution.py](solution.py) and run `./lc.py test 3`. The tests are in [test_solution.py](test_solution.py).
+
 Asked at 26 of the 54 companies tracked (LeetCode company tags, October 2026), most often at Adobe, Visa, Yelp, ServiceNow, Netflix, Qualcomm, IBM, Nvidia.
 
 Given a string `s`, find the length of the **longest substring** without duplicate characters.

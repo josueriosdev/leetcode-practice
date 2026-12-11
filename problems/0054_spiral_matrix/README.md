@@ -2,6 +2,8 @@
 
 Medium, [LeetCode](https://leetcode.com/problems/spiral-matrix/)
 
+Write your code in [solution.py](solution.py) and run `./lc.py test 54`. The tests are in [test_solution.py](test_solution.py).
+
 Asked at 17 of the 54 companies tracked (LeetCode company tags, October 2026), most often at Capital One, Morgan Stanley, Oracle, Adobe, TikTok, Visa, Nutanix, Bloomberg.
 
 Given an `m x n` `matrix`, return all elements of the `matrix` in spiral order.

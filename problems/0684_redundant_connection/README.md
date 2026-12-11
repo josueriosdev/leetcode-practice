@@ -2,6 +2,8 @@
 
 Medium, [LeetCode](https://leetcode.com/problems/redundant-connection/)
 
+Write your code in [solution.py](solution.py) and run `./lc.py test 684`. The tests are in [test_solution.py](test_solution.py).
+
 Asked at 4 of the 54 companies tracked (LeetCode company tags, October 2026), most often at Oracle, Microsoft, Google, Amazon.
 
 In this problem, a tree is an **undirected graph** that is connected and has no cycles.

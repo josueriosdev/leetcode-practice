@@ -2,6 +2,8 @@
 
 Medium, [LeetCode](https://leetcode.com/problems/group-anagrams/)
 
+Write your code in [solution.py](solution.py) and run `./lc.py test 49`. The tests are in [test_solution.py](test_solution.py).
+
 Asked at 20 of the 54 companies tracked (LeetCode company tags, October 2026), most often at Adobe, Yelp, Workday, Nvidia, Oracle, Nutanix, Visa, Apple.
 
 Given an array of strings `strs`, group the anagrams together. You can return the answer in **any order**.

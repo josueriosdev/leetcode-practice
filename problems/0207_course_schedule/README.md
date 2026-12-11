@@ -2,6 +2,8 @@
 
 Medium, [LeetCode](https://leetcode.com/problems/course-schedule/)
 
+Write your code in [solution.py](solution.py) and run `./lc.py test 207`. The tests are in [test_solution.py](test_solution.py).
+
 Asked at 21 of the 54 companies tracked (LeetCode company tags, October 2026), most often at Yelp, ByteDance, Snowflake, Amazon, TikTok, Roblox, Cloudflare, Oracle.
 
 There are a total of `numCourses` courses you have to take, labeled from `0` to `numCourses - 1`. You are given an array `prerequisites` where `prerequisites[i] = [a_i, b_i]` indicates that you **must** take course `b_i` first if you want to take course `a_i`.

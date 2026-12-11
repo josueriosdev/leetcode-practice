@@ -2,6 +2,8 @@
 
 Medium, [LeetCode](https://leetcode.com/problems/decode-string/)
 
+Write your code in [solution.py](solution.py) and run `./lc.py test 394`. The tests are in [test_solution.py](test_solution.py).
+
 Asked at 12 of the 54 companies tracked (LeetCode company tags, October 2026), most often at Yelp, TikTok, Bloomberg, Nutanix, Oracle, Nvidia, ByteDance, PayPal.
 
 Given an encoded string, return its decoded string.

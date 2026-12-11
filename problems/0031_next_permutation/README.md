@@ -2,6 +2,8 @@
 
 Medium, [LeetCode](https://leetcode.com/problems/next-permutation/)
 
+Write your code in [solution.py](solution.py) and run `./lc.py test 31`. The tests are in [test_solution.py](test_solution.py).
+
 Asked at 14 of the 54 companies tracked (LeetCode company tags, October 2026), most often at Adobe, Meta, Bloomberg, Stripe, Microsoft, Amazon, ServiceNow, Citadel.
 
 A **permutation** of an array of integers is an arrangement of its members into a sequence or linear order.

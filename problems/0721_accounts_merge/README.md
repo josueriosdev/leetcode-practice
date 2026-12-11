@@ -2,6 +2,8 @@
 
 Medium, [LeetCode](https://leetcode.com/problems/accounts-merge/)
 
+Write your code in [solution.py](solution.py) and run `./lc.py test 721`. The tests are in [test_solution.py](test_solution.py).
+
 Asked at 11 of the 54 companies tracked (LeetCode company tags, October 2026), most often at Airbnb, Bloomberg, ByteDance, Goldman Sachs, LinkedIn, Rippling, Pinterest, Amazon.
 
 You are given a list of `accounts` where each element `accounts[i]` is a list of strings, where the first element `accounts[i][0]` is a name, and the rest of the elements are **emails** representing emails of the account.

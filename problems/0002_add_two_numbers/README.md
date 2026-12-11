@@ -2,6 +2,8 @@
 
 Medium, [LeetCode](https://leetcode.com/problems/add-two-numbers/)
 
+Write your code in [solution.py](solution.py) and run `./lc.py test 2`. The tests are in [test_solution.py](test_solution.py).
+
 Asked at 15 of the 54 companies tracked (LeetCode company tags, October 2026), most often at Adobe, Bloomberg, Microsoft, Amazon, Google, Meta, Jane Street, Airbnb.
 
 You are given two **non-empty** linked lists representing two non-negative integers. The digits are stored in **reverse order**, and each of their nodes contains a single digit. Add the two numbers and return the sum as a linked list.

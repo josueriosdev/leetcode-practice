@@ -2,6 +2,8 @@
 
 Medium, [LeetCode](https://leetcode.com/problems/container-with-most-water/)
 
+Write your code in [solution.py](solution.py) and run `./lc.py test 11`. The tests are in [test_solution.py](test_solution.py).
+
 Asked at 18 of the 54 companies tracked (LeetCode company tags, October 2026), most often at Workday, ServiceNow, Bloomberg, Nvidia, Amazon, Meta, Microsoft, Google.
 
 You are given an integer array `height` of length `n`. There are `n` vertical lines drawn such that the two endpoints of the `i^th` line are `(i, 0)` and `(i, height[i])`.

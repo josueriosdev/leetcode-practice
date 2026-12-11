@@ -2,6 +2,8 @@
 
 Medium, [LeetCode](https://leetcode.com/problems/insert-delete-getrandom-o1/)
 
+Write your code in [solution.py](solution.py) and run `./lc.py test 380`. The tests are in [test_solution.py](test_solution.py).
+
 Asked at 14 of the 54 companies tracked (LeetCode company tags, October 2026), most often at Yelp, Citadel, LinkedIn, Apple, Bloomberg, Snowflake, Amazon, Nvidia.
 
 Implement the `RandomizedSet` class:

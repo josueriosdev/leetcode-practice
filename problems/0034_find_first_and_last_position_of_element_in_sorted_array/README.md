@@ -2,6 +2,8 @@
 
 Medium, [LeetCode](https://leetcode.com/problems/find-first-and-last-position-of-element-in-sorted-array/)
 
+Write your code in [solution.py](solution.py) and run `./lc.py test 34`. The tests are in [test_solution.py](test_solution.py).
+
 Asked at 14 of the 54 companies tracked (LeetCode company tags, October 2026), most often at Instacart, LinkedIn, TikTok, Amazon, Apple, Bloomberg, Oracle, Citadel.
 
 Given an array of integers `nums` sorted in non-decreasing order, find the starting and ending position of a given `target` value.

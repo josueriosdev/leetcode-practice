@@ -2,6 +2,8 @@
 
 Medium, [LeetCode](https://leetcode.com/problems/time-based-key-value-store/)
 
+Write your code in [solution.py](solution.py) and run `./lc.py test 981`. The tests are in [test_solution.py](test_solution.py).
+
 Asked at 16 of the 54 companies tracked (LeetCode company tags, October 2026), most often at Coinbase, Netflix, Lyft, Citadel, OpenAI, Databricks, Instacart, Apple.
 
 Design a time-based key-value data structure that can store multiple values for the same key at different time stamps and retrieve the key's value at a certain timestamp.

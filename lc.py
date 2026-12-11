@@ -285,6 +285,8 @@ README_TEMPLATE = """# {id}. {title}
 
 {difficulty}, [LeetCode]({url})
 
+Write your code in [solution.py](solution.py) and run `./lc.py test {num}`. The tests are in [test_solution.py](test_solution.py).
+
 {content}
 
 ## Notes
@@ -310,7 +312,7 @@ def cmd_add(args):
     url = f"https://leetcode.com/problems/{q['titleSlug']}/"
     (folder / "README.md").write_text(README_TEMPLATE.format(
         id=q["questionFrontendId"], title=q["title"], difficulty=q["difficulty"],
-        url=url, content=converter.result()))
+        url=url, num=num, content=converter.result()))
     (folder / "solution.py").write_text(stub)
     (folder / START_DIR).mkdir()
     (folder / START_DIR / "solution.py").write_text(stub)

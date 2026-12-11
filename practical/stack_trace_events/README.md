@@ -17,6 +17,8 @@ format that tools like flame graphs and timeline viewers read. Later levels
 add recursion, a noise filter for functions that only show up for a moment,
 and a streaming version that emits events as samples arrive.
 
+Write your code in [solution.py](solution.py). The tests for each level are in [tests/](tests/).
+
 ## How to work it
 
 ```bash

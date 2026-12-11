@@ -2,6 +2,8 @@
 
 Medium, [LeetCode](https://leetcode.com/problems/koko-eating-bananas/)
 
+Write your code in [solution.py](solution.py) and run `./lc.py test 875`. The tests are in [test_solution.py](test_solution.py).
+
 Asked at 16 of the 54 companies tracked (LeetCode company tags, October 2026), most often at DoorDash, Adobe, Amazon, Oracle, Netflix, Google, Nvidia, Meta.
 
 Koko loves to eat bananas. There are `n` piles of bananas, the `i^th` pile has `piles[i]` bananas. The guards have gone and will come back in `h` hours.

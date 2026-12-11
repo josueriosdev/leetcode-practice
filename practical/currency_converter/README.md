@@ -11,6 +11,8 @@ answer questions about converting money. The levels go from reading rates
 directly, to converting between currencies that have no direct rate, to
 finding the best deal, and end with input you cannot trust.
 
+Write your code in [solution.py](solution.py). The tests for each level are in [tests/](tests/).
+
 ## How to work it
 
 ```bash

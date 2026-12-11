@@ -2,6 +2,8 @@
 
 Medium, [LeetCode](https://leetcode.com/problems/min-stack/)
 
+Write your code in [solution.py](solution.py) and run `./lc.py test 155`. The tests are in [test_solution.py](test_solution.py).
+
 Asked at 14 of the 54 companies tracked (LeetCode company tags, October 2026), most often at Snap, Lyft, Oracle, Snowflake, Amazon, Nvidia, Citadel, Microsoft.
 
 Design a stack that supports push, pop, top, and retrieving the minimum element in constant time.

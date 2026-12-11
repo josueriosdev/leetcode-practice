@@ -10,6 +10,8 @@ Build a small in-memory database. Each record is found by a `key` and holds
 any number of `field -> value` pairs, like a row with named columns. Every key,
 field and value is a string. Later levels add scans, expiry and reading the past.
 
+Write your code in [solution.py](solution.py). The tests for each level are in [tests/](tests/).
+
 ## How to work it
 
 ```bash

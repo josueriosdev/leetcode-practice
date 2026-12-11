@@ -2,6 +2,8 @@
 
 Medium, [LeetCode](https://leetcode.com/problems/replace-words/)
 
+Write your code in [solution.py](solution.py) and run `./lc.py test 648`. The tests are in [test_solution.py](test_solution.py).
+
 Asked at 1 of the 54 companies tracked (LeetCode company tags, October 2026), only at Nvidia.
 
 In English, we have a concept called **root**, which can be followed by some other word to form another longer word - let's call this word **derivative**. For example, when the **root** `"help"` is followed by the word `"ful"`, we can form a derivative `"helpful"`.

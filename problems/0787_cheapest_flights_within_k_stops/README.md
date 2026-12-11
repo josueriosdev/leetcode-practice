@@ -2,6 +2,8 @@
 
 Medium, [LeetCode](https://leetcode.com/problems/cheapest-flights-within-k-stops/)
 
+Write your code in [solution.py](solution.py) and run `./lc.py test 787`. The tests are in [test_solution.py](test_solution.py).
+
 Asked at 12 of the 54 companies tracked (LeetCode company tags, October 2026), most often at Stripe, TikTok, Airbnb, Snowflake, Snap, Intuit, Bloomberg, Amazon.
 
 There are `n` cities connected by some number of flights. You are given an array `flights` where `flights[i] = [from_i, to_i, price_i]` indicates that there is a flight from city `from_i` to city `to_i` with cost `price_i`.

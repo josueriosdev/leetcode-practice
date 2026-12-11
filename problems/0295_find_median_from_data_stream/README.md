@@ -2,6 +2,8 @@
 
 Hard, [LeetCode](https://leetcode.com/problems/find-median-from-data-stream/)
 
+Write your code in [solution.py](solution.py) and run `./lc.py test 295`. The tests are in [test_solution.py](test_solution.py).
+
 Asked at 15 of the 54 companies tracked (LeetCode company tags, October 2026), most often at Citadel, Adobe, Intuit, PayPal, TikTok, Oracle, Amazon, Pinterest.
 
 The **median** is the middle value in an ordered integer list. If the size of the list is even, there is no middle value, and the median is the mean of the two middle values.

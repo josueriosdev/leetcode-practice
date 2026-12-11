@@ -2,6 +2,8 @@
 
 Medium, [LeetCode](https://leetcode.com/problems/3sum/)
 
+Write your code in [solution.py](solution.py) and run `./lc.py test 15`. The tests are in [test_solution.py](test_solution.py).
+
 Asked at 18 of the 54 companies tracked (LeetCode company tags, October 2026), most often at Visa, Adobe, Cloudflare, Meta, Amazon, Qualcomm, Microsoft, Bloomberg.
 
 Given an integer array nums, return all the triplets `[nums[i], nums[j], nums[k]]` such that `i != j`, `i != k`, and `j != k`, and `nums[i] + nums[j] + nums[k] == 0`.

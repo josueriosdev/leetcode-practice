@@ -11,6 +11,8 @@ which files exist and who owns them. File contents are not stored, only names
 and sizes. Later levels add search, users with storage limits, merging users,
 and backups.
 
+Write your code in [solution.py](solution.py). The tests for each level are in [tests/](tests/).
+
 ## How to work it
 
 ```bash

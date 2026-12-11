@@ -2,6 +2,8 @@
 
 Medium, [LeetCode](https://leetcode.com/problems/maximum-subarray/)
 
+Write your code in [solution.py](solution.py) and run `./lc.py test 53`. The tests are in [test_solution.py](test_solution.py).
+
 Asked at 17 of the 54 companies tracked (LeetCode company tags, October 2026), most often at LinkedIn, Nvidia, Visa, Meta, Microsoft, ServiceNow, Amazon, Oracle.
 
 Given an integer array `nums`, find the subarray with the largest sum, and return its sum.

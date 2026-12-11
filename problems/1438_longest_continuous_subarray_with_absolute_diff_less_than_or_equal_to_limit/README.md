@@ -2,6 +2,8 @@
 
 Medium, [LeetCode](https://leetcode.com/problems/longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit/)
 
+Write your code in [solution.py](solution.py) and run `./lc.py test 1438`. The tests are in [test_solution.py](test_solution.py).
+
 Asked at 5 of the 54 companies tracked (LeetCode company tags, October 2026), most often at Uber, Capital One, Visa, Google, Amazon.
 
 You are given an array of integers `nums` and an integer `limit`.

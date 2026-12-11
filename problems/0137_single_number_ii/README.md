@@ -2,6 +2,8 @@
 
 Medium, [LeetCode](https://leetcode.com/problems/single-number-ii/)
 
+Write your code in [solution.py](solution.py) and run `./lc.py test 137`. The tests are in [test_solution.py](test_solution.py).
+
 Asked at 4 of the 54 companies tracked (LeetCode company tags, October 2026), most often at Bloomberg, Microsoft, Google, Amazon.
 
 Given an integer array `nums` where every element appears **three times** except for one, which appears **exactly once**. Find the single element and return it.

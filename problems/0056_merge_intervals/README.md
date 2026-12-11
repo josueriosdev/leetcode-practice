@@ -2,6 +2,8 @@
 
 Medium, [LeetCode](https://leetcode.com/problems/merge-intervals/)
 
+Write your code in [solution.py](solution.py) and run `./lc.py test 56`. The tests are in [test_solution.py](test_solution.py).
+
 Asked at 36 of the 54 companies tracked (LeetCode company tags, October 2026), most often at Tesla, Nutanix, IBM, Yelp, Adobe, Citadel, Apple, Netflix.
 
 Given an array of `intervals` where `intervals[i] = [start_i, end_i]`, merge all overlapping intervals, and return an array of the non-overlapping intervals that cover all the intervals in the input.

@@ -2,6 +2,8 @@
 
 Medium, [LeetCode](https://leetcode.com/problems/jump-game/)
 
+Write your code in [solution.py](solution.py) and run `./lc.py test 55`. The tests are in [test_solution.py](test_solution.py).
+
 Asked at 14 of the 54 companies tracked (LeetCode company tags, October 2026), most often at Adobe, Meta, Morgan Stanley, Bloomberg, Amazon, ByteDance, Google, Nvidia.
 
 You are given an integer array `nums`. You are initially positioned at the array's **first index**, and each element in the array represents your maximum jump length at that position.

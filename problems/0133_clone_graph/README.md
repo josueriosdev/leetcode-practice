@@ -2,6 +2,8 @@
 
 Medium, [LeetCode](https://leetcode.com/problems/clone-graph/)
 
+Write your code in [solution.py](solution.py) and run `./lc.py test 133`. The tests are in [test_solution.py](test_solution.py).
+
 Asked at 7 of the 54 companies tracked (LeetCode company tags, October 2026), most often at Nutanix, ByteDance, Nvidia, Oracle, Amazon, Google, Meta.
 
 Given a reference of a node in a **connected** undirected graph.

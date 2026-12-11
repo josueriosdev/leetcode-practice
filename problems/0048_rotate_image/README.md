@@ -2,6 +2,8 @@
 
 Medium, [LeetCode](https://leetcode.com/problems/rotate-image/)
 
+Write your code in [solution.py](solution.py) and run `./lc.py test 48`. The tests are in [test_solution.py](test_solution.py).
+
 Asked at 16 of the 54 companies tracked (LeetCode company tags, October 2026), most often at Qualcomm, Nutanix, Roblox, Capital One, Bloomberg, Visa, Nvidia, ByteDance.
 
 You are given an `n x n` 2D `matrix` representing an image, rotate the image by **90** degrees (clockwise).

@@ -2,6 +2,8 @@
 
 Hard, [LeetCode](https://leetcode.com/problems/lfu-cache/)
 
+Write your code in [solution.py](solution.py) and run `./lc.py test 460`. The tests are in [test_solution.py](test_solution.py).
+
 Asked at 15 of the 54 companies tracked (LeetCode company tags, October 2026), most often at Citadel, Salesforce, Oracle, Nutanix, PayPal, ServiceNow, Snap, Netflix.
 
 Design and implement a data structure for a Least Frequently Used (LFU) cache.

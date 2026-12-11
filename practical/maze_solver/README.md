@@ -22,6 +22,8 @@ without AI. After that, use one if you like, and read every line it gives you
 before you accept it. Candidates report that explaining the code matters as
 much as passing the tests.
 
+Write your code in the [maze/](maze/) package. The tests for each level are in [tests/](tests/).
+
 ## How to work it
 
 ```bash

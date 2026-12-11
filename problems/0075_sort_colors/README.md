@@ -2,6 +2,8 @@
 
 Medium, [LeetCode](https://leetcode.com/problems/sort-colors/)
 
+Write your code in [solution.py](solution.py) and run `./lc.py test 75`. The tests are in [test_solution.py](test_solution.py).
+
 Asked at 15 of the 54 companies tracked (LeetCode company tags, October 2026), most often at Morgan Stanley, Amazon, Adobe, Nvidia, ServiceNow, Visa, Bloomberg, Oracle.
 
 You are given an array `nums` with `n` objects colored red, white, or blue, sort them **in-place** so that objects of the same color are adjacent, with the colors in the order red, white, and blue.

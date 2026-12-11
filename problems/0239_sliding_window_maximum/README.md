@@ -2,6 +2,8 @@
 
 Hard, [LeetCode](https://leetcode.com/problems/sliding-window-maximum/)
 
+Write your code in [solution.py](solution.py) and run `./lc.py test 239`. The tests are in [test_solution.py](test_solution.py).
+
 Asked at 17 of the 54 companies tracked (LeetCode company tags, October 2026), most often at Citadel, Nutanix, Oracle, ServiceNow, Nvidia, Microsoft, Wayfair, Bloomberg.
 
 You are given an array of integers `nums`, there is a sliding window of size `k` which is moving from the very left of the array to the very right. You can only see the `k` numbers in the window. Each time the sliding window moves right by one position.

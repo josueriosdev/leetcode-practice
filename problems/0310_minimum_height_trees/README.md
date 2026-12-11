@@ -2,6 +2,8 @@
 
 Medium, [LeetCode](https://leetcode.com/problems/minimum-height-trees/)
 
+Write your code in [solution.py](solution.py) and run `./lc.py test 310`. The tests are in [test_solution.py](test_solution.py).
+
 Asked at 2 of the 54 companies tracked (LeetCode company tags, October 2026), most often at Google, Amazon.
 
 A tree is an undirected graph in which any two vertices are connected by exactly one path. In other words, any connected graph without simple cycles is a tree.

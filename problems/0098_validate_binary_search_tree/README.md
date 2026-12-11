@@ -2,6 +2,8 @@
 
 Medium, [LeetCode](https://leetcode.com/problems/validate-binary-search-tree/)
 
+Write your code in [solution.py](solution.py) and run `./lc.py test 98`. The tests are in [test_solution.py](test_solution.py).
+
 Asked at 10 of the 54 companies tracked (LeetCode company tags, October 2026), most often at Bloomberg, Lyft, Amazon, Citadel, Microsoft, Oracle, Meta, Google.
 
 Given the `root` of a binary tree, determine if it is a valid binary search tree (BST).

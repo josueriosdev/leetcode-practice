@@ -2,6 +2,8 @@
 
 Medium, [LeetCode](https://leetcode.com/problems/simplify-path/)
 
+Write your code in [solution.py](solution.py) and run `./lc.py test 71`. The tests are in [test_solution.py](test_solution.py).
+
 Asked at 12 of the 54 companies tracked (LeetCode company tags, October 2026), most often at Visa, Capital One, Snowflake, OpenAI, Oracle, Roblox, ServiceNow, Bloomberg.
 
 You are given an absolute path for a Unix-style file system, which always begins with a slash `'/'`. Your task is to transform this absolute path into its **simplified canonical path**.

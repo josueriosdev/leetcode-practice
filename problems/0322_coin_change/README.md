@@ -2,6 +2,8 @@
 
 Medium, [LeetCode](https://leetcode.com/problems/coin-change/)
 
+Write your code in [solution.py](solution.py) and run `./lc.py test 322`. The tests are in [test_solution.py](test_solution.py).
+
 Asked at 16 of the 54 companies tracked (LeetCode company tags, October 2026), most often at Datadog, Pinterest, PayPal, Intuit, ServiceNow, Qualcomm, Bloomberg, Adobe.
 
 You are given an integer array `coins` representing coins of different denominations and an integer `amount` representing a total amount of money.

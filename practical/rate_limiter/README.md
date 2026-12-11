@@ -11,6 +11,8 @@ allowed or rejected because the client has sent too many. You start with the
 simplest counting rule, then a stricter one, then per-endpoint limits that tell
 the caller how long to wait, then a mix of both counting rules in one limiter.
 
+Write your code in [solution.py](solution.py). The tests for each level are in [tests/](tests/).
+
 ## How to work it
 
 ```bash

@@ -2,6 +2,8 @@
 
 Medium, [LeetCode](https://leetcode.com/problems/simple-bank-system/)
 
+Write your code in [solution.py](solution.py) and run `./lc.py test 2043`. The tests are in [test_solution.py](test_solution.py).
+
 Asked at 7 of the 54 companies tracked (LeetCode company tags, October 2026), most often at Capital One, Coinbase, Dropbox, Airbnb, Instacart, Stripe, Oracle.
 
 You have been tasked with writing a program for a popular bank that will automate all its incoming transactions (transfer, deposit, and withdraw). The bank has `n` accounts numbered from `1` to `n`. The initial balance of each account is stored in a **0-indexed** integer array `balance`, with the `(i + 1)^th` account having an initial balance of `balance[i]`.

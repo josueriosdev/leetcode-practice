@@ -11,6 +11,8 @@ later, even in a different object or after the saved position has been written
 to disk and read back. You start with a single list, then chain several
 sources together, then read from real files.
 
+Write your code in [solution.py](solution.py). The tests for each level are in [tests/](tests/).
+
 ## How to work it
 
 ```bash
