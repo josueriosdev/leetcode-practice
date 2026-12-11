@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="420" viewBox="0 0 760 420" font-family="Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="k" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#111827"/></marker>
+    <marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#f59e0b"/></marker>
+    <marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#9ca3af"/></marker>
+  </defs>
+  <rect width="760" height="420" fill="#ffffff"/>
+  <text x="20" y="30" text-anchor="start" font-size="17" fill="#111827" font-weight="bold">Choosing 3 of [a, b, c, d] with pruning</text>
+  <line x1="380" y1="87.0" x2="170" y2="136.0" stroke="#111827" stroke-width="1.5" marker-end="url(#k)"/>
+  <line x1="380" y1="87.0" x2="450" y2="136.0" stroke="#111827" stroke-width="1.5" marker-end="url(#k)"/>
+  <line x1="380" y1="87.0" x2="610" y2="136.0" stroke="#9ca3af" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#g)"/>
+  <line x1="380" y1="87.0" x2="705" y2="136.0" stroke="#9ca3af" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#g)"/>
+  <line x1="170" y1="172.0" x2="90" y2="221.0" stroke="#111827" stroke-width="1.5" marker-end="url(#k)"/>
+  <line x1="170" y1="172.0" x2="230" y2="221.0" stroke="#111827" stroke-width="1.5" marker-end="url(#k)"/>
+  <line x1="170" y1="172.0" x2="330" y2="221.0" stroke="#9ca3af" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#g)"/>
+  <line x1="450" y1="172.0" x2="450" y2="221.0" stroke="#111827" stroke-width="1.5" marker-end="url(#k)"/>
+  <line x1="450" y1="172.0" x2="560" y2="221.0" stroke="#9ca3af" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#g)"/>
+  <line x1="90" y1="257.0" x2="50" y2="306.0" stroke="#111827" stroke-width="1.5" marker-end="url(#k)"/>
+  <line x1="90" y1="257.0" x2="130" y2="306.0" stroke="#111827" stroke-width="1.5" marker-end="url(#k)"/>
+  <line x1="230" y1="257.0" x2="230" y2="306.0" stroke="#111827" stroke-width="1.5" marker-end="url(#k)"/>
+  <line x1="450" y1="257.0" x2="450" y2="306.0" stroke="#111827" stroke-width="1.5" marker-end="url(#k)"/>
+  <rect x="347.0" y="53.0" width="66" height="34" rx="5" fill="#ffffff" stroke="#111827" stroke-width="1.5"/><text x="380.0" y="75.4" text-anchor="middle" font-size="15" fill="#111827">[ ]</text>
+  <rect x="137.0" y="138.0" width="66" height="34" rx="5" fill="#ffffff" stroke="#111827" stroke-width="1.5"/><text x="170.0" y="160.4" text-anchor="middle" font-size="15" fill="#111827">a</text>
+  <rect x="417.0" y="138.0" width="66" height="34" rx="5" fill="#ffffff" stroke="#111827" stroke-width="1.5"/><text x="450.0" y="160.4" text-anchor="middle" font-size="15" fill="#111827">b</text>
+  <rect x="577.0" y="138.0" width="66" height="34" rx="5" fill="#e5e7eb" stroke="#9ca3af" stroke-width="1.5" stroke-dasharray="4 3"/><text x="610.0" y="160.4" text-anchor="middle" font-size="15" fill="#6b7280">c</text>
+  <rect x="672.0" y="138.0" width="66" height="34" rx="5" fill="#e5e7eb" stroke="#9ca3af" stroke-width="1.5" stroke-dasharray="4 3"/><text x="705.0" y="160.4" text-anchor="middle" font-size="15" fill="#6b7280">d</text>
+  <rect x="57.0" y="223.0" width="66" height="34" rx="5" fill="#ffffff" stroke="#111827" stroke-width="1.5"/><text x="90.0" y="245.4" text-anchor="middle" font-size="15" fill="#111827">a b</text>
+  <rect x="197.0" y="223.0" width="66" height="34" rx="5" fill="#ffffff" stroke="#111827" stroke-width="1.5"/><text x="230.0" y="245.4" text-anchor="middle" font-size="15" fill="#111827">a c</text>
+  <rect x="297.0" y="223.0" width="66" height="34" rx="5" fill="#e5e7eb" stroke="#9ca3af" stroke-width="1.5" stroke-dasharray="4 3"/><text x="330.0" y="245.4" text-anchor="middle" font-size="15" fill="#6b7280">a d</text>
+  <rect x="417.0" y="223.0" width="66" height="34" rx="5" fill="#ffffff" stroke="#111827" stroke-width="1.5"/><text x="450.0" y="245.4" text-anchor="middle" font-size="15" fill="#111827">b c</text>
+  <rect x="527.0" y="223.0" width="66" height="34" rx="5" fill="#e5e7eb" stroke="#9ca3af" stroke-width="1.5" stroke-dasharray="4 3"/><text x="560.0" y="245.4" text-anchor="middle" font-size="15" fill="#6b7280">b d</text>
+  <rect x="17.0" y="308.0" width="66" height="34" rx="5" fill="#f59e0b" stroke="#111827" stroke-width="1.5"/><text x="50.0" y="330.4" text-anchor="middle" font-size="15" fill="#111827">a b c</text>
+  <rect x="97.0" y="308.0" width="66" height="34" rx="5" fill="#f59e0b" stroke="#111827" stroke-width="1.5"/><text x="130.0" y="330.4" text-anchor="middle" font-size="15" fill="#111827">a b d</text>
+  <rect x="197.0" y="308.0" width="66" height="34" rx="5" fill="#f59e0b" stroke="#111827" stroke-width="1.5"/><text x="230.0" y="330.4" text-anchor="middle" font-size="15" fill="#111827">a c d</text>
+  <rect x="417.0" y="308.0" width="66" height="34" rx="5" fill="#f59e0b" stroke="#111827" stroke-width="1.5"/><text x="450.0" y="330.4" text-anchor="middle" font-size="15" fill="#111827">b c d</text>
+  <text x="530" y="300" text-anchor="start" font-size="15" fill="#111827">Amber leaves are the</text>
+  <text x="530" y="322" text-anchor="start" font-size="15" fill="#111827">4 answers.</text>
+  <text x="20" y="382" text-anchor="start" font-size="15" fill="#111827">Gray dashed branches are pruned because fewer items remain after them than slots left to fill.</text>
+  <text x="20" y="404" text-anchor="start" font-size="15" fill="#111827">For example, after choosing a, starting at d leaves only d for 2 open slots.</text>
+</svg>

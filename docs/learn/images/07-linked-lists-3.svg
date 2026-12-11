@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="340" viewBox="0 0 760 340" font-family="Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="k" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#111827"/></marker>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#f59e0b"/></marker>
+  </defs>
+  <rect width="760" height="340" fill="#ffffff"/>
+  <text x="20" y="28" font-size="17" font-weight="bold" fill="#111827">Merging two sorted lists, partway through</text>
+  <g font-size="16">
+    <text x="20" y="98" fill="#111827">list a</text>
+    <rect x="120" y="75" width="50" height="34" rx="5" fill="#e5e7eb" stroke="#9ca3af" stroke-width="1.5"/><text x="145" y="98" text-anchor="middle" fill="#6b7280">1</text>
+    <rect x="220" y="75" width="50" height="34" rx="5" fill="#ffffff" stroke="#f59e0b" stroke-width="4"/><text x="245" y="98" text-anchor="middle" fill="#111827">4</text>
+    <rect x="320" y="75" width="50" height="34" rx="5" fill="#ffffff" stroke="#111827" stroke-width="1.5"/><text x="345" y="98" text-anchor="middle" fill="#111827">6</text>
+    <text x="245" y="66" text-anchor="middle" font-size="15" fill="#2563eb">a</text>
+    <text x="20" y="178" fill="#111827">list b</text>
+    <rect x="120" y="155" width="50" height="34" rx="5" fill="#e5e7eb" stroke="#9ca3af" stroke-width="1.5"/><text x="145" y="178" text-anchor="middle" fill="#6b7280">2</text>
+    <rect x="220" y="155" width="50" height="34" rx="5" fill="#e5e7eb" stroke="#9ca3af" stroke-width="1.5"/><text x="245" y="178" text-anchor="middle" fill="#6b7280">3</text>
+    <rect x="320" y="155" width="50" height="34" rx="5" fill="#ffffff" stroke="#111827" stroke-width="1.5"/><text x="345" y="178" text-anchor="middle" fill="#111827">7</text>
+    <text x="345" y="146" text-anchor="middle" font-size="15" fill="#2563eb">b</text>
+    <text x="20" y="283" fill="#111827">merged</text>
+    <rect x="120" y="260" width="64" height="34" rx="5" fill="#ffffff" stroke="#2563eb" stroke-width="2" stroke-dasharray="6 4"/><text x="152" y="283" text-anchor="middle" fill="#2563eb">dummy</text>
+    <rect x="240" y="260" width="50" height="34" rx="5" fill="#2563eb" stroke="#111827" stroke-width="1.5"/><text x="265" y="283" text-anchor="middle" fill="#ffffff">1</text>
+    <rect x="340" y="260" width="50" height="34" rx="5" fill="#2563eb" stroke="#111827" stroke-width="1.5"/><text x="365" y="283" text-anchor="middle" fill="#ffffff">2</text>
+    <rect x="440" y="260" width="50" height="34" rx="5" fill="#2563eb" stroke="#111827" stroke-width="1.5"/><text x="465" y="283" text-anchor="middle" fill="#ffffff">3</text>
+    <text x="465" y="251" text-anchor="middle" font-size="15" fill="#2563eb">tail</text>
+  </g>
+  <g stroke="#111827" stroke-width="1.5" marker-end="url(#k)">
+    <line x1="170" y1="92" x2="218" y2="92"/><line x1="270" y1="92" x2="318" y2="92"/>
+    <line x1="170" y1="172" x2="218" y2="172"/><line x1="270" y1="172" x2="318" y2="172"/>
+    <line x1="184" y1="277" x2="238" y2="277"/><line x1="290" y1="277" x2="338" y2="277"/><line x1="390" y1="277" x2="438" y2="277"/>
+  </g>
+  <path d="M490,270 C560,230 300,150 262,113" fill="none" stroke="#f59e0b" stroke-width="2.5" stroke-dasharray="7 5" marker-end="url(#a)"/>
+  <g font-size="15" fill="#111827">
+    <text x="430" y="92">Compare the heads: 4 is smaller than 7,</text>
+    <text x="430" y="114">so tail.next = a, then move a and tail</text>
+    <text x="430" y="136">forward by one.</text>
+    <text x="520" y="283">Gray nodes are already merged.</text>
+    <text x="520" y="305">When one list runs out,</text>
+    <text x="520" y="327">attach the rest of the other.</text>
+  </g>
+</svg>

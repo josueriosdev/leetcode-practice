@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="400" viewBox="0 0 740 400" font-family="Helvetica, Arial, sans-serif" font-size="16">
+  <rect width="740" height="400" fill="#ffffff"/>
+  <defs>
+    <marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker>
+    <marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker>
+    <marker id="aa" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#f59e0b"/></marker>
+    <marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#111827"/></marker>
+  </defs>
+  <text x="246" y="26" text-anchor="end" fill="#6b7280" font-size="15">bit index</text>
+  <text x="285.0" y="26" text-anchor="middle" fill="#6b7280" font-size="15">3</text>
+  <text x="335.0" y="26" text-anchor="middle" fill="#6b7280" font-size="15">2</text>
+  <text x="385.0" y="26" text-anchor="middle" fill="#6b7280" font-size="15">1</text>
+  <text x="435.0" y="26" text-anchor="middle" fill="#6b7280" font-size="15">0</text>
+  <text x="246" y="69" text-anchor="end" fill="#111827" font-size="16" font-weight="bold">x = 13</text>
+  <rect x="263" y="40" width="44" height="42" rx="5" fill="#2563eb"/>
+  <text x="285.0" y="69" text-anchor="middle" fill="#ffffff" font-size="20" font-weight="bold">1</text>
+  <rect x="313" y="40" width="44" height="42" rx="5" fill="#2563eb"/>
+  <text x="335.0" y="69" text-anchor="middle" fill="#ffffff" font-size="20" font-weight="bold">1</text>
+  <rect x="363" y="40" width="44" height="42" rx="5" fill="#e5e7eb"/>
+  <text x="385.0" y="69" text-anchor="middle" fill="#111827" font-size="20" font-weight="bold">0</text>
+  <rect x="413" y="40" width="44" height="42" rx="5" fill="#2563eb"/>
+  <text x="435.0" y="69" text-anchor="middle" fill="#ffffff" font-size="20" font-weight="bold">1</text>
+  <text x="20" y="130" text-anchor="start" fill="#111827" font-size="15" font-weight="bold">test bit 1</text>
+  <text x="20" y="150" text-anchor="start" fill="#6b7280" font-size="15">(x >> 1) &amp; 1</text>
+  <rect x="413" y="110" width="44" height="42" rx="5" fill="#f59e0b"/>
+  <text x="435.0" y="139" text-anchor="middle" fill="#111827" font-size="20" font-weight="bold">0</text>
+  <text x="476" y="139" text-anchor="start" fill="#111827" font-size="16">result 0, so bit 1 is off</text>
+  <text x="20" y="186" text-anchor="start" fill="#111827" font-size="15" font-weight="bold">set bit 1</text>
+  <text x="20" y="206" text-anchor="start" fill="#6b7280" font-size="15">x | (1 &lt;&lt; 1)</text>
+  <rect x="263" y="166" width="44" height="42" rx="5" fill="#2563eb"/>
+  <text x="285.0" y="195" text-anchor="middle" fill="#ffffff" font-size="20" font-weight="bold">1</text>
+  <rect x="313" y="166" width="44" height="42" rx="5" fill="#2563eb"/>
+  <text x="335.0" y="195" text-anchor="middle" fill="#ffffff" font-size="20" font-weight="bold">1</text>
+  <rect x="363" y="166" width="44" height="42" rx="5" fill="#f59e0b"/>
+  <text x="385.0" y="195" text-anchor="middle" fill="#111827" font-size="20" font-weight="bold">1</text>
+  <rect x="413" y="166" width="44" height="42" rx="5" fill="#2563eb"/>
+  <text x="435.0" y="195" text-anchor="middle" fill="#ffffff" font-size="20" font-weight="bold">1</text>
+  <text x="476" y="195" text-anchor="start" fill="#111827" font-size="16">= 15</text>
+  <text x="20" y="242" text-anchor="start" fill="#111827" font-size="15" font-weight="bold">clear bit 2</text>
+  <text x="20" y="262" text-anchor="start" fill="#6b7280" font-size="15">x &amp; ~(1 &lt;&lt; 2)</text>
+  <rect x="263" y="222" width="44" height="42" rx="5" fill="#2563eb"/>
+  <text x="285.0" y="251" text-anchor="middle" fill="#ffffff" font-size="20" font-weight="bold">1</text>
+  <rect x="313" y="222" width="44" height="42" rx="5" fill="#f59e0b"/>
+  <text x="335.0" y="251" text-anchor="middle" fill="#111827" font-size="20" font-weight="bold">0</text>
+  <rect x="363" y="222" width="44" height="42" rx="5" fill="#e5e7eb"/>
+  <text x="385.0" y="251" text-anchor="middle" fill="#111827" font-size="20" font-weight="bold">0</text>
+  <rect x="413" y="222" width="44" height="42" rx="5" fill="#2563eb"/>
+  <text x="435.0" y="251" text-anchor="middle" fill="#ffffff" font-size="20" font-weight="bold">1</text>
+  <text x="476" y="251" text-anchor="start" fill="#111827" font-size="16">= 9</text>
+  <text x="20" y="298" text-anchor="start" fill="#111827" font-size="15" font-weight="bold">toggle bit 0</text>
+  <text x="20" y="318" text-anchor="start" fill="#6b7280" font-size="15">x ^ 1</text>
+  <rect x="263" y="278" width="44" height="42" rx="5" fill="#2563eb"/>
+  <text x="285.0" y="307" text-anchor="middle" fill="#ffffff" font-size="20" font-weight="bold">1</text>
+  <rect x="313" y="278" width="44" height="42" rx="5" fill="#2563eb"/>
+  <text x="335.0" y="307" text-anchor="middle" fill="#ffffff" font-size="20" font-weight="bold">1</text>
+  <rect x="363" y="278" width="44" height="42" rx="5" fill="#e5e7eb"/>
+  <text x="385.0" y="307" text-anchor="middle" fill="#111827" font-size="20" font-weight="bold">0</text>
+  <rect x="413" y="278" width="44" height="42" rx="5" fill="#f59e0b"/>
+  <text x="435.0" y="307" text-anchor="middle" fill="#111827" font-size="20" font-weight="bold">0</text>
+  <text x="476" y="307" text-anchor="start" fill="#111827" font-size="16">= 12</text>
+  <text x="20" y="354" text-anchor="start" fill="#111827" font-size="15" font-weight="bold">drop lowest 1</text>
+  <text x="20" y="374" text-anchor="start" fill="#6b7280" font-size="15">x &amp; (x - 1)</text>
+  <rect x="263" y="334" width="44" height="42" rx="5" fill="#2563eb"/>
+  <text x="285.0" y="363" text-anchor="middle" fill="#ffffff" font-size="20" font-weight="bold">1</text>
+  <rect x="313" y="334" width="44" height="42" rx="5" fill="#2563eb"/>
+  <text x="335.0" y="363" text-anchor="middle" fill="#ffffff" font-size="20" font-weight="bold">1</text>
+  <rect x="363" y="334" width="44" height="42" rx="5" fill="#e5e7eb"/>
+  <text x="385.0" y="363" text-anchor="middle" fill="#111827" font-size="20" font-weight="bold">0</text>
+  <rect x="413" y="334" width="44" height="42" rx="5" fill="#f59e0b"/>
+  <text x="435.0" y="363" text-anchor="middle" fill="#111827" font-size="20" font-weight="bold">0</text>
+  <text x="476" y="363" text-anchor="start" fill="#111827" font-size="16">= 12</text>
+</svg>

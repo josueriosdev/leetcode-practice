@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="270" viewBox="0 0 720 270" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#111827">
+  <defs>
+    <marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="720" height="270" fill="#ffffff"/>
+  <text x="360" y="28" text-anchor="middle" font-weight="bold">Sorted input, one pointer at each end, target 10</text>
+  <g font-size="14" fill="#4b5563" text-anchor="middle">
+    <text x="220" y="62">0</text><text x="276" y="62">1</text><text x="332" y="62">2</text><text x="388" y="62">3</text><text x="444" y="62">4</text><text x="500" y="62">5</text>
+  </g>
+  <g stroke="#9ca3af" stroke-width="1.5" fill="#ffffff">
+    <rect x="192" y="70" width="56" height="40" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+    <rect x="248" y="70" width="56" height="40"/><rect x="304" y="70" width="56" height="40"/><rect x="360" y="70" width="56" height="40"/><rect x="416" y="70" width="56" height="40"/>
+    <rect x="472" y="70" width="56" height="40" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+  </g>
+  <g text-anchor="middle">
+    <text x="220" y="96">1</text><text x="276" y="96">3</text><text x="332" y="96">4</text><text x="388" y="96">6</text><text x="444" y="96">8</text><text x="500" y="96">11</text>
+  </g>
+  <g stroke="#2563eb" stroke-width="2" marker-end="url(#b)">
+    <line x1="220" y1="148" x2="220" y2="116"/>
+    <line x1="500" y1="148" x2="500" y2="116"/>
+  </g>
+  <g font-weight="bold" fill="#2563eb" text-anchor="middle">
+    <text x="220" y="166">lo</text><text x="500" y="166">hi</text>
+  </g>
+  <g stroke-width="2">
+    <rect x="20" y="190" width="220" height="60" rx="6" fill="#ffffff" stroke="#2563eb"/>
+    <rect x="250" y="190" width="220" height="60" rx="6" fill="#fef3c7" stroke="#f59e0b"/>
+    <rect x="480" y="190" width="220" height="60" rx="6" fill="#ffffff" stroke="#2563eb"/>
+  </g>
+  <g text-anchor="middle">
+    <text x="130" y="214">sum &lt; target</text>
+    <text x="130" y="236" font-size="14" fill="#4b5563">lo moves right (bigger)</text>
+    <text x="360" y="214">sum = target</text>
+    <text x="360" y="236" font-size="14" fill="#4b5563">found the pair</text>
+    <text x="590" y="214">sum &gt; target</text>
+    <text x="590" y="236" font-size="14" fill="#4b5563">hi moves left (smaller)</text>
+  </g>
+</svg>

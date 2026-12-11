@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="420" viewBox="0 0 760 420" font-family="Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="k" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#111827"/></marker>
+    <marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#f59e0b"/></marker>
+    <marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#9ca3af"/></marker>
+  </defs>
+  <rect width="760" height="420" fill="#ffffff"/>
+  <text x="20" y="30" text-anchor="start" font-size="17" fill="#111827" font-weight="bold">Subsets of [a, b, c]: every node of the tree is an answer</text>
+  <line x1="380" y1="87.0" x2="180" y2="141.0" stroke="#111827" stroke-width="1.5" marker-end="url(#k)"/>
+  <text x="274.0" y="107.0" text-anchor="end" font-size="14" fill="#2563eb">+a</text>
+  <line x1="380" y1="87.0" x2="440" y2="141.0" stroke="#111827" stroke-width="1.5" marker-end="url(#k)"/>
+  <text x="416.0" y="107.0" text-anchor="start" font-size="14" fill="#2563eb">+b</text>
+  <line x1="380" y1="87.0" x2="640" y2="141.0" stroke="#111827" stroke-width="1.5" marker-end="url(#k)"/>
+  <text x="516.0" y="107.0" text-anchor="start" font-size="14" fill="#2563eb">+c</text>
+  <line x1="180" y1="177.0" x2="110" y2="231.0" stroke="#111827" stroke-width="1.5" marker-end="url(#k)"/>
+  <text x="139.0" y="197.0" text-anchor="end" font-size="14" fill="#2563eb">+b</text>
+  <line x1="180" y1="177.0" x2="250" y2="231.0" stroke="#111827" stroke-width="1.5" marker-end="url(#k)"/>
+  <text x="221.0" y="197.0" text-anchor="start" font-size="14" fill="#2563eb">+c</text>
+  <line x1="440" y1="177.0" x2="440" y2="231.0" stroke="#111827" stroke-width="1.5" marker-end="url(#k)"/>
+  <text x="446.0" y="209.0" text-anchor="start" font-size="14" fill="#2563eb">+c</text>
+  <line x1="110" y1="267.0" x2="110" y2="321.0" stroke="#111827" stroke-width="1.5" marker-end="url(#k)"/>
+  <text x="116.0" y="299.0" text-anchor="start" font-size="14" fill="#2563eb">+c</text>
+  <rect x="347.0" y="53.0" width="66" height="34" rx="5" fill="#2563eb" stroke="#111827" stroke-width="1.5"/><text x="380.0" y="75.4" text-anchor="middle" font-size="15" fill="#ffffff">[ ]</text>
+  <rect x="147.0" y="143.0" width="66" height="34" rx="5" fill="#2563eb" stroke="#111827" stroke-width="1.5"/><text x="180.0" y="165.4" text-anchor="middle" font-size="15" fill="#ffffff">a</text>
+  <rect x="407.0" y="143.0" width="66" height="34" rx="5" fill="#2563eb" stroke="#111827" stroke-width="1.5"/><text x="440.0" y="165.4" text-anchor="middle" font-size="15" fill="#ffffff">b</text>
+  <rect x="607.0" y="143.0" width="66" height="34" rx="5" fill="#2563eb" stroke="#111827" stroke-width="1.5"/><text x="640.0" y="165.4" text-anchor="middle" font-size="15" fill="#ffffff">c</text>
+  <rect x="77.0" y="233.0" width="66" height="34" rx="5" fill="#2563eb" stroke="#111827" stroke-width="1.5"/><text x="110.0" y="255.4" text-anchor="middle" font-size="15" fill="#ffffff">a b</text>
+  <rect x="217.0" y="233.0" width="66" height="34" rx="5" fill="#2563eb" stroke="#111827" stroke-width="1.5"/><text x="250.0" y="255.4" text-anchor="middle" font-size="15" fill="#ffffff">a c</text>
+  <rect x="407.0" y="233.0" width="66" height="34" rx="5" fill="#2563eb" stroke="#111827" stroke-width="1.5"/><text x="440.0" y="255.4" text-anchor="middle" font-size="15" fill="#ffffff">b c</text>
+  <rect x="77.0" y="323.0" width="66" height="34" rx="5" fill="#2563eb" stroke="#111827" stroke-width="1.5"/><text x="110.0" y="345.4" text-anchor="middle" font-size="15" fill="#ffffff">a b c</text>
+  <text x="320" y="330" text-anchor="start" font-size="15" fill="#111827">Each child adds only items to the right of</text>
+  <text x="320" y="352" text-anchor="start" font-size="15" fill="#111827">the last one chosen, so b, a never appears.</text>
+  <text x="20" y="400" text-anchor="start" font-size="15" fill="#111827">8 nodes, 8 subsets. The path is recorded at every node, before the loop over choices.</text>
+</svg>

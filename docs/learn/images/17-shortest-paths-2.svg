@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="350" viewBox="0 0 740 350" font-family="Helvetica, Arial, sans-serif" font-size="16">
+  <rect width="740" height="350" fill="#ffffff"/>
+  <defs>
+    <marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker>
+    <marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker>
+    <marker id="aa" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#f59e0b"/></marker>
+    <marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#111827"/></marker>
+  </defs>
+  <line x1="101.0" y1="148.3" x2="236.4" y2="73.1" stroke="#6b7280" stroke-width="2.5" marker-end="url(#ag)"/>
+  <rect x="155.5" y="88" width="19" height="24" rx="4" fill="#ffffff" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="165" y="105" text-anchor="middle" fill="#111827" font-size="15" font-weight="bold">4</text>
+  <line x1="101.0" y1="171.7" x2="236.4" y2="246.9" stroke="#2563eb" stroke-width="3.5" marker-end="url(#ab)"/>
+  <rect x="155.5" y="210" width="19" height="24" rx="4" fill="#ffffff" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="165" y="227" text-anchor="middle" fill="#111827" font-size="15" font-weight="bold">1</text>
+  <line x1="260.0" y1="236.0" x2="260.0" y2="87.0" stroke="#2563eb" stroke-width="3.5" marker-end="url(#ab)"/>
+  <rect x="250.5" y="148" width="19" height="24" rx="4" fill="#ffffff" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="260" y="165" text-anchor="middle" fill="#111827" font-size="15" font-weight="bold">2</text>
+  <line x1="284.0" y1="60.0" x2="443.0" y2="60.0" stroke="#2563eb" stroke-width="3.5" marker-end="url(#ab)"/>
+  <rect x="355.5" y="48" width="19" height="24" rx="4" fill="#ffffff" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="365" y="65" text-anchor="middle" fill="#111827" font-size="15" font-weight="bold">1</text>
+  <line x1="277.4" y1="243.4" x2="450.4" y2="78.6" stroke="#6b7280" stroke-width="2.5" marker-end="url(#ag)"/>
+  <rect x="370.5" y="133" width="19" height="24" rx="4" fill="#ffffff" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="380" y="150" text-anchor="middle" fill="#111827" font-size="15" font-weight="bold">5</text>
+  <line x1="488.5" y1="75.3" x2="619.2" y2="182.8" stroke="#2563eb" stroke-width="3.5" marker-end="url(#ab)"/>
+  <rect x="550.5" y="113" width="19" height="24" rx="4" fill="#ffffff" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="560" y="130" text-anchor="middle" fill="#111827" font-size="15" font-weight="bold">3</text>
+  <line x1="283.7" y1="256.3" x2="613.3" y2="204.2" stroke="#6b7280" stroke-width="2.5" marker-end="url(#ag)"/>
+  <rect x="440.5" y="218" width="19" height="24" rx="4" fill="#ffffff" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="450" y="235" text-anchor="middle" fill="#111827" font-size="15" font-weight="bold">8</text>
+  <circle cx="80" cy="160" r="24" fill="#2563eb"/>
+  <text x="80" y="166.3" text-anchor="middle" fill="#ffffff" font-size="18" font-weight="bold">S</text>
+  <circle cx="102" cy="138" r="12" fill="#f59e0b" stroke="#ffffff" stroke-width="2"/>
+  <text x="102" y="143" text-anchor="middle" fill="#111827" font-size="14" font-weight="bold">1</text>
+  <text x="80" y="206" text-anchor="middle" fill="#111827" font-size="15" font-weight="bold">dist 0</text>
+  <circle cx="260" cy="60" r="24" fill="#2563eb"/>
+  <text x="260" y="66.3" text-anchor="middle" fill="#ffffff" font-size="18" font-weight="bold">A</text>
+  <circle cx="282" cy="38" r="12" fill="#f59e0b" stroke="#ffffff" stroke-width="2"/>
+  <text x="282" y="43" text-anchor="middle" fill="#111827" font-size="14" font-weight="bold">3</text>
+  <text x="260" y="24" text-anchor="middle" fill="#111827" font-size="15" font-weight="bold">dist 3</text>
+  <circle cx="260" cy="260" r="24" fill="#2563eb"/>
+  <text x="260" y="266.3" text-anchor="middle" fill="#ffffff" font-size="18" font-weight="bold">B</text>
+  <circle cx="282" cy="238" r="12" fill="#f59e0b" stroke="#ffffff" stroke-width="2"/>
+  <text x="282" y="243" text-anchor="middle" fill="#111827" font-size="14" font-weight="bold">2</text>
+  <text x="260" y="306" text-anchor="middle" fill="#111827" font-size="15" font-weight="bold">dist 1</text>
+  <circle cx="470" cy="60" r="24" fill="#2563eb"/>
+  <text x="470" y="66.3" text-anchor="middle" fill="#ffffff" font-size="18" font-weight="bold">C</text>
+  <circle cx="492" cy="38" r="12" fill="#f59e0b" stroke="#ffffff" stroke-width="2"/>
+  <text x="492" y="43" text-anchor="middle" fill="#111827" font-size="14" font-weight="bold">4</text>
+  <text x="470" y="24" text-anchor="middle" fill="#111827" font-size="15" font-weight="bold">dist 4</text>
+  <circle cx="640" cy="200" r="24" fill="#2563eb"/>
+  <text x="640" y="206.3" text-anchor="middle" fill="#ffffff" font-size="18" font-weight="bold">D</text>
+  <circle cx="662" cy="178" r="12" fill="#f59e0b" stroke="#ffffff" stroke-width="2"/>
+  <text x="662" y="183" text-anchor="middle" fill="#111827" font-size="14" font-weight="bold">5</text>
+  <text x="640" y="246" text-anchor="middle" fill="#111827" font-size="15" font-weight="bold">dist 7</text>
+  <text x="370" y="330" text-anchor="middle" fill="#111827" font-size="15">Blue edges form the shortest-path tree. Badges show the order nodes are settled.</text>
+</svg>

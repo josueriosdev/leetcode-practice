@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="400" viewBox="0 0 720 400" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#111827">
+  <rect x="0" y="0" width="720" height="400" fill="#ffffff"/>
+  <text x="360" y="24" text-anchor="middle" font-weight="bold">Next greater value, with a stack of values still waiting for an answer</text>
+  <text x="72" y="52" text-anchor="middle" font-size="14" fill="#4b5563">i = 0</text>
+  <rect x="52" y="60" width="40" height="32" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/><text x="72" y="82" text-anchor="middle">4</text>
+  <text x="72" y="114" text-anchor="middle" font-size="14">push 4</text>
+  <path d="M38,150 V254 H106 V150" fill="none" stroke="#4b5563" stroke-width="2"/>
+  <rect x="44" y="220" width="56" height="30" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/><text x="72" y="241" text-anchor="middle">4</text>
+  <text x="184" y="52" text-anchor="middle" font-size="14" fill="#4b5563">i = 1</text>
+  <rect x="164" y="60" width="40" height="32" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/><text x="184" y="82" text-anchor="middle">2</text>
+  <text x="184" y="114" text-anchor="middle" font-size="14">push 2</text>
+  <path d="M150,150 V254 H218 V150" fill="none" stroke="#4b5563" stroke-width="2"/>
+  <rect x="156" y="220" width="56" height="30" fill="#ffffff" stroke="#9ca3af" stroke-width="1.5"/><text x="184" y="241" text-anchor="middle">4</text>
+  <rect x="156" y="188" width="56" height="30" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/><text x="184" y="209" text-anchor="middle">2</text>
+  <text x="296" y="52" text-anchor="middle" font-size="14" fill="#4b5563">i = 2</text>
+  <rect x="276" y="60" width="40" height="32" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/><text x="296" y="82" text-anchor="middle">1</text>
+  <text x="296" y="114" text-anchor="middle" font-size="14">push 1</text>
+  <path d="M262,150 V254 H330 V150" fill="none" stroke="#4b5563" stroke-width="2"/>
+  <rect x="268" y="220" width="56" height="30" fill="#ffffff" stroke="#9ca3af" stroke-width="1.5"/><text x="296" y="241" text-anchor="middle">4</text>
+  <rect x="268" y="188" width="56" height="30" fill="#ffffff" stroke="#9ca3af" stroke-width="1.5"/><text x="296" y="209" text-anchor="middle">2</text>
+  <rect x="268" y="156" width="56" height="30" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/><text x="296" y="177" text-anchor="middle">1</text>
+  <text x="408" y="52" text-anchor="middle" font-size="14" fill="#4b5563">i = 3</text>
+  <rect x="388" y="60" width="40" height="32" fill="#fef3c7" stroke="#f59e0b" stroke-width="2"/><text x="408" y="82" text-anchor="middle">5</text>
+  <text x="408" y="114" text-anchor="middle" font-size="14">pop 1, 2, 4</text>
+  <text x="408" y="132" text-anchor="middle" font-size="14" fill="#b45309">they get 5</text>
+  <path d="M374,150 V254 H442 V150" fill="none" stroke="#4b5563" stroke-width="2"/>
+  <rect x="380" y="220" width="56" height="30" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/><text x="408" y="241" text-anchor="middle">5</text>
+  <text x="520" y="52" text-anchor="middle" font-size="14" fill="#4b5563">i = 4</text>
+  <rect x="500" y="60" width="40" height="32" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/><text x="520" y="82" text-anchor="middle">3</text>
+  <text x="520" y="114" text-anchor="middle" font-size="14">push 3</text>
+  <path d="M486,150 V254 H554 V150" fill="none" stroke="#4b5563" stroke-width="2"/>
+  <rect x="492" y="220" width="56" height="30" fill="#ffffff" stroke="#9ca3af" stroke-width="1.5"/><text x="520" y="241" text-anchor="middle">5</text>
+  <rect x="492" y="188" width="56" height="30" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/><text x="520" y="209" text-anchor="middle">3</text>
+  <text x="632" y="52" text-anchor="middle" font-size="14" fill="#4b5563">i = 5</text>
+  <rect x="612" y="60" width="40" height="32" fill="#fef3c7" stroke="#f59e0b" stroke-width="2"/><text x="632" y="82" text-anchor="middle">6</text>
+  <text x="632" y="114" text-anchor="middle" font-size="14">pop 3, 5</text>
+  <text x="632" y="132" text-anchor="middle" font-size="14" fill="#b45309">they get 6</text>
+  <path d="M598,150 V254 H666 V150" fill="none" stroke="#4b5563" stroke-width="2"/>
+  <rect x="604" y="220" width="56" height="30" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/><text x="632" y="241" text-anchor="middle">6</text>
+  <text x="20" y="300" font-weight="bold">a</text><text x="20" y="346" font-weight="bold">next greater</text>
+    <rect x="200" y="278" width="56" height="36" fill="#ffffff" stroke="#9ca3af" stroke-width="1.5"/><rect x="256" y="278" width="56" height="36" fill="#ffffff" stroke="#9ca3af" stroke-width="1.5"/><rect x="312" y="278" width="56" height="36" fill="#ffffff" stroke="#9ca3af" stroke-width="1.5"/><rect x="368" y="278" width="56" height="36" fill="#ffffff" stroke="#9ca3af" stroke-width="1.5"/><rect x="424" y="278" width="56" height="36" fill="#ffffff" stroke="#9ca3af" stroke-width="1.5"/><rect x="480" y="278" width="56" height="36" fill="#ffffff" stroke="#9ca3af" stroke-width="1.5"/><text x="228" y="301" text-anchor="middle">4</text><text x="284" y="301" text-anchor="middle">2</text><text x="340" y="301" text-anchor="middle">1</text><text x="396" y="301" text-anchor="middle">5</text><text x="452" y="301" text-anchor="middle">3</text><text x="508" y="301" text-anchor="middle">6</text>
+    <rect x="200" y="324" width="56" height="36" fill="#fef3c7" stroke="#f59e0b" stroke-width="2"/><rect x="256" y="324" width="56" height="36" fill="#fef3c7" stroke="#f59e0b" stroke-width="2"/><rect x="312" y="324" width="56" height="36" fill="#fef3c7" stroke="#f59e0b" stroke-width="2"/><rect x="368" y="324" width="56" height="36" fill="#fef3c7" stroke="#f59e0b" stroke-width="2"/><rect x="424" y="324" width="56" height="36" fill="#fef3c7" stroke="#f59e0b" stroke-width="2"/><rect x="480" y="324" width="56" height="36" fill="#e5e7eb" stroke="#9ca3af" stroke-width="1.5"/><text x="228" y="347" text-anchor="middle">5</text><text x="284" y="347" text-anchor="middle">5</text><text x="340" y="347" text-anchor="middle">5</text><text x="396" y="347" text-anchor="middle">6</text><text x="452" y="347" text-anchor="middle">6</text><text x="508" y="347" text-anchor="middle">-1</text>
+  <text x="560" y="346" font-size="14" fill="#4b5563">6 never gets popped</text>
+  <text x="360" y="386" text-anchor="middle" font-size="14" fill="#4b5563">Bottom to top, the stack is always decreasing. A value leaves the moment its answer arrives.</text>
+</svg>

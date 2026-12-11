@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="330" viewBox="0 0 740 330" font-family="Helvetica, Arial, sans-serif" font-size="16">
+  <rect width="740" height="330" fill="#ffffff"/>
+  <defs>
+    <marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker>
+    <marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker>
+    <marker id="aa" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#f59e0b"/></marker>
+    <marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#111827"/></marker>
+  </defs>
+  <line x1="80" y1="170" x2="250" y2="60" stroke="#9ca3af" stroke-width="2" stroke-dasharray="6 5"/>
+  <line x1="80" y1="170" x2="250" y2="280" stroke="#2563eb" stroke-width="6"/>
+  <line x1="250" y1="60" x2="250" y2="280" stroke="#2563eb" stroke-width="6"/>
+  <line x1="250" y1="60" x2="460" y2="60" stroke="#2563eb" stroke-width="6"/>
+  <line x1="250" y1="280" x2="460" y2="60" stroke="#9ca3af" stroke-width="2" stroke-dasharray="6 5"/>
+  <line x1="250" y1="280" x2="460" y2="280" stroke="#9ca3af" stroke-width="2" stroke-dasharray="6 5"/>
+  <line x1="460" y1="60" x2="460" y2="280" stroke="#2563eb" stroke-width="6"/>
+  <rect x="155.5" y="103" width="19" height="24" rx="4" fill="#ffffff" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="165" y="120" text-anchor="middle" fill="#111827" font-size="15" font-weight="bold">4</text>
+  <rect x="155.5" y="213" width="19" height="24" rx="4" fill="#ffffff" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="165" y="230" text-anchor="middle" fill="#111827" font-size="15" font-weight="bold">1</text>
+  <rect x="240.5" y="158" width="19" height="24" rx="4" fill="#ffffff" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="250" y="175" text-anchor="middle" fill="#111827" font-size="15" font-weight="bold">2</text>
+  <rect x="345.5" y="48" width="19" height="24" rx="4" fill="#ffffff" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="355" y="65" text-anchor="middle" fill="#111827" font-size="15" font-weight="bold">5</text>
+  <rect x="345.5" y="158" width="19" height="24" rx="4" fill="#ffffff" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="355" y="175" text-anchor="middle" fill="#111827" font-size="15" font-weight="bold">8</text>
+  <rect x="345.5" y="268" width="19" height="24" rx="4" fill="#ffffff" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="355" y="285" text-anchor="middle" fill="#111827" font-size="15" font-weight="bold">6</text>
+  <rect x="450.5" y="158" width="19" height="24" rx="4" fill="#ffffff" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="460" y="175" text-anchor="middle" fill="#111827" font-size="15" font-weight="bold">3</text>
+  <circle cx="80" cy="170" r="24" fill="#2563eb"/>
+  <text x="80" y="176.3" text-anchor="middle" fill="#ffffff" font-size="18" font-weight="bold">A</text>
+  <circle cx="250" cy="60" r="24" fill="#2563eb"/>
+  <text x="250" y="66.3" text-anchor="middle" fill="#ffffff" font-size="18" font-weight="bold">B</text>
+  <circle cx="250" cy="280" r="24" fill="#2563eb"/>
+  <text x="250" y="286.3" text-anchor="middle" fill="#ffffff" font-size="18" font-weight="bold">C</text>
+  <circle cx="460" cy="60" r="24" fill="#2563eb"/>
+  <text x="460" y="66.3" text-anchor="middle" fill="#ffffff" font-size="18" font-weight="bold">D</text>
+  <circle cx="460" cy="280" r="24" fill="#2563eb"/>
+  <text x="460" y="286.3" text-anchor="middle" fill="#ffffff" font-size="18" font-weight="bold">E</text>
+  <text x="540" y="100" text-anchor="start" fill="#111827" font-size="16" font-weight="bold">Minimum spanning tree</text>
+  <line x1="540" y1="130" x2="580" y2="130" stroke="#2563eb" stroke-width="6"/>
+  <text x="590" y="136" text-anchor="start" fill="#111827" font-size="15">A-C 1, B-C 2</text>
+  <text x="590" y="160" text-anchor="start" fill="#111827" font-size="15">D-E 3, B-D 5</text>
+  <text x="540" y="192" text-anchor="start" fill="#111827" font-size="15" font-weight="bold">Total weight 11</text>
+  <line x1="540" y1="230" x2="580" y2="230" stroke="#9ca3af" stroke-width="2" stroke-dasharray="6 5"/>
+  <text x="590" y="236" text-anchor="start" fill="#111827" font-size="15">not used</text>
+</svg>

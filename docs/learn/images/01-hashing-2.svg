@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="360" viewBox="0 0 720 360" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#111827">
+  <rect x="0" y="0" width="720" height="360" fill="#ffffff"/>
+  <g font-weight="bold" font-size="14">
+    <text x="20" y="28">nums (current in blue)</text>
+    <text x="262" y="28">need = 10 - x</text>
+    <text x="392" y="28">seen before the step</text>
+    <text x="580" y="28">action</text>
+  </g>
+  <g font-size="14" fill="#4b5563" text-anchor="middle">
+    <text x="42" y="58">0</text><text x="86" y="58">1</text><text x="130" y="58">2</text><text x="174" y="58">3</text><text x="218" y="58">4</text>
+  </g>
+  <!-- step 0 -->
+  <g transform="translate(0,68)">
+    <g stroke="#9ca3af" stroke-width="1.5" fill="#ffffff">
+      <rect x="20" y="0" width="44" height="40" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+      <rect x="64" y="0" width="44" height="40"/><rect x="108" y="0" width="44" height="40"/><rect x="152" y="0" width="44" height="40"/><rect x="196" y="0" width="44" height="40"/>
+    </g>
+    <g text-anchor="middle"><text x="42" y="26">4</text><text x="86" y="26">7</text><text x="130" y="26">1</text><text x="174" y="26">6</text><text x="218" y="26">3</text></g>
+    <text x="262" y="26">10 - 4 = 6</text>
+    <text x="392" y="26">{ }</text>
+    <text x="580" y="26">6 not seen, store 4</text>
+  </g>
+  <!-- step 1 -->
+  <g transform="translate(0,128)">
+    <g stroke="#9ca3af" stroke-width="1.5" fill="#ffffff">
+      <rect x="20" y="0" width="44" height="40"/>
+      <rect x="64" y="0" width="44" height="40" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+      <rect x="108" y="0" width="44" height="40"/><rect x="152" y="0" width="44" height="40"/><rect x="196" y="0" width="44" height="40"/>
+    </g>
+    <g text-anchor="middle"><text x="42" y="26">4</text><text x="86" y="26">7</text><text x="130" y="26">1</text><text x="174" y="26">6</text><text x="218" y="26">3</text></g>
+    <text x="262" y="26">10 - 7 = 3</text>
+    <text x="392" y="26">{4: 0}</text>
+    <text x="580" y="26">3 not seen, store 7</text>
+  </g>
+  <!-- step 2 -->
+  <g transform="translate(0,188)">
+    <g stroke="#9ca3af" stroke-width="1.5" fill="#ffffff">
+      <rect x="20" y="0" width="44" height="40"/><rect x="64" y="0" width="44" height="40"/>
+      <rect x="108" y="0" width="44" height="40" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+      <rect x="152" y="0" width="44" height="40"/><rect x="196" y="0" width="44" height="40"/>
+    </g>
+    <g text-anchor="middle"><text x="42" y="26">4</text><text x="86" y="26">7</text><text x="130" y="26">1</text><text x="174" y="26">6</text><text x="218" y="26">3</text></g>
+    <text x="262" y="26">10 - 1 = 9</text>
+    <text x="392" y="26">{4: 0, 7: 1}</text>
+    <text x="580" y="26">9 not seen, store 1</text>
+  </g>
+  <!-- step 3 -->
+  <g transform="translate(0,248)">
+    <g stroke="#9ca3af" stroke-width="1.5" fill="#ffffff">
+      <rect x="20" y="0" width="44" height="40" fill="#fef3c7" stroke="#f59e0b" stroke-width="2"/>
+      <rect x="64" y="0" width="44" height="40"/><rect x="108" y="0" width="44" height="40"/>
+      <rect x="152" y="0" width="44" height="40" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+      <rect x="196" y="0" width="44" height="40"/>
+    </g>
+    <g text-anchor="middle"><text x="42" y="26">4</text><text x="86" y="26">7</text><text x="130" y="26">1</text><text x="174" y="26">6</text><text x="218" y="26">3</text></g>
+    <text x="262" y="26">10 - 6 = 4</text>
+    <text x="392" y="26">{4: 0, 7: 1, 1: 2}</text>
+    <text x="580" y="26" font-weight="bold" fill="#b45309">4 seen at index 0</text>
+  </g>
+  <text x="360" y="330" text-anchor="middle">Index 0 and index 3 add up to 10. Index 4 is never read.</text>
+</svg>

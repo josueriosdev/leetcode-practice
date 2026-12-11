@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="380" viewBox="0 0 760 380" font-family="Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="k" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#111827"/></marker>
+    <marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#f59e0b"/></marker>
+    <marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#9ca3af"/></marker>
+  </defs>
+  <rect width="760" height="380" fill="#ffffff"/>
+  <text x="20" y="30" text-anchor="start" font-size="17" fill="#111827" font-weight="bold">Level-order BFS: one round of the loop per level</text>
+  <rect x="10" y="46" width="740" height="68" fill="#f3f4f6"/>
+  <rect x="10" y="206" width="740" height="68" fill="#f3f4f6"/>
+  <line x1="194.4" y1="95.6" x2="145.6" y2="144.4" stroke="#111827" stroke-width="1.5"/>
+  <line x1="225.6" y1="95.6" x2="274.4" y2="144.4" stroke="#111827" stroke-width="1.5"/>
+  <line x1="118.3" y1="178.7" x2="91.7" y2="221.3" stroke="#111827" stroke-width="1.5"/>
+  <line x1="141.7" y1="178.7" x2="168.3" y2="221.3" stroke="#111827" stroke-width="1.5"/>
+  <line x1="72.3" y1="260.6" x2="57.7" y2="299.4" stroke="#111827" stroke-width="1.5"/>
+  <circle cx="210" cy="80" r="22" fill="#ffffff" stroke="#111827" stroke-width="1.5"/><text x="210" y="85.8" text-anchor="middle" font-size="16" fill="#111827">8</text>
+  <circle cx="130" cy="160" r="22" fill="#ffffff" stroke="#111827" stroke-width="1.5"/><text x="130" y="165.8" text-anchor="middle" font-size="16" fill="#111827">4</text>
+  <circle cx="290" cy="160" r="22" fill="#ffffff" stroke="#111827" stroke-width="1.5"/><text x="290" y="165.8" text-anchor="middle" font-size="16" fill="#111827">10</text>
+  <circle cx="80" cy="240" r="22" fill="#ffffff" stroke="#111827" stroke-width="1.5"/><text x="80" y="245.8" text-anchor="middle" font-size="16" fill="#111827">2</text>
+  <circle cx="180" cy="240" r="22" fill="#ffffff" stroke="#111827" stroke-width="1.5"/><text x="180" y="245.8" text-anchor="middle" font-size="16" fill="#111827">6</text>
+  <circle cx="50" cy="320" r="22" fill="#ffffff" stroke="#111827" stroke-width="1.5"/><text x="50" y="325.8" text-anchor="middle" font-size="16" fill="#111827">1</text>
+  <text x="400" y="85" text-anchor="start" font-size="15" fill="#111827">round 1</text>
+  <text x="480" y="85" text-anchor="start" font-size="15" fill="#111827">size = 1</text>
+  <rect x="570" y="62" width="50" height="36" rx="5" fill="#2563eb" stroke="#111827" stroke-width="1.5"/><text x="595.0" y="85.8" text-anchor="middle" font-size="16" fill="#ffffff">8</text>
+  <text x="400" y="165" text-anchor="start" font-size="15" fill="#111827">round 2</text>
+  <text x="480" y="165" text-anchor="start" font-size="15" fill="#111827">size = 2</text>
+  <rect x="570" y="142" width="50" height="36" rx="5" fill="#2563eb" stroke="#111827" stroke-width="1.5"/><text x="595.0" y="165.8" text-anchor="middle" font-size="16" fill="#ffffff">4</text>
+  <rect x="626" y="142" width="50" height="36" rx="5" fill="#2563eb" stroke="#111827" stroke-width="1.5"/><text x="651.0" y="165.8" text-anchor="middle" font-size="16" fill="#ffffff">10</text>
+  <text x="400" y="245" text-anchor="start" font-size="15" fill="#111827">round 3</text>
+  <text x="480" y="245" text-anchor="start" font-size="15" fill="#111827">size = 2</text>
+  <rect x="570" y="222" width="50" height="36" rx="5" fill="#2563eb" stroke="#111827" stroke-width="1.5"/><text x="595.0" y="245.8" text-anchor="middle" font-size="16" fill="#ffffff">2</text>
+  <rect x="626" y="222" width="50" height="36" rx="5" fill="#2563eb" stroke="#111827" stroke-width="1.5"/><text x="651.0" y="245.8" text-anchor="middle" font-size="16" fill="#ffffff">6</text>
+  <text x="400" y="325" text-anchor="start" font-size="15" fill="#111827">round 4</text>
+  <text x="480" y="325" text-anchor="start" font-size="15" fill="#111827">size = 1</text>
+  <rect x="570" y="302" width="50" height="36" rx="5" fill="#2563eb" stroke="#111827" stroke-width="1.5"/><text x="595.0" y="325.8" text-anchor="middle" font-size="16" fill="#ffffff">1</text>
+  <text x="570" y="40" text-anchor="start" font-size="14" fill="#111827">queue at start</text>
+</svg>

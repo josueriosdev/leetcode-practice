@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="350" viewBox="0 0 720 350" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#111827">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="720" height="350" fill="#ffffff"/>
+  <text x="85" y="58" text-anchor="middle" font-weight="bold">keys</text>
+  <text x="580" y="38" text-anchor="middle" font-weight="bold">8 buckets</text>
+  <text x="690" y="38" font-size="14" fill="#4b5563">idx</text>
+  <g stroke="#2563eb" stroke-width="2">
+    <rect x="30" y="70" width="110" height="36" rx="4" fill="#dbeafe"/>
+    <rect x="30" y="140" width="110" height="36" rx="4" fill="#dbeafe"/>
+    <rect x="30" y="210" width="110" height="36" rx="4" fill="#dbeafe"/>
+  </g>
+  <text x="85" y="93" text-anchor="middle">"kiwi"</text>
+  <text x="85" y="163" text-anchor="middle">"apple"</text>
+  <text x="85" y="233" text-anchor="middle">"plum"</text>
+  <g stroke="#9ca3af" stroke-width="1.5" fill="#ffffff">
+    <rect x="480" y="50" width="200" height="30"/>
+    <rect x="480" y="80" width="200" height="30"/>
+    <rect x="480" y="110" width="200" height="30"/>
+    <rect x="480" y="140" width="200" height="30"/>
+    <rect x="480" y="170" width="200" height="30"/>
+    <rect x="480" y="200" width="200" height="30"/>
+    <rect x="480" y="230" width="200" height="30"/>
+    <rect x="480" y="260" width="200" height="30"/>
+  </g>
+  <g fill="#fef3c7" stroke="#f59e0b" stroke-width="2">
+    <rect x="480" y="80" width="200" height="30"/>
+    <rect x="480" y="200" width="200" height="30"/>
+    <rect x="480" y="230" width="200" height="30"/>
+  </g>
+  <g font-size="14" fill="#4b5563" text-anchor="start">
+    <text x="690" y="70">0</text><text x="690" y="100">1</text><text x="690" y="130">2</text><text x="690" y="160">3</text>
+    <text x="690" y="190">4</text><text x="690" y="220">5</text><text x="690" y="250">6</text><text x="690" y="280">7</text>
+  </g>
+  <text x="580" y="100" text-anchor="middle">"kiwi" : 1</text>
+  <text x="580" y="220" text-anchor="middle">"apple" : 3</text>
+  <text x="580" y="250" text-anchor="middle">"plum" : 2</text>
+  <g stroke="#2563eb" stroke-width="2" fill="none" marker-end="url(#a)">
+    <line x1="142" y1="88" x2="476" y2="95"/>
+    <line x1="142" y1="158" x2="476" y2="214"/>
+    <line x1="142" y1="228" x2="476" y2="245"/>
+  </g>
+  <g font-size="14" text-anchor="middle" fill="#1e3a8a">
+    <text x="300" y="82">hash("kiwi") % 8 = 1</text>
+    <text x="300" y="172">hash("apple") % 8 = 5</text>
+    <text x="300" y="227">hash("plum") % 8 = 6</text>
+  </g>
+  <text x="360" y="320" text-anchor="middle">To find "apple", hash it again and look in bucket 5 only.</text>
+  <text x="360" y="340" text-anchor="middle" font-size="14" fill="#4b5563">The other keys are never scanned, so the cost does not grow with the size of the map.</text>
+</svg>

@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="420" viewBox="0 0 720 420" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#111827">
+  <rect x="0" y="0" width="720" height="420" fill="#ffffff"/>
+  <g font-weight="bold" font-size="14"><text x="20" y="28">hi</text><text x="80" y="28">a, window after the step</text><text x="370" y="28">what happens (target 7)</text><text x="650" y="28">best</text></g>
+  <g font-size="14" fill="#4b5563" text-anchor="middle"><text x="102" y="54">0</text><text x="146" y="54">1</text><text x="190" y="54">2</text><text x="234" y="54">3</text><text x="278" y="54">4</text><text x="322" y="54">5</text></g>
+  <g transform="translate(0,64)">
+    <text x="20" y="25">0</text>
+    <rect x="77" y="-3" width="50" height="44" rx="5" fill="none" stroke="#2563eb" stroke-width="2.5"/>
+    <rect x="80" y="0" width="44" height="38" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/><rect x="124" y="0" width="44" height="38" fill="#ffffff" stroke="#9ca3af" stroke-width="1.5"/><rect x="168" y="0" width="44" height="38" fill="#ffffff" stroke="#9ca3af" stroke-width="1.5"/><rect x="212" y="0" width="44" height="38" fill="#ffffff" stroke="#9ca3af" stroke-width="1.5"/><rect x="256" y="0" width="44" height="38" fill="#ffffff" stroke="#9ca3af" stroke-width="1.5"/><rect x="300" y="0" width="44" height="38" fill="#ffffff" stroke="#9ca3af" stroke-width="1.5"/><text x="102" y="24" text-anchor="middle">2</text><text x="146" y="24" text-anchor="middle">1</text><text x="190" y="24" text-anchor="middle">5</text><text x="234" y="24" text-anchor="middle">2</text><text x="278" y="24" text-anchor="middle">3</text><text x="322" y="24" text-anchor="middle">2</text>
+    <text x="370" y="25">sum 2, below 7</text>
+    <text x="650" y="25" font-weight="normal">-</text>
+  </g>
+  <g transform="translate(0,118)">
+    <text x="20" y="25">1</text>
+    <rect x="77" y="-3" width="94" height="44" rx="5" fill="none" stroke="#2563eb" stroke-width="2.5"/>
+    <rect x="80" y="0" width="44" height="38" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/><rect x="124" y="0" width="44" height="38" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/><rect x="168" y="0" width="44" height="38" fill="#ffffff" stroke="#9ca3af" stroke-width="1.5"/><rect x="212" y="0" width="44" height="38" fill="#ffffff" stroke="#9ca3af" stroke-width="1.5"/><rect x="256" y="0" width="44" height="38" fill="#ffffff" stroke="#9ca3af" stroke-width="1.5"/><rect x="300" y="0" width="44" height="38" fill="#ffffff" stroke="#9ca3af" stroke-width="1.5"/><text x="102" y="24" text-anchor="middle">2</text><text x="146" y="24" text-anchor="middle">1</text><text x="190" y="24" text-anchor="middle">5</text><text x="234" y="24" text-anchor="middle">2</text><text x="278" y="24" text-anchor="middle">3</text><text x="322" y="24" text-anchor="middle">2</text>
+    <text x="370" y="25">sum 3, below 7</text>
+    <text x="650" y="25" font-weight="normal">-</text>
+  </g>
+  <g transform="translate(0,172)">
+    <text x="20" y="25">2</text>
+    <rect x="121" y="-3" width="94" height="44" rx="5" fill="none" stroke="#2563eb" stroke-width="2.5"/>
+    <rect x="80" y="0" width="44" height="38" fill="#fef3c7" stroke="#f59e0b" stroke-width="2"/><rect x="124" y="0" width="44" height="38" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/><rect x="168" y="0" width="44" height="38" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/><rect x="212" y="0" width="44" height="38" fill="#ffffff" stroke="#9ca3af" stroke-width="1.5"/><rect x="256" y="0" width="44" height="38" fill="#ffffff" stroke="#9ca3af" stroke-width="1.5"/><rect x="300" y="0" width="44" height="38" fill="#ffffff" stroke="#9ca3af" stroke-width="1.5"/><text x="102" y="24" text-anchor="middle">2</text><text x="146" y="24" text-anchor="middle">1</text><text x="190" y="24" text-anchor="middle">5</text><text x="234" y="24" text-anchor="middle">2</text><text x="278" y="24" text-anchor="middle">3</text><text x="322" y="24" text-anchor="middle">2</text>
+    <text x="370" y="16">sum 8, record length 3,</text><text x="370" y="35">drop 2, sum 6</text>
+    <text x="650" y="25" font-weight="normal">3</text>
+  </g>
+  <g transform="translate(0,226)">
+    <text x="20" y="25">3</text>
+    <rect x="209" y="-3" width="50" height="44" rx="5" fill="none" stroke="#2563eb" stroke-width="2.5"/>
+    <rect x="80" y="0" width="44" height="38" fill="#e5e7eb" stroke="#9ca3af" stroke-width="1.5"/><rect x="124" y="0" width="44" height="38" fill="#fef3c7" stroke="#f59e0b" stroke-width="2"/><rect x="168" y="0" width="44" height="38" fill="#fef3c7" stroke="#f59e0b" stroke-width="2"/><rect x="212" y="0" width="44" height="38" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/><rect x="256" y="0" width="44" height="38" fill="#ffffff" stroke="#9ca3af" stroke-width="1.5"/><rect x="300" y="0" width="44" height="38" fill="#ffffff" stroke="#9ca3af" stroke-width="1.5"/><text x="102" y="24" text-anchor="middle">2</text><text x="146" y="24" text-anchor="middle">1</text><text x="190" y="24" text-anchor="middle">5</text><text x="234" y="24" text-anchor="middle">2</text><text x="278" y="24" text-anchor="middle">3</text><text x="322" y="24" text-anchor="middle">2</text>
+    <text x="370" y="16">sum 8, record 3, drop 1, sum 7,</text><text x="370" y="35">record 2, drop 5, sum 2</text>
+    <text x="650" y="25" font-weight="bold">2</text>
+  </g>
+  <g transform="translate(0,280)">
+    <text x="20" y="25">4</text>
+    <rect x="209" y="-3" width="94" height="44" rx="5" fill="none" stroke="#2563eb" stroke-width="2.5"/>
+    <rect x="80" y="0" width="44" height="38" fill="#e5e7eb" stroke="#9ca3af" stroke-width="1.5"/><rect x="124" y="0" width="44" height="38" fill="#e5e7eb" stroke="#9ca3af" stroke-width="1.5"/><rect x="168" y="0" width="44" height="38" fill="#e5e7eb" stroke="#9ca3af" stroke-width="1.5"/><rect x="212" y="0" width="44" height="38" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/><rect x="256" y="0" width="44" height="38" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/><rect x="300" y="0" width="44" height="38" fill="#ffffff" stroke="#9ca3af" stroke-width="1.5"/><text x="102" y="24" text-anchor="middle">2</text><text x="146" y="24" text-anchor="middle">1</text><text x="190" y="24" text-anchor="middle">5</text><text x="234" y="24" text-anchor="middle">2</text><text x="278" y="24" text-anchor="middle">3</text><text x="322" y="24" text-anchor="middle">2</text>
+    <text x="370" y="25">sum 5, below 7</text>
+    <text x="650" y="25" font-weight="normal">2</text>
+  </g>
+  <g transform="translate(0,334)">
+    <text x="20" y="25">5</text>
+    <rect x="253" y="-3" width="94" height="44" rx="5" fill="none" stroke="#2563eb" stroke-width="2.5"/>
+    <rect x="80" y="0" width="44" height="38" fill="#e5e7eb" stroke="#9ca3af" stroke-width="1.5"/><rect x="124" y="0" width="44" height="38" fill="#e5e7eb" stroke="#9ca3af" stroke-width="1.5"/><rect x="168" y="0" width="44" height="38" fill="#e5e7eb" stroke="#9ca3af" stroke-width="1.5"/><rect x="212" y="0" width="44" height="38" fill="#fef3c7" stroke="#f59e0b" stroke-width="2"/><rect x="256" y="0" width="44" height="38" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/><rect x="300" y="0" width="44" height="38" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/><text x="102" y="24" text-anchor="middle">2</text><text x="146" y="24" text-anchor="middle">1</text><text x="190" y="24" text-anchor="middle">5</text><text x="234" y="24" text-anchor="middle">2</text><text x="278" y="24" text-anchor="middle">3</text><text x="322" y="24" text-anchor="middle">2</text>
+    <text x="370" y="16">sum 7, record length 3,</text><text x="370" y="35">drop 2, sum 5</text>
+    <text x="650" y="25" font-weight="normal">2</text>
+  </g>
+  <g font-size="14"><rect x="20" y="387" width="16" height="16" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/><text x="42" y="400">window after the step</text><rect x="209" y="387" width="16" height="16" fill="#fef3c7" stroke="#f59e0b" stroke-width="2"/><text x="231" y="400">dropped during this step</text><rect x="421" y="387" width="16" height="16" fill="#e5e7eb" stroke="#9ca3af" stroke-width="1.5"/><text x="443" y="400">dropped earlier</text></g>
+</svg>

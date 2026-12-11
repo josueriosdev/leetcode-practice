@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="260" viewBox="0 0 760 260" font-family="Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="k" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#111827"/></marker>
+    <marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#f59e0b"/></marker>
+    <marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#9ca3af"/></marker>
+  </defs>
+  <rect width="760" height="260" fill="#ffffff"/>
+  <text x="20" y="30" text-anchor="start" font-size="17" fill="#111827" font-weight="bold">Lazy deletion: remove marks an item, peek throws marked items off the top</text>
+  <text x="20" y="70" text-anchor="start" font-size="15" fill="#111827" font-weight="bold">after remove(b)</text>
+  <rect x="20" y="84" width="70" height="38" rx="5" fill="#e5e7eb" stroke="#9ca3af" stroke-width="1.5" stroke-dasharray="4 3"/><text x="55.0" y="108.4" text-anchor="middle" font-size="15" fill="#6b7280">2, b</text>
+  <rect x="96" y="84" width="70" height="38" rx="5" fill="#2563eb" stroke="#111827" stroke-width="1.5"/><text x="131.0" y="108.4" text-anchor="middle" font-size="15" fill="#ffffff">4, a</text>
+  <rect x="172" y="84" width="70" height="38" rx="5" fill="#2563eb" stroke="#111827" stroke-width="1.5"/><text x="207.0" y="108.4" text-anchor="middle" font-size="15" fill="#ffffff">7, c</text>
+  <text x="20" y="150" text-anchor="start" font-size="15" fill="#111827">removed = {b}. The heap is untouched.</text>
+  <text x="420" y="70" text-anchor="start" font-size="15" fill="#111827" font-weight="bold">after peek()</text>
+  <rect x="420" y="84" width="70" height="38" rx="5" fill="#2563eb" stroke="#111827" stroke-width="1.5"/><text x="455.0" y="108.4" text-anchor="middle" font-size="15" fill="#ffffff">4, a</text>
+  <rect x="496" y="84" width="70" height="38" rx="5" fill="#2563eb" stroke="#111827" stroke-width="1.5"/><text x="531.0" y="108.4" text-anchor="middle" font-size="15" fill="#ffffff">7, c</text>
+  <text x="420" y="150" text-anchor="start" font-size="15" fill="#111827">Top (2, b) is marked, so pop it and</text>
+  <text x="420" y="172" text-anchor="start" font-size="15" fill="#111827">discard. Now the top (4, a) is live.</text>
+  <text x="20" y="220" text-anchor="start" font-size="15" fill="#111827">A marked item can only give a wrong answer when it sits on top, so cleaning there is enough.</text>
+  <text x="20" y="242" text-anchor="start" font-size="15" fill="#111827">Track the live count yourself, because len(heap) still includes marked items.</text>
+</svg>

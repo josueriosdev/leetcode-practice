@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="344" viewBox="0 0 740 344" font-family="Helvetica, Arial, sans-serif" font-size="16">
+  <rect width="740" height="344" fill="#ffffff"/>
+  <defs>
+    <marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker>
+    <marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker>
+    <marker id="aa" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#f59e0b"/></marker>
+    <marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#111827"/></marker>
+  </defs>
+  <text x="20" y="36" text-anchor="start" fill="#111827" font-size="15" font-weight="bold">edge</text>
+  <text x="90" y="36" text-anchor="start" fill="#111827" font-size="15" font-weight="bold">weight</text>
+  <text x="180" y="36" text-anchor="start" fill="#111827" font-size="15" font-weight="bold">groups of the two ends</text>
+  <text x="440" y="36" text-anchor="start" fill="#111827" font-size="15" font-weight="bold">decision</text>
+  <text x="650" y="36" text-anchor="start" fill="#111827" font-size="15" font-weight="bold">total</text>
+  <rect x="10" y="50" width="710" height="34" rx="5" fill="#dbeafe"/>
+  <text x="20" y="73" text-anchor="start" fill="#111827" font-size="16" font-weight="bold">A-C</text>
+  <text x="110" y="73" text-anchor="middle" fill="#111827" font-size="16">1</text>
+  <text x="180" y="73" text-anchor="start" fill="#111827" font-size="15">A and C differ</text>
+  <text x="440" y="73" text-anchor="start" fill="#2563eb" font-size="15" font-weight="bold">take</text>
+  <text x="665" y="73" text-anchor="middle" fill="#111827" font-size="16">1</text>
+  <rect x="10" y="90" width="710" height="34" rx="5" fill="#dbeafe"/>
+  <text x="20" y="113" text-anchor="start" fill="#111827" font-size="16" font-weight="bold">B-C</text>
+  <text x="110" y="113" text-anchor="middle" fill="#111827" font-size="16">2</text>
+  <text x="180" y="113" text-anchor="start" fill="#111827" font-size="15">B and C differ</text>
+  <text x="440" y="113" text-anchor="start" fill="#2563eb" font-size="15" font-weight="bold">take</text>
+  <text x="665" y="113" text-anchor="middle" fill="#111827" font-size="16">3</text>
+  <rect x="10" y="130" width="710" height="34" rx="5" fill="#dbeafe"/>
+  <text x="20" y="153" text-anchor="start" fill="#111827" font-size="16" font-weight="bold">D-E</text>
+  <text x="110" y="153" text-anchor="middle" fill="#111827" font-size="16">3</text>
+  <text x="180" y="153" text-anchor="start" fill="#111827" font-size="15">D and E differ</text>
+  <text x="440" y="153" text-anchor="start" fill="#2563eb" font-size="15" font-weight="bold">take</text>
+  <text x="665" y="153" text-anchor="middle" fill="#111827" font-size="16">6</text>
+  <rect x="10" y="170" width="710" height="34" rx="5" fill="#fef3c7"/>
+  <text x="20" y="193" text-anchor="start" fill="#111827" font-size="16" font-weight="bold">A-B</text>
+  <text x="110" y="193" text-anchor="middle" fill="#111827" font-size="16">4</text>
+  <text x="180" y="193" text-anchor="start" fill="#111827" font-size="15">same group {A, B, C}</text>
+  <text x="440" y="193" text-anchor="start" fill="#b45309" font-size="15" font-weight="bold">skip, loop A-C-B</text>
+  <text x="665" y="193" text-anchor="middle" fill="#111827" font-size="16">6</text>
+  <rect x="10" y="210" width="710" height="34" rx="5" fill="#dbeafe"/>
+  <text x="20" y="233" text-anchor="start" fill="#111827" font-size="16" font-weight="bold">B-D</text>
+  <text x="110" y="233" text-anchor="middle" fill="#111827" font-size="16">5</text>
+  <text x="180" y="233" text-anchor="start" fill="#111827" font-size="15">{A, B, C} and {D, E}</text>
+  <text x="440" y="233" text-anchor="start" fill="#2563eb" font-size="15" font-weight="bold">take, 4 edges, stop</text>
+  <text x="665" y="233" text-anchor="middle" fill="#111827" font-size="16">11</text>
+  <rect x="10" y="250" width="710" height="34" rx="5" fill="#f3f4f6"/>
+  <text x="20" y="273" text-anchor="start" fill="#9ca3af" font-size="16" font-weight="bold">C-E</text>
+  <text x="110" y="273" text-anchor="middle" fill="#9ca3af" font-size="16">6</text>
+  <text x="180" y="273" text-anchor="start" fill="#9ca3af" font-size="15"></text>
+  <text x="440" y="273" text-anchor="start" fill="#9ca3af" font-size="15" font-weight="bold">never checked</text>
+  <text x="665" y="273" text-anchor="middle" fill="#9ca3af" font-size="16">11</text>
+  <rect x="10" y="290" width="710" height="34" rx="5" fill="#f3f4f6"/>
+  <text x="20" y="313" text-anchor="start" fill="#9ca3af" font-size="16" font-weight="bold">C-D</text>
+  <text x="110" y="313" text-anchor="middle" fill="#9ca3af" font-size="16">8</text>
+  <text x="180" y="313" text-anchor="start" fill="#9ca3af" font-size="15"></text>
+  <text x="440" y="313" text-anchor="start" fill="#9ca3af" font-size="15" font-weight="bold">never checked</text>
+  <text x="665" y="313" text-anchor="middle" fill="#9ca3af" font-size="16">11</text>
+</svg>

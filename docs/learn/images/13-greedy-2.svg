@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="380" viewBox="0 0 760 380" font-family="Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="k" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#111827"/></marker>
+    <marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#f59e0b"/></marker>
+    <marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#9ca3af"/></marker>
+  </defs>
+  <rect width="760" height="380" fill="#ffffff"/>
+  <text x="20" y="30" text-anchor="start" font-size="17" fill="#111827" font-weight="bold">Testing two other rules on small inputs</text>
+  <text x="20" y="62" text-anchor="start" font-size="15" fill="#111827" font-weight="bold">Rule: earliest start first</text>
+  <rect x="60" y="74" width="450" height="24" rx="3" fill="#f59e0b" stroke="#111827" stroke-width="1.5"/>
+  <text x="285.0" y="91.0" text-anchor="middle" font-size="14" fill="#111827">[0, 10)</text>
+  <rect x="105" y="104" width="45" height="24" rx="3" fill="#2563eb" stroke="#111827" stroke-width="1.5"/>
+  <text x="127.5" y="121.0" text-anchor="middle" font-size="14" fill="#ffffff"></text>
+  <rect x="195" y="104" width="45" height="24" rx="3" fill="#2563eb" stroke="#111827" stroke-width="1.5"/>
+  <text x="217.5" y="121.0" text-anchor="middle" font-size="14" fill="#ffffff"></text>
+  <text x="127.5" y="146" text-anchor="middle" font-size="14" fill="#2563eb">[1, 2)</text>
+  <text x="217.5" y="146" text-anchor="middle" font-size="14" fill="#2563eb">[3, 4)</text>
+  <text x="560" y="92" text-anchor="start" font-size="15" fill="#b45309">greedy keeps 1</text>
+  <text x="560" y="114" text-anchor="start" font-size="15" fill="#2563eb">best keeps 2</text>
+  <text x="20" y="186" text-anchor="start" font-size="15" fill="#111827" font-weight="bold">Rule: shortest meeting first</text>
+  <rect x="60" y="198" width="225" height="24" rx="3" fill="#2563eb" stroke="#111827" stroke-width="1.5"/>
+  <text x="172.5" y="215.0" text-anchor="middle" font-size="14" fill="#ffffff">[0, 5)</text>
+  <rect x="240" y="228" width="135" height="24" rx="3" fill="#f59e0b" stroke="#111827" stroke-width="1.5"/>
+  <text x="307.5" y="245.0" text-anchor="middle" font-size="14" fill="#111827">[4, 7)</text>
+  <rect x="330" y="258" width="225" height="24" rx="3" fill="#2563eb" stroke="#111827" stroke-width="1.5"/>
+  <text x="442.5" y="275.0" text-anchor="middle" font-size="14" fill="#ffffff">[6, 11)</text>
+  <text x="560" y="216" text-anchor="start" font-size="15" fill="#b45309">greedy keeps 1</text>
+  <text x="560" y="238" text-anchor="start" font-size="15" fill="#2563eb">best keeps 2</text>
+  <line x1="50" y1="310" x2="565" y2="310" stroke="#111827" stroke-width="1.5"/>
+  <line x1="60" y1="305" x2="60" y2="315" stroke="#111827" stroke-width="1.5"/>
+  <text x="60" y="332" text-anchor="middle" font-size="14" fill="#111827">0</text>
+  <line x1="105" y1="305" x2="105" y2="315" stroke="#111827" stroke-width="1.5"/>
+  <text x="105" y="332" text-anchor="middle" font-size="14" fill="#111827">1</text>
+  <line x1="150" y1="305" x2="150" y2="315" stroke="#111827" stroke-width="1.5"/>
+  <text x="150" y="332" text-anchor="middle" font-size="14" fill="#111827">2</text>
+  <line x1="195" y1="305" x2="195" y2="315" stroke="#111827" stroke-width="1.5"/>
+  <text x="195" y="332" text-anchor="middle" font-size="14" fill="#111827">3</text>
+  <line x1="240" y1="305" x2="240" y2="315" stroke="#111827" stroke-width="1.5"/>
+  <text x="240" y="332" text-anchor="middle" font-size="14" fill="#111827">4</text>
+  <line x1="285" y1="305" x2="285" y2="315" stroke="#111827" stroke-width="1.5"/>
+  <text x="285" y="332" text-anchor="middle" font-size="14" fill="#111827">5</text>
+  <line x1="330" y1="305" x2="330" y2="315" stroke="#111827" stroke-width="1.5"/>
+  <text x="330" y="332" text-anchor="middle" font-size="14" fill="#111827">6</text>
+  <line x1="375" y1="305" x2="375" y2="315" stroke="#111827" stroke-width="1.5"/>
+  <text x="375" y="332" text-anchor="middle" font-size="14" fill="#111827">7</text>
+  <line x1="420" y1="305" x2="420" y2="315" stroke="#111827" stroke-width="1.5"/>
+  <text x="420" y="332" text-anchor="middle" font-size="14" fill="#111827">8</text>
+  <line x1="465" y1="305" x2="465" y2="315" stroke="#111827" stroke-width="1.5"/>
+  <text x="465" y="332" text-anchor="middle" font-size="14" fill="#111827">9</text>
+  <line x1="510" y1="305" x2="510" y2="315" stroke="#111827" stroke-width="1.5"/>
+  <text x="510" y="332" text-anchor="middle" font-size="14" fill="#111827">10</text>
+  <line x1="555" y1="305" x2="555" y2="315" stroke="#111827" stroke-width="1.5"/>
+  <text x="555" y="332" text-anchor="middle" font-size="14" fill="#111827">11</text>
+  <text x="20" y="366" text-anchor="start" font-size="15" fill="#111827">Amber is what the rule picks first, which blocks everything else. Blue is a better answer.</text>
+</svg>

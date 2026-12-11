@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="290" viewBox="0 0 720 290" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#111827">
+  <defs>
+    <marker id="d" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="720" height="290" fill="#ffffff"/>
+  <line x1="360" y1="20" x2="360" y2="270" stroke="#e5e7eb" stroke-width="2"/>
+  <text x="176" y="32" text-anchor="middle" font-weight="bold">Counting</text>
+  <text x="540" y="32" text-anchor="middle" font-weight="bold">Grouping by first letter</text>
+  <g stroke="#9ca3af" stroke-width="1.5" fill="#ffffff">
+    <rect x="20" y="48" width="50" height="32"/><rect x="72" y="48" width="50" height="32"/><rect x="124" y="48" width="50" height="32"/>
+    <rect x="176" y="48" width="52" height="32"/><rect x="230" y="48" width="50" height="32"/><rect x="282" y="48" width="50" height="32"/>
+  </g>
+  <g text-anchor="middle" font-size="14">
+    <text x="45" y="69">red</text><text x="97" y="69">blue</text><text x="149" y="69">red</text>
+    <text x="202" y="69">green</text><text x="255" y="69">red</text><text x="307" y="69">blue</text>
+  </g>
+  <line x1="176" y1="88" x2="176" y2="114" stroke="#2563eb" stroke-width="2" marker-end="url(#d)"/>
+  <g stroke="#2563eb" stroke-width="2">
+    <rect x="96" y="122" width="90" height="34" fill="#dbeafe"/><rect x="186" y="122" width="60" height="34" fill="#fef3c7" stroke="#f59e0b"/>
+    <rect x="96" y="156" width="90" height="34" fill="#dbeafe"/><rect x="186" y="156" width="60" height="34" fill="#fef3c7" stroke="#f59e0b"/>
+    <rect x="96" y="190" width="90" height="34" fill="#dbeafe"/><rect x="186" y="190" width="60" height="34" fill="#fef3c7" stroke="#f59e0b"/>
+  </g>
+  <g text-anchor="middle">
+    <text x="141" y="144">red</text><text x="216" y="144">3</text>
+    <text x="141" y="178">blue</text><text x="216" y="178">2</text>
+    <text x="141" y="212">green</text><text x="216" y="212">1</text>
+  </g>
+  <text x="176" y="256" text-anchor="middle" font-size="14" fill="#4b5563">key = the item, value = how many</text>
+
+  <g stroke="#9ca3af" stroke-width="1.5" fill="#ffffff">
+    <rect x="388" y="48" width="58" height="32"/><rect x="452" y="48" width="50" height="32"/><rect x="508" y="48" width="72" height="32"/>
+    <rect x="586" y="48" width="50" height="32"/><rect x="642" y="48" width="50" height="32"/>
+  </g>
+  <g text-anchor="middle" font-size="14">
+    <text x="417" y="69">apple</text><text x="477" y="69">bean</text><text x="544" y="69">avocado</text>
+    <text x="611" y="69">beet</text><text x="667" y="69">corn</text>
+  </g>
+  <line x1="540" y1="88" x2="540" y2="114" stroke="#2563eb" stroke-width="2" marker-end="url(#d)"/>
+  <g stroke="#2563eb" stroke-width="2">
+    <rect x="420" y="122" width="44" height="34" fill="#dbeafe"/><rect x="464" y="122" width="180" height="34" fill="#fef3c7" stroke="#f59e0b"/>
+    <rect x="420" y="156" width="44" height="34" fill="#dbeafe"/><rect x="464" y="156" width="180" height="34" fill="#fef3c7" stroke="#f59e0b"/>
+    <rect x="420" y="190" width="44" height="34" fill="#dbeafe"/><rect x="464" y="190" width="180" height="34" fill="#fef3c7" stroke="#f59e0b"/>
+  </g>
+  <g text-anchor="middle">
+    <text x="442" y="144">a</text><text x="554" y="144">apple, avocado</text>
+    <text x="442" y="178">b</text><text x="554" y="178">bean, beet</text>
+    <text x="442" y="212">c</text><text x="554" y="212">corn</text>
+  </g>
+  <text x="540" y="256" text-anchor="middle" font-size="14" fill="#4b5563">key = what the items share, value = a list</text>
+</svg>

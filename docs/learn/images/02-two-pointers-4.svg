@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="380" viewBox="0 0 720 380" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#111827">
+  <rect x="0" y="0" width="720" height="380" fill="#ffffff"/>
+  <g font-weight="bold" font-size="14"><text x="20" y="28">a (lo and hi in blue)</text><text x="330" y="28">pointers</text><text x="440" y="28">sum</text><text x="545" y="28">decision</text></g>
+  <g font-size="14" fill="#4b5563" text-anchor="middle"><text x="44" y="56">0</text><text x="92" y="56">1</text><text x="140" y="56">2</text><text x="188" y="56">3</text><text x="236" y="56">4</text><text x="284" y="56">5</text></g>
+  <g transform="translate(0,66)">
+    <rect x="20" y="0" width="48" height="40" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/><rect x="68" y="0" width="48" height="40" fill="#ffffff" stroke="#9ca3af" stroke-width="1.5"/><rect x="116" y="0" width="48" height="40" fill="#ffffff" stroke="#9ca3af" stroke-width="1.5"/><rect x="164" y="0" width="48" height="40" fill="#ffffff" stroke="#9ca3af" stroke-width="1.5"/><rect x="212" y="0" width="48" height="40" fill="#ffffff" stroke="#9ca3af" stroke-width="1.5"/><rect x="260" y="0" width="48" height="40" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+    <g text-anchor="middle"><text x="44" y="26">1</text><text x="92" y="26">3</text><text x="140" y="26">4</text><text x="188" y="26">6</text><text x="236" y="26">8</text><text x="284" y="26">11</text></g>
+    <text x="330" y="26">lo 0, hi 5</text>
+    <text x="440" y="26">1 + 11 = 12</text>
+    <text x="545" y="26">too big, hi moves left</text>
+  </g>
+  <g transform="translate(0,122)">
+    <rect x="20" y="0" width="48" height="40" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/><rect x="68" y="0" width="48" height="40" fill="#ffffff" stroke="#9ca3af" stroke-width="1.5"/><rect x="116" y="0" width="48" height="40" fill="#ffffff" stroke="#9ca3af" stroke-width="1.5"/><rect x="164" y="0" width="48" height="40" fill="#ffffff" stroke="#9ca3af" stroke-width="1.5"/><rect x="212" y="0" width="48" height="40" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/><rect x="260" y="0" width="48" height="40" fill="#e5e7eb" stroke="#9ca3af" stroke-width="1.5"/>
+    <g text-anchor="middle"><text x="44" y="26">1</text><text x="92" y="26">3</text><text x="140" y="26">4</text><text x="188" y="26">6</text><text x="236" y="26">8</text><text x="284" y="26">11</text></g>
+    <text x="330" y="26">lo 0, hi 4</text>
+    <text x="440" y="26">1 + 8 = 9</text>
+    <text x="545" y="26">too small, lo moves right</text>
+  </g>
+  <g transform="translate(0,178)">
+    <rect x="20" y="0" width="48" height="40" fill="#e5e7eb" stroke="#9ca3af" stroke-width="1.5"/><rect x="68" y="0" width="48" height="40" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/><rect x="116" y="0" width="48" height="40" fill="#ffffff" stroke="#9ca3af" stroke-width="1.5"/><rect x="164" y="0" width="48" height="40" fill="#ffffff" stroke="#9ca3af" stroke-width="1.5"/><rect x="212" y="0" width="48" height="40" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/><rect x="260" y="0" width="48" height="40" fill="#e5e7eb" stroke="#9ca3af" stroke-width="1.5"/>
+    <g text-anchor="middle"><text x="44" y="26">1</text><text x="92" y="26">3</text><text x="140" y="26">4</text><text x="188" y="26">6</text><text x="236" y="26">8</text><text x="284" y="26">11</text></g>
+    <text x="330" y="26">lo 1, hi 4</text>
+    <text x="440" y="26">3 + 8 = 11</text>
+    <text x="545" y="26">too big, hi moves left</text>
+  </g>
+  <g transform="translate(0,234)">
+    <rect x="20" y="0" width="48" height="40" fill="#e5e7eb" stroke="#9ca3af" stroke-width="1.5"/><rect x="68" y="0" width="48" height="40" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/><rect x="116" y="0" width="48" height="40" fill="#ffffff" stroke="#9ca3af" stroke-width="1.5"/><rect x="164" y="0" width="48" height="40" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/><rect x="212" y="0" width="48" height="40" fill="#e5e7eb" stroke="#9ca3af" stroke-width="1.5"/><rect x="260" y="0" width="48" height="40" fill="#e5e7eb" stroke="#9ca3af" stroke-width="1.5"/>
+    <g text-anchor="middle"><text x="44" y="26">1</text><text x="92" y="26">3</text><text x="140" y="26">4</text><text x="188" y="26">6</text><text x="236" y="26">8</text><text x="284" y="26">11</text></g>
+    <text x="330" y="26">lo 1, hi 3</text>
+    <text x="440" y="26">3 + 6 = 9</text>
+    <text x="545" y="26">too small, lo moves right</text>
+  </g>
+  <g transform="translate(0,290)">
+    <rect x="20" y="0" width="48" height="40" fill="#e5e7eb" stroke="#9ca3af" stroke-width="1.5"/><rect x="68" y="0" width="48" height="40" fill="#e5e7eb" stroke="#9ca3af" stroke-width="1.5"/><rect x="116" y="0" width="48" height="40" fill="#fef3c7" stroke="#f59e0b" stroke-width="2"/><rect x="164" y="0" width="48" height="40" fill="#fef3c7" stroke="#f59e0b" stroke-width="2"/><rect x="212" y="0" width="48" height="40" fill="#e5e7eb" stroke="#9ca3af" stroke-width="1.5"/><rect x="260" y="0" width="48" height="40" fill="#e5e7eb" stroke="#9ca3af" stroke-width="1.5"/>
+    <g text-anchor="middle"><text x="44" y="26">1</text><text x="92" y="26">3</text><text x="140" y="26">4</text><text x="188" y="26">6</text><text x="236" y="26">8</text><text x="284" y="26">11</text></g>
+    <text x="330" y="26">lo 2, hi 3</text>
+    <text x="440" y="26">4 + 6 = 10</text>
+    <text x="545" y="26" font-weight="bold" fill="#b45309">equal, stop</text>
+  </g>
+  <text x="360" y="360" text-anchor="middle" font-size="14" fill="#4b5563">Gray cells are ruled out. They can never be part of a pair that sums to 10.</text>
+</svg>

@@ -34,6 +34,7 @@ Requires Python 3.10+ and pytest. No other dependencies.
 | see my progress | `./lc.py` (or `./lc.py status`, `./lc.py practical`) |
 | learn the habits for build-it rounds | [docs/practical-rounds.md](docs/practical-rounds.md) |
 | get unstuck on a problem | `./lc.py hint 78` or `./lc.py hint maze_solver` |
+| learn a technique, with diagrams | [docs/learn/](docs/learn/README.md) |
 | look up a code template | [docs/templates.md](docs/templates.md) |
 | follow a day-by-day plan | [docs/study-plan.md](docs/study-plan.md) (20 days) |
 | add a LeetCode or practical problem | [docs/adding-problems.md](docs/adding-problems.md) |
@@ -66,7 +67,7 @@ leetcode-practice/
 ├── README.md            this page
 ├── NOTES.md             your questions, mistakes and interview log
 ├── lc.py                the runner
-├── docs/                templates, practical-round habits, 20-day plan, adding problems
+├── docs/                algorithms guide (learn/), templates, practical-round habits, 20-day plan, adding problems
 ├── .vscode/             Cursor settings: hides the .start/ copies, hint files and caches, sets up the test panel
 ├── common/              helpers the tests use (trees, graphs, loading solutions)
 ├── problems/<number>_<name>/

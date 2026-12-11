@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="400" viewBox="0 0 760 400" font-family="Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="k" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#111827"/></marker>
+    <marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#f59e0b"/></marker>
+    <marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#9ca3af"/></marker>
+  </defs>
+  <rect width="760" height="400" fill="#ffffff"/>
+  <text x="20" y="30" text-anchor="start" font-size="17" fill="#111827" font-weight="bold">Earliest end first on six meetings, sorted by end</text>
+  <text x="20" y="70" text-anchor="start" font-size="15" fill="#111827">[1, 3)</text>
+  <rect x="140" y="52" width="80" height="26" rx="3" fill="#2563eb" stroke="#111827" stroke-width="1.5"/>
+  <text x="180.0" y="70.0" text-anchor="middle" font-size="14" fill="#ffffff"></text>
+  <text x="560" y="70" text-anchor="start" font-size="15" fill="#111827">take, last end = 3</text>
+  <text x="20" y="110" text-anchor="start" font-size="15" fill="#111827">[2, 5)</text>
+  <rect x="180" y="92" width="120" height="26" rx="3" fill="#e5e7eb" stroke="#9ca3af" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <text x="240.0" y="110.0" text-anchor="middle" font-size="14" fill="#6b7280"></text>
+  <text x="560" y="110" text-anchor="start" font-size="15" fill="#6b7280">starts at 2 &lt; 3, skip</text>
+  <text x="20" y="150" text-anchor="start" font-size="15" fill="#111827">[4, 6)</text>
+  <rect x="260" y="132" width="80" height="26" rx="3" fill="#2563eb" stroke="#111827" stroke-width="1.5"/>
+  <text x="300.0" y="150.0" text-anchor="middle" font-size="14" fill="#ffffff"></text>
+  <text x="560" y="150" text-anchor="start" font-size="15" fill="#111827">take, last end = 6</text>
+  <text x="20" y="190" text-anchor="start" font-size="15" fill="#111827">[6, 8)</text>
+  <rect x="340" y="172" width="80" height="26" rx="3" fill="#2563eb" stroke="#111827" stroke-width="1.5"/>
+  <text x="380.0" y="190.0" text-anchor="middle" font-size="14" fill="#ffffff"></text>
+  <text x="560" y="190" text-anchor="start" font-size="15" fill="#111827">6 ≥ 6, take, last end = 8</text>
+  <text x="20" y="230" text-anchor="start" font-size="15" fill="#111827">[5, 9)</text>
+  <rect x="300" y="212" width="160" height="26" rx="3" fill="#e5e7eb" stroke="#9ca3af" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <text x="380.0" y="230.0" text-anchor="middle" font-size="14" fill="#6b7280"></text>
+  <text x="560" y="230" text-anchor="start" font-size="15" fill="#6b7280">starts at 5 &lt; 8, skip</text>
+  <text x="20" y="270" text-anchor="start" font-size="15" fill="#111827">[8, 10)</text>
+  <rect x="420" y="252" width="80" height="26" rx="3" fill="#2563eb" stroke="#111827" stroke-width="1.5"/>
+  <text x="460.0" y="270.0" text-anchor="middle" font-size="14" fill="#ffffff"></text>
+  <text x="560" y="270" text-anchor="start" font-size="15" fill="#111827">take, last end = 10</text>
+  <line x1="90" y1="310" x2="550" y2="310" stroke="#111827" stroke-width="1.5"/>
+  <line x1="100" y1="305" x2="100" y2="315" stroke="#111827" stroke-width="1.5"/>
+  <text x="100" y="332" text-anchor="middle" font-size="14" fill="#111827">0</text>
+  <line x1="140" y1="305" x2="140" y2="315" stroke="#111827" stroke-width="1.5"/>
+  <text x="140" y="332" text-anchor="middle" font-size="14" fill="#111827">1</text>
+  <line x1="180" y1="305" x2="180" y2="315" stroke="#111827" stroke-width="1.5"/>
+  <text x="180" y="332" text-anchor="middle" font-size="14" fill="#111827">2</text>
+  <line x1="220" y1="305" x2="220" y2="315" stroke="#111827" stroke-width="1.5"/>
+  <text x="220" y="332" text-anchor="middle" font-size="14" fill="#111827">3</text>
+  <line x1="260" y1="305" x2="260" y2="315" stroke="#111827" stroke-width="1.5"/>
+  <text x="260" y="332" text-anchor="middle" font-size="14" fill="#111827">4</text>
+  <line x1="300" y1="305" x2="300" y2="315" stroke="#111827" stroke-width="1.5"/>
+  <text x="300" y="332" text-anchor="middle" font-size="14" fill="#111827">5</text>
+  <line x1="340" y1="305" x2="340" y2="315" stroke="#111827" stroke-width="1.5"/>
+  <text x="340" y="332" text-anchor="middle" font-size="14" fill="#111827">6</text>
+  <line x1="380" y1="305" x2="380" y2="315" stroke="#111827" stroke-width="1.5"/>
+  <text x="380" y="332" text-anchor="middle" font-size="14" fill="#111827">7</text>
+  <line x1="420" y1="305" x2="420" y2="315" stroke="#111827" stroke-width="1.5"/>
+  <text x="420" y="332" text-anchor="middle" font-size="14" fill="#111827">8</text>
+  <line x1="460" y1="305" x2="460" y2="315" stroke="#111827" stroke-width="1.5"/>
+  <text x="460" y="332" text-anchor="middle" font-size="14" fill="#111827">9</text>
+  <line x1="500" y1="305" x2="500" y2="315" stroke="#111827" stroke-width="1.5"/>
+  <text x="500" y="332" text-anchor="middle" font-size="14" fill="#111827">10</text>
+  <line x1="540" y1="305" x2="540" y2="315" stroke="#111827" stroke-width="1.5"/>
+  <text x="540" y="332" text-anchor="middle" font-size="14" fill="#111827">11</text>
+  <text x="20" y="358" text-anchor="start" font-size="15" fill="#111827">Four meetings are kept. Each skipped one starts before the last kept meeting ends.</text>
+  <text x="20" y="380" text-anchor="start" font-size="15" fill="#111827">Touching is allowed because the meetings are half-open.</text>
+</svg>

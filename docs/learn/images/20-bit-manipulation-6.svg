@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="294" viewBox="0 0 740 294" font-family="Helvetica, Arial, sans-serif" font-size="16">
+  <rect width="740" height="294" fill="#ffffff"/>
+  <defs>
+    <marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker>
+    <marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker>
+    <marker id="aa" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#f59e0b"/></marker>
+    <marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#111827"/></marker>
+  </defs>
+  <text x="216" y="59" text-anchor="end" fill="#111827" font-size="16" font-weight="bold">6</text>
+  <rect x="233" y="30" width="38" height="42" rx="5" fill="#e5e7eb"/>
+  <text x="252.0" y="59" text-anchor="middle" fill="#111827" font-size="20" font-weight="bold">0</text>
+  <rect x="277" y="30" width="38" height="42" rx="5" fill="#e5e7eb"/>
+  <text x="296.0" y="59" text-anchor="middle" fill="#111827" font-size="20" font-weight="bold">0</text>
+  <rect x="321" y="30" width="38" height="42" rx="5" fill="#e5e7eb"/>
+  <text x="340.0" y="59" text-anchor="middle" fill="#111827" font-size="20" font-weight="bold">0</text>
+  <rect x="365" y="30" width="38" height="42" rx="5" fill="#e5e7eb"/>
+  <text x="384.0" y="59" text-anchor="middle" fill="#111827" font-size="20" font-weight="bold">0</text>
+  <rect x="409" y="30" width="38" height="42" rx="5" fill="#e5e7eb"/>
+  <text x="428.0" y="59" text-anchor="middle" fill="#111827" font-size="20" font-weight="bold">0</text>
+  <rect x="453" y="30" width="38" height="42" rx="5" fill="#2563eb"/>
+  <text x="472.0" y="59" text-anchor="middle" fill="#ffffff" font-size="20" font-weight="bold">1</text>
+  <rect x="497" y="30" width="38" height="42" rx="5" fill="#2563eb"/>
+  <text x="516.0" y="59" text-anchor="middle" fill="#ffffff" font-size="20" font-weight="bold">1</text>
+  <rect x="541" y="30" width="38" height="42" rx="5" fill="#e5e7eb"/>
+  <text x="560.0" y="59" text-anchor="middle" fill="#111827" font-size="20" font-weight="bold">0</text>
+  <text x="216" y="113" text-anchor="end" fill="#111827" font-size="16" font-weight="bold">~6 (flip)</text>
+  <rect x="233" y="84" width="38" height="42" rx="5" fill="#93c5fd"/>
+  <text x="252.0" y="113" text-anchor="middle" fill="#111827" font-size="20" font-weight="bold">1</text>
+  <rect x="277" y="84" width="38" height="42" rx="5" fill="#93c5fd"/>
+  <text x="296.0" y="113" text-anchor="middle" fill="#111827" font-size="20" font-weight="bold">1</text>
+  <rect x="321" y="84" width="38" height="42" rx="5" fill="#93c5fd"/>
+  <text x="340.0" y="113" text-anchor="middle" fill="#111827" font-size="20" font-weight="bold">1</text>
+  <rect x="365" y="84" width="38" height="42" rx="5" fill="#93c5fd"/>
+  <text x="384.0" y="113" text-anchor="middle" fill="#111827" font-size="20" font-weight="bold">1</text>
+  <rect x="409" y="84" width="38" height="42" rx="5" fill="#93c5fd"/>
+  <text x="428.0" y="113" text-anchor="middle" fill="#111827" font-size="20" font-weight="bold">1</text>
+  <rect x="453" y="84" width="38" height="42" rx="5" fill="#e5e7eb"/>
+  <text x="472.0" y="113" text-anchor="middle" fill="#111827" font-size="20" font-weight="bold">0</text>
+  <rect x="497" y="84" width="38" height="42" rx="5" fill="#e5e7eb"/>
+  <text x="516.0" y="113" text-anchor="middle" fill="#111827" font-size="20" font-weight="bold">0</text>
+  <rect x="541" y="84" width="38" height="42" rx="5" fill="#93c5fd"/>
+  <text x="560.0" y="113" text-anchor="middle" fill="#111827" font-size="20" font-weight="bold">1</text>
+  <text x="596" y="113" text-anchor="start" fill="#111827" font-size="16">= -7</text>
+  <text x="216" y="167" text-anchor="end" fill="#111827" font-size="16" font-weight="bold">-6 = ~6 + 1</text>
+  <rect x="233" y="138" width="38" height="42" rx="5" fill="#2563eb"/>
+  <text x="252.0" y="167" text-anchor="middle" fill="#ffffff" font-size="20" font-weight="bold">1</text>
+  <rect x="277" y="138" width="38" height="42" rx="5" fill="#2563eb"/>
+  <text x="296.0" y="167" text-anchor="middle" fill="#ffffff" font-size="20" font-weight="bold">1</text>
+  <rect x="321" y="138" width="38" height="42" rx="5" fill="#2563eb"/>
+  <text x="340.0" y="167" text-anchor="middle" fill="#ffffff" font-size="20" font-weight="bold">1</text>
+  <rect x="365" y="138" width="38" height="42" rx="5" fill="#2563eb"/>
+  <text x="384.0" y="167" text-anchor="middle" fill="#ffffff" font-size="20" font-weight="bold">1</text>
+  <rect x="409" y="138" width="38" height="42" rx="5" fill="#2563eb"/>
+  <text x="428.0" y="167" text-anchor="middle" fill="#ffffff" font-size="20" font-weight="bold">1</text>
+  <rect x="453" y="138" width="38" height="42" rx="5" fill="#e5e7eb"/>
+  <text x="472.0" y="167" text-anchor="middle" fill="#111827" font-size="20" font-weight="bold">0</text>
+  <rect x="497" y="138" width="38" height="42" rx="5" fill="#2563eb"/>
+  <text x="516.0" y="167" text-anchor="middle" fill="#ffffff" font-size="20" font-weight="bold">1</text>
+  <rect x="541" y="138" width="38" height="42" rx="5" fill="#e5e7eb"/>
+  <text x="560.0" y="167" text-anchor="middle" fill="#111827" font-size="20" font-weight="bold">0</text>
+  <text x="596" y="167" text-anchor="start" fill="#111827" font-size="16">8-bit view</text>
+  <text x="216" y="226" text-anchor="end" fill="#111827" font-size="16" font-weight="bold">Python's -6</text>
+  <text x="234" y="226" text-anchor="start" fill="#2563eb" font-size="18" font-weight="bold">...1111 1111 1111 1010</text>
+  <text x="596" y="226" text-anchor="start" fill="#111827" font-size="16">1s go on forever</text>
+  <text x="216" y="270" text-anchor="end" fill="#111827" font-size="16" font-weight="bold">-6 &amp; 0xFF</text>
+  <text x="234" y="270" text-anchor="start" fill="#111827" font-size="18" font-weight="bold">1111 1010 = 250</text>
+  <text x="596" y="270" text-anchor="start" fill="#111827" font-size="16">mask keeps 8 bits</text>
+</svg>

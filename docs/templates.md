@@ -3,7 +3,8 @@
 [Back to README](../README.md)
 
 These are generic skeletons for the common patterns. Names like `done`,
-`neighbors` and `valid` are placeholders.
+`neighbors` and `valid` are placeholders. For how each one works, with
+diagrams, see the [algorithms guide](learn/README.md).
 
 ## Backtracking
 

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="310" viewBox="0 0 720 310" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#111827">
+  <rect x="0" y="0" width="720" height="310" fill="#ffffff"/>
+  <text x="20" y="24" font-weight="bold" font-size="14">read</text>
+  <rect x="46" y="34" width="40" height="36" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/><text x="66" y="58" text-anchor="middle" font-size="18">(</text>
+  <text x="66" y="94" text-anchor="middle" font-size="14" fill="#4b5563">push</text>
+  <path d="M38,130 V244 H94 V130" fill="none" stroke="#4b5563" stroke-width="2"/>
+  <rect x="44" y="210" width="44" height="30" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/><text x="66" y="231" text-anchor="middle" font-size="16">(</text>
+  <rect x="130" y="34" width="40" height="36" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/><text x="150" y="58" text-anchor="middle" font-size="18">[</text>
+  <text x="150" y="94" text-anchor="middle" font-size="14" fill="#4b5563">push</text>
+  <path d="M122,130 V244 H178 V130" fill="none" stroke="#4b5563" stroke-width="2"/>
+  <rect x="128" y="210" width="44" height="30" fill="#ffffff" stroke="#9ca3af" stroke-width="1.5"/><text x="150" y="231" text-anchor="middle" font-size="16">(</text>
+  <rect x="128" y="178" width="44" height="30" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/><text x="150" y="199" text-anchor="middle" font-size="16">[</text>
+  <rect x="214" y="34" width="40" height="36" fill="#fef3c7" stroke="#f59e0b" stroke-width="2"/><text x="234" y="58" text-anchor="middle" font-size="18">]</text>
+  <text x="234" y="94" text-anchor="middle" font-size="14" fill="#b45309">pop [</text>
+  <path d="M206,130 V244 H262 V130" fill="none" stroke="#4b5563" stroke-width="2"/>
+  <rect x="212" y="210" width="44" height="30" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/><text x="234" y="231" text-anchor="middle" font-size="16">(</text>
+  <rect x="298" y="34" width="40" height="36" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/><text x="318" y="58" text-anchor="middle" font-size="18">{</text>
+  <text x="318" y="94" text-anchor="middle" font-size="14" fill="#4b5563">push</text>
+  <path d="M290,130 V244 H346 V130" fill="none" stroke="#4b5563" stroke-width="2"/>
+  <rect x="296" y="210" width="44" height="30" fill="#ffffff" stroke="#9ca3af" stroke-width="1.5"/><text x="318" y="231" text-anchor="middle" font-size="16">(</text>
+  <rect x="296" y="178" width="44" height="30" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/><text x="318" y="199" text-anchor="middle" font-size="16">{</text>
+  <rect x="382" y="34" width="40" height="36" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/><text x="402" y="58" text-anchor="middle" font-size="18">(</text>
+  <text x="402" y="94" text-anchor="middle" font-size="14" fill="#4b5563">push</text>
+  <path d="M374,130 V244 H430 V130" fill="none" stroke="#4b5563" stroke-width="2"/>
+  <rect x="380" y="210" width="44" height="30" fill="#ffffff" stroke="#9ca3af" stroke-width="1.5"/><text x="402" y="231" text-anchor="middle" font-size="16">(</text>
+  <rect x="380" y="178" width="44" height="30" fill="#ffffff" stroke="#9ca3af" stroke-width="1.5"/><text x="402" y="199" text-anchor="middle" font-size="16">{</text>
+  <rect x="380" y="146" width="44" height="30" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/><text x="402" y="167" text-anchor="middle" font-size="16">(</text>
+  <rect x="466" y="34" width="40" height="36" fill="#fef3c7" stroke="#f59e0b" stroke-width="2"/><text x="486" y="58" text-anchor="middle" font-size="18">)</text>
+  <text x="486" y="94" text-anchor="middle" font-size="14" fill="#b45309">pop (</text>
+  <path d="M458,130 V244 H514 V130" fill="none" stroke="#4b5563" stroke-width="2"/>
+  <rect x="464" y="210" width="44" height="30" fill="#ffffff" stroke="#9ca3af" stroke-width="1.5"/><text x="486" y="231" text-anchor="middle" font-size="16">(</text>
+  <rect x="464" y="178" width="44" height="30" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/><text x="486" y="199" text-anchor="middle" font-size="16">{</text>
+  <rect x="550" y="34" width="40" height="36" fill="#fef3c7" stroke="#f59e0b" stroke-width="2"/><text x="570" y="58" text-anchor="middle" font-size="18">}</text>
+  <text x="570" y="94" text-anchor="middle" font-size="14" fill="#b45309">pop {</text>
+  <path d="M542,130 V244 H598 V130" fill="none" stroke="#4b5563" stroke-width="2"/>
+  <rect x="548" y="210" width="44" height="30" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/><text x="570" y="231" text-anchor="middle" font-size="16">(</text>
+  <rect x="634" y="34" width="40" height="36" fill="#fef3c7" stroke="#f59e0b" stroke-width="2"/><text x="654" y="58" text-anchor="middle" font-size="18">)</text>
+  <text x="654" y="94" text-anchor="middle" font-size="14" fill="#b45309">pop (</text>
+  <path d="M626,130 V244 H682 V130" fill="none" stroke="#4b5563" stroke-width="2"/>
+  <text x="654" y="232" text-anchor="middle" font-size="14" fill="#4b5563">empty</text>
+  <text x="20" y="122" font-weight="bold" font-size="14">stack</text>
+  <text x="360" y="276" text-anchor="middle" font-size="14">Each closer must match the opener on top of the stack. Top is shown in blue.</text>
+  <text x="360" y="298" text-anchor="middle" font-size="14" fill="#4b5563">The stack ends empty, so every opener was closed and the string is balanced.</text>
+</svg>

@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="380" viewBox="0 0 760 380" font-family="Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="k" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#111827"/></marker>
+    <marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#f59e0b"/></marker>
+    <marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#9ca3af"/></marker>
+  </defs>
+  <rect width="760" height="380" fill="#ffffff"/>
+  <text x="20" y="30" text-anchor="start" font-size="17" fill="#111827" font-weight="bold">Merging [6, 8], [1, 4], [2, 3], [9, 10], [4, 5] after sorting by start</text>
+  <text x="20" y="72" text-anchor="start" font-size="15" fill="#111827">[1, 4]</text>
+  <rect x="145" y="56" width="165" height="22" rx="3" fill="#e5e7eb" stroke="#111827" stroke-width="1.5"/>
+  <text x="20" y="108" text-anchor="start" font-size="15" fill="#111827">[2, 3]</text>
+  <rect x="200" y="92" width="55" height="22" rx="3" fill="#e5e7eb" stroke="#111827" stroke-width="1.5"/>
+  <text x="20" y="144" text-anchor="start" font-size="15" fill="#111827">[4, 5]</text>
+  <rect x="310" y="128" width="55" height="22" rx="3" fill="#e5e7eb" stroke="#111827" stroke-width="1.5"/>
+  <text x="20" y="180" text-anchor="start" font-size="15" fill="#111827">[6, 8]</text>
+  <rect x="420" y="164" width="110" height="22" rx="3" fill="#e5e7eb" stroke="#111827" stroke-width="1.5"/>
+  <text x="20" y="216" text-anchor="start" font-size="15" fill="#111827">[9, 10]</text>
+  <rect x="585" y="200" width="55" height="22" rx="3" fill="#e5e7eb" stroke="#111827" stroke-width="1.5"/>
+  <line x1="20" y1="245" x2="740" y2="245" stroke="#e5e7eb" stroke-width="2"/>
+  <text x="20" y="281" text-anchor="start" font-size="15" fill="#111827" font-weight="bold">merged</text>
+  <rect x="145" y="264" width="220" height="24" rx="3" fill="#2563eb" stroke="#111827" stroke-width="1.5"/>
+  <text x="255.0" y="258" text-anchor="middle" font-size="14" fill="#2563eb">[1, 5]</text>
+  <rect x="420" y="264" width="110" height="24" rx="3" fill="#2563eb" stroke="#111827" stroke-width="1.5"/>
+  <text x="475.0" y="258" text-anchor="middle" font-size="14" fill="#2563eb">[6, 8]</text>
+  <rect x="585" y="264" width="55" height="24" rx="3" fill="#2563eb" stroke="#111827" stroke-width="1.5"/>
+  <text x="612.5" y="258" text-anchor="middle" font-size="14" fill="#2563eb">[9, 10]</text>
+  <line x1="80" y1="320" x2="705" y2="320" stroke="#111827" stroke-width="1.5"/>
+  <line x1="90" y1="315" x2="90" y2="325" stroke="#111827" stroke-width="1.5"/>
+  <text x="90" y="342" text-anchor="middle" font-size="14" fill="#111827">0</text>
+  <line x1="145" y1="315" x2="145" y2="325" stroke="#111827" stroke-width="1.5"/>
+  <text x="145" y="342" text-anchor="middle" font-size="14" fill="#111827">1</text>
+  <line x1="200" y1="315" x2="200" y2="325" stroke="#111827" stroke-width="1.5"/>
+  <text x="200" y="342" text-anchor="middle" font-size="14" fill="#111827">2</text>
+  <line x1="255" y1="315" x2="255" y2="325" stroke="#111827" stroke-width="1.5"/>
+  <text x="255" y="342" text-anchor="middle" font-size="14" fill="#111827">3</text>
+  <line x1="310" y1="315" x2="310" y2="325" stroke="#111827" stroke-width="1.5"/>
+  <text x="310" y="342" text-anchor="middle" font-size="14" fill="#111827">4</text>
+  <line x1="365" y1="315" x2="365" y2="325" stroke="#111827" stroke-width="1.5"/>
+  <text x="365" y="342" text-anchor="middle" font-size="14" fill="#111827">5</text>
+  <line x1="420" y1="315" x2="420" y2="325" stroke="#111827" stroke-width="1.5"/>
+  <text x="420" y="342" text-anchor="middle" font-size="14" fill="#111827">6</text>
+  <line x1="475" y1="315" x2="475" y2="325" stroke="#111827" stroke-width="1.5"/>
+  <text x="475" y="342" text-anchor="middle" font-size="14" fill="#111827">7</text>
+  <line x1="530" y1="315" x2="530" y2="325" stroke="#111827" stroke-width="1.5"/>
+  <text x="530" y="342" text-anchor="middle" font-size="14" fill="#111827">8</text>
+  <line x1="585" y1="315" x2="585" y2="325" stroke="#111827" stroke-width="1.5"/>
+  <text x="585" y="342" text-anchor="middle" font-size="14" fill="#111827">9</text>
+  <line x1="640" y1="315" x2="640" y2="325" stroke="#111827" stroke-width="1.5"/>
+  <text x="640" y="342" text-anchor="middle" font-size="14" fill="#111827">10</text>
+  <line x1="695" y1="315" x2="695" y2="325" stroke="#111827" stroke-width="1.5"/>
+  <text x="695" y="342" text-anchor="middle" font-size="14" fill="#111827">11</text>
+  <text x="20" y="368" text-anchor="start" font-size="15" fill="#111827">[2, 3] sits inside [1, 4], and [4, 5] touches it, so all three join into [1, 5].</text>
+</svg>

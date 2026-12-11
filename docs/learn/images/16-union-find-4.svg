@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="525" viewBox="0 0 740 525" font-family="Helvetica, Arial, sans-serif" font-size="16">
+  <rect width="740" height="525" fill="#ffffff"/>
+  <defs>
+    <marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker>
+    <marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker>
+    <marker id="aa" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#f59e0b"/></marker>
+    <marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#111827"/></marker>
+  </defs>
+  <rect x="8" y="4" width="229" height="228" rx="8" fill="#ffffff" stroke="#e5e7eb" stroke-width="2"/>
+  <text x="122.5" y="26" text-anchor="middle" fill="#111827" font-size="15" font-weight="bold">start</text>
+  <circle cx="33" cy="129" r="16" fill="#f59e0b"/>
+  <text x="33" y="134.25" text-anchor="middle" fill="#111827" font-size="15" font-weight="bold">0</text>
+  <circle cx="69" cy="129" r="16" fill="#f59e0b"/>
+  <text x="69" y="134.25" text-anchor="middle" fill="#111827" font-size="15" font-weight="bold">1</text>
+  <circle cx="105" cy="129" r="16" fill="#f59e0b"/>
+  <text x="105" y="134.25" text-anchor="middle" fill="#111827" font-size="15" font-weight="bold">2</text>
+  <circle cx="141" cy="129" r="16" fill="#f59e0b"/>
+  <text x="141" y="134.25" text-anchor="middle" fill="#111827" font-size="15" font-weight="bold">3</text>
+  <circle cx="177" cy="129" r="16" fill="#f59e0b"/>
+  <text x="177" y="134.25" text-anchor="middle" fill="#111827" font-size="15" font-weight="bold">4</text>
+  <circle cx="213" cy="129" r="16" fill="#f59e0b"/>
+  <text x="213" y="134.25" text-anchor="middle" fill="#111827" font-size="15" font-weight="bold">5</text>
+  <text x="122.5" y="224" text-anchor="middle" fill="#111827" font-size="14">parent [0, 1, 2, 3, 4, 5]</text>
+  <rect x="253" y="4" width="229" height="228" rx="8" fill="#ffffff" stroke="#e5e7eb" stroke-width="2"/>
+  <text x="367.5" y="26" text-anchor="middle" fill="#111827" font-size="15" font-weight="bold">1. union(0, 1)</text>
+  <line x1="288.0" y1="138.0" x2="288.0" y2="103.0" stroke="#6b7280" stroke-width="2.2" marker-end="url(#ag)"/>
+  <circle cx="288" cy="84" r="16" fill="#f59e0b"/>
+  <text x="288" y="89.25" text-anchor="middle" fill="#111827" font-size="15" font-weight="bold">0</text>
+  <circle cx="288" cy="154" r="16" fill="#93c5fd"/>
+  <text x="288" y="159.25" text-anchor="middle" fill="#111827" font-size="15" font-weight="bold">1</text>
+  <circle cx="338" cy="84" r="16" fill="#f59e0b"/>
+  <text x="338" y="89.25" text-anchor="middle" fill="#111827" font-size="15" font-weight="bold">2</text>
+  <circle cx="378" cy="84" r="16" fill="#f59e0b"/>
+  <text x="378" y="89.25" text-anchor="middle" fill="#111827" font-size="15" font-weight="bold">3</text>
+  <circle cx="418" cy="84" r="16" fill="#f59e0b"/>
+  <text x="418" y="89.25" text-anchor="middle" fill="#111827" font-size="15" font-weight="bold">4</text>
+  <circle cx="458" cy="84" r="16" fill="#f59e0b"/>
+  <text x="458" y="89.25" text-anchor="middle" fill="#111827" font-size="15" font-weight="bold">5</text>
+  <text x="367.5" y="224" text-anchor="middle" fill="#111827" font-size="14">parent [0, 0, 2, 3, 4, 5]</text>
+  <rect x="498" y="4" width="229" height="228" rx="8" fill="#ffffff" stroke="#e5e7eb" stroke-width="2"/>
+  <text x="612.5" y="26" text-anchor="middle" fill="#111827" font-size="15" font-weight="bold">2. union(2, 3)</text>
+  <line x1="533.0" y1="138.0" x2="533.0" y2="103.0" stroke="#6b7280" stroke-width="2.2" marker-end="url(#ag)"/>
+  <line x1="598.0" y1="138.0" x2="598.0" y2="103.0" stroke="#6b7280" stroke-width="2.2" marker-end="url(#ag)"/>
+  <circle cx="533" cy="84" r="16" fill="#f59e0b"/>
+  <text x="533" y="89.25" text-anchor="middle" fill="#111827" font-size="15" font-weight="bold">0</text>
+  <circle cx="533" cy="154" r="16" fill="#93c5fd"/>
+  <text x="533" y="159.25" text-anchor="middle" fill="#111827" font-size="15" font-weight="bold">1</text>
+  <circle cx="598" cy="84" r="16" fill="#f59e0b"/>
+  <text x="598" y="89.25" text-anchor="middle" fill="#111827" font-size="15" font-weight="bold">2</text>
+  <circle cx="598" cy="154" r="16" fill="#93c5fd"/>
+  <text x="598" y="159.25" text-anchor="middle" fill="#111827" font-size="15" font-weight="bold">3</text>
+  <circle cx="658" cy="84" r="16" fill="#f59e0b"/>
+  <text x="658" y="89.25" text-anchor="middle" fill="#111827" font-size="15" font-weight="bold">4</text>
+  <circle cx="703" cy="84" r="16" fill="#f59e0b"/>
+  <text x="703" y="89.25" text-anchor="middle" fill="#111827" font-size="15" font-weight="bold">5</text>
+  <text x="612.5" y="224" text-anchor="middle" fill="#111827" font-size="14">parent [0, 0, 2, 2, 4, 5]</text>
+  <rect x="8" y="244" width="229" height="228" rx="8" fill="#ffffff" stroke="#e5e7eb" stroke-width="2"/>
+  <text x="122.5" y="266" text-anchor="middle" fill="#111827" font-size="15" font-weight="bold">3. union(3, 1)</text>
+  <line x1="66.6" y1="360.5" x2="82.8" y2="335.0" stroke="#6b7280" stroke-width="2.2" marker-end="url(#ag)"/>
+  <line x1="58.0" y1="413.0" x2="58.0" y2="393.0" stroke="#6b7280" stroke-width="2.2" marker-end="url(#ag)"/>
+  <line x1="119.4" y1="360.5" x2="103.2" y2="335.0" stroke="#6b7280" stroke-width="2.2" marker-end="url(#ag)"/>
+  <circle cx="93" cy="319" r="16" fill="#f59e0b"/>
+  <text x="93" y="324.25" text-anchor="middle" fill="#111827" font-size="15" font-weight="bold">2</text>
+  <circle cx="58" cy="374" r="16" fill="#93c5fd"/>
+  <text x="58" y="379.25" text-anchor="middle" fill="#111827" font-size="15" font-weight="bold">0</text>
+  <circle cx="128" cy="374" r="16" fill="#93c5fd"/>
+  <text x="128" y="379.25" text-anchor="middle" fill="#111827" font-size="15" font-weight="bold">3</text>
+  <circle cx="58" cy="429" r="16" fill="#93c5fd"/>
+  <text x="58" y="434.25" text-anchor="middle" fill="#111827" font-size="15" font-weight="bold">1</text>
+  <circle cx="178" cy="319" r="16" fill="#f59e0b"/>
+  <text x="178" y="324.25" text-anchor="middle" fill="#111827" font-size="15" font-weight="bold">4</text>
+  <circle cx="216" cy="319" r="16" fill="#f59e0b"/>
+  <text x="216" y="324.25" text-anchor="middle" fill="#111827" font-size="15" font-weight="bold">5</text>
+  <text x="122.5" y="464" text-anchor="middle" fill="#111827" font-size="14">parent [2, 0, 2, 2, 4, 5]</text>
+  <rect x="253" y="244" width="229" height="228" rx="8" fill="#ffffff" stroke="#e5e7eb" stroke-width="2"/>
+  <text x="367.5" y="266" text-anchor="middle" fill="#111827" font-size="15" font-weight="bold">4. union(4, 5)</text>
+  <line x1="311.6" y1="360.5" x2="327.8" y2="335.0" stroke="#6b7280" stroke-width="2.2" marker-end="url(#ag)"/>
+  <line x1="303.0" y1="413.0" x2="303.0" y2="393.0" stroke="#6b7280" stroke-width="2.2" marker-end="url(#ag)"/>
+  <line x1="364.4" y1="360.5" x2="348.2" y2="335.0" stroke="#6b7280" stroke-width="2.2" marker-end="url(#ag)"/>
+  <line x1="443.0" y1="373.0" x2="443.0" y2="338.0" stroke="#6b7280" stroke-width="2.2" marker-end="url(#ag)"/>
+  <circle cx="338" cy="319" r="16" fill="#f59e0b"/>
+  <text x="338" y="324.25" text-anchor="middle" fill="#111827" font-size="15" font-weight="bold">2</text>
+  <circle cx="303" cy="374" r="16" fill="#93c5fd"/>
+  <text x="303" y="379.25" text-anchor="middle" fill="#111827" font-size="15" font-weight="bold">0</text>
+  <circle cx="373" cy="374" r="16" fill="#93c5fd"/>
+  <text x="373" y="379.25" text-anchor="middle" fill="#111827" font-size="15" font-weight="bold">3</text>
+  <circle cx="303" cy="429" r="16" fill="#93c5fd"/>
+  <text x="303" y="434.25" text-anchor="middle" fill="#111827" font-size="15" font-weight="bold">1</text>
+  <circle cx="443" cy="319" r="16" fill="#f59e0b"/>
+  <text x="443" y="324.25" text-anchor="middle" fill="#111827" font-size="15" font-weight="bold">4</text>
+  <circle cx="443" cy="389" r="16" fill="#93c5fd"/>
+  <text x="443" y="394.25" text-anchor="middle" fill="#111827" font-size="15" font-weight="bold">5</text>
+  <text x="367.5" y="464" text-anchor="middle" fill="#111827" font-size="14">parent [2, 0, 2, 2, 4, 4]</text>
+  <rect x="498" y="244" width="229" height="228" rx="8" fill="#ffffff" stroke="#e5e7eb" stroke-width="2"/>
+  <text x="612.5" y="266" text-anchor="middle" fill="#111827" font-size="15" font-weight="bold">5. union(1, 2): same root</text>
+  <line x1="542.3" y1="376.0" x2="572.0" y2="334.5" stroke="#6b7280" stroke-width="2.2" marker-end="url(#ag)"/>
+  <line x1="583.0" y1="373.0" x2="583.0" y2="338.0" stroke="#6b7280" stroke-width="2.2" marker-end="url(#ag)"/>
+  <line x1="623.7" y1="376.0" x2="594.0" y2="334.5" stroke="#6b7280" stroke-width="2.2" marker-end="url(#ag)"/>
+  <line x1="693.0" y1="373.0" x2="693.0" y2="338.0" stroke="#6b7280" stroke-width="2.2" marker-end="url(#ag)"/>
+  <circle cx="583" cy="319" r="16" fill="#f59e0b"/>
+  <text x="583" y="324.25" text-anchor="middle" fill="#111827" font-size="15" font-weight="bold">2</text>
+  <circle cx="533" cy="389" r="16" fill="#93c5fd"/>
+  <text x="533" y="394.25" text-anchor="middle" fill="#111827" font-size="15" font-weight="bold">0</text>
+  <circle cx="583" cy="389" r="16" fill="#2563eb"/>
+  <text x="583" y="394.25" text-anchor="middle" fill="#ffffff" font-size="15" font-weight="bold">1</text>
+  <circle cx="633" cy="389" r="16" fill="#93c5fd"/>
+  <text x="633" y="394.25" text-anchor="middle" fill="#111827" font-size="15" font-weight="bold">3</text>
+  <circle cx="693" cy="319" r="16" fill="#f59e0b"/>
+  <text x="693" y="324.25" text-anchor="middle" fill="#111827" font-size="15" font-weight="bold">4</text>
+  <circle cx="693" cy="389" r="16" fill="#93c5fd"/>
+  <text x="693" y="394.25" text-anchor="middle" fill="#111827" font-size="15" font-weight="bold">5</text>
+  <text x="612.5" y="464" text-anchor="middle" fill="#111827" font-size="14">parent [2, 2, 2, 2, 4, 4]</text>
+  <circle cx="200" cy="502" r="9" fill="#f59e0b"/>
+  <text x="216" y="507" text-anchor="start" fill="#111827" font-size="15">root</text>
+  <circle cx="290" cy="502" r="9" fill="#2563eb"/>
+  <text x="306" y="507" text-anchor="start" fill="#111827" font-size="15">re-pointed by path compression</text>
+</svg>

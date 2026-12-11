@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="290" viewBox="0 0 720 290" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#111827">
+  <defs>
+    <marker id="c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/>
+    </marker>
+    <marker id="c2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#b45309"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="720" height="290" fill="#ffffff"/>
+  <text x="360" y="26" text-anchor="middle" font-weight="bold">Removing duplicates in place, partway through</text>
+  <path d="M472,106 C472,58 304,58 304,104" fill="none" stroke="#b45309" stroke-width="2" marker-end="url(#c2)"/>
+  <text x="388" y="56" text-anchor="middle" fill="#b45309">copy 3 into slot 2</text>
+  <g stroke="#9ca3af" stroke-width="1.5">
+    <rect x="164" y="110" width="56" height="40" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+    <rect x="220" y="110" width="56" height="40" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+    <rect x="276" y="110" width="56" height="40" fill="#e5e7eb"/>
+    <rect x="332" y="110" width="56" height="40" fill="#e5e7eb"/>
+    <rect x="388" y="110" width="56" height="40" fill="#e5e7eb"/>
+    <rect x="444" y="110" width="56" height="40" fill="#fef3c7" stroke="#f59e0b" stroke-width="2"/>
+    <rect x="500" y="110" width="56" height="40" fill="#ffffff"/>
+  </g>
+  <g text-anchor="middle">
+    <text x="192" y="136">1</text><text x="248" y="136">2</text><text x="304" y="136">2</text><text x="360" y="136">2</text><text x="416" y="136">2</text><text x="472" y="136">3</text><text x="528" y="136">4</text>
+  </g>
+  <g font-size="14" fill="#4b5563" text-anchor="middle">
+    <text x="192" y="168">0</text><text x="248" y="168">1</text><text x="304" y="168">2</text><text x="360" y="168">3</text><text x="416" y="168">4</text><text x="472" y="168">5</text><text x="528" y="168">6</text>
+  </g>
+  <g stroke="#2563eb" stroke-width="2" marker-end="url(#c)">
+    <line x1="304" y1="210" x2="304" y2="176"/>
+    <line x1="472" y1="210" x2="472" y2="176"/>
+  </g>
+  <g fill="#2563eb" text-anchor="middle">
+    <text x="304" y="228" font-weight="bold">slow</text>
+    <text x="472" y="228" font-weight="bold">fast</text>
+    <text x="304" y="246" font-size="14">next slot to write</text>
+    <text x="472" y="246" font-size="14">next value to read</text>
+  </g>
+  <g font-size="14">
+    <rect x="70" y="262" width="16" height="16" fill="#dbeafe" stroke="#2563eb"/><text x="92" y="275">kept, no duplicates</text>
+    <rect x="270" y="262" width="16" height="16" fill="#e5e7eb" stroke="#9ca3af"/><text x="292" y="275">free to overwrite</text>
+    <rect x="460" y="262" width="16" height="16" fill="#fef3c7" stroke="#f59e0b"/><text x="482" y="275">new value, differs from a[slow - 1]</text>
+  </g>
+</svg>
