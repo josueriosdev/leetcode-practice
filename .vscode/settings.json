@@ -2,13 +2,22 @@
   "files.exclude": {
     "**/.start": true,
     "**/__pycache__": true,
-    "**/.pytest_cache": true
+    "**/.pytest_cache": true,
+    "**/.hints.md": true,
+    "**/.after.md": true,
+    ".hint-progress.json": true
   },
   "search.exclude": {
-    "**/.start": true
+    "**/.start": true,
+    "**/.hints.md": true,
+    "**/.after.md": true,
+    ".hint-progress.json": true
   },
   "python.testing.pytestEnabled": true,
   "python.testing.unittestEnabled": false,
-  "python.testing.pytestArgs": ["problems", "practical"],
+  "python.testing.pytestArgs": [
+    "problems",
+    "practical"
+  ],
   "markdown.preview.breaks": false
 }

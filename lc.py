@@ -1,14 +1,15 @@
 #!/usr/bin/env python3
 """lc: add, test and track interview practice problems. Standard library only; the tests need pytest.
 
-  ./lc.py add <leetcode url or slug> -s <section>   scaffold a new problem
-  ./lc.py test [number | section] [pytest args]     run tests
+  ./lc.py add <leetcode url or slug>                scaffold a new problem
+  ./lc.py test [number] [pytest args]               run tests
   ./lc.py status                                    pass/fail table for every LeetCode problem
   ./lc.py index                                     rebuild the index in README.md
   ./lc.py practical [name] [level]                  build-it problems, one level at a time
   ./lc.py                                           home screen: progress and what to do next
   ./lc.py next                                      the next unsolved LeetCode problem
   ./lc.py reset <number | practical name>           put a problem back to its starting code
+  ./lc.py hint <number | practical name>            show the next hint, one at a time
 """
 
 import argparse
@@ -28,32 +29,11 @@ PRACTICAL = ROOT / "practical"
 README = ROOT / "README.md"
 START, END = "<!-- INDEX:START -->", "<!-- INDEX:END -->"
 START_DIR = ".start"
+HINT_PROGRESS = ROOT / ".hint-progress.json"
+DIFFICULTIES = ("Easy", "Medium", "Hard")
+HINTS, AFTER = ".hints.md", ".after.md"
 NOT_CODE = {"README.md", "levels", "tests", "mazes", "assets", START_DIR, "__pycache__"}
 
-# Folder name -> heading in the index. Order here is the order in the README.
-# A section that is not listed still works, it just goes at the end.
-SECTIONS = {
-    "arrays_hashing": "Arrays, hashing and matrix",
-    "two_pointers": "Two pointers",
-    "sliding_window": "Sliding window",
-    "prefix_sums": "Prefix sums and hashing",
-    "stack": "Stack",
-    "monotonic_stack": "Monotonic stack",
-    "binary_search": "Binary search",
-    "linked_list": "Linked lists",
-    "trees": "Trees",
-    "tries": "Tries",
-    "heaps": "Heaps",
-    "backtracking": "Backtracking",
-    "graphs": "Graphs",
-    "union_find": "Union-Find",
-    "shortest_path": "Shortest paths",
-    "intervals": "Intervals",
-    "greedy": "Greedy",
-    "dp": "Dynamic programming",
-    "bit_manipulation": "Bit manipulation",
-    "design": "Design data structures",
-}
 
 API = "https://leetcode.com/graphql"
 QUERY = """query q($s: String!) { question(titleSlug: $s) {
@@ -314,20 +294,13 @@ README_TEMPLATE = """# {id}. {title}
 
 # ---------------------------------------------------------------- commands
 
-def section_title(key):
-    return SECTIONS.get(key, key.replace("_", " ").title())
-
-
 def cmd_add(args):
-    if args.section not in SECTIONS and not args.new_section:
-        sys.exit(f"Unknown section '{args.section}'. Use one of {', '.join(SECTIONS)},\n"
-                 f"or pass --new-section to create it.")
     q = fetch(slug_from(args.target))
     num = int(q["questionFrontendId"]) if q["questionFrontendId"].isdigit() else q["questionFrontendId"]
     prefix = f"{num:04d}" if isinstance(num, int) else str(num)
-    if list(PROBLEMS.glob(f"*/{prefix}_*")):
+    if list(PROBLEMS.glob(f"{prefix}_*")):
         sys.exit(f"Problem {num} already exists.")
-    folder = PROBLEMS / args.section / f"{prefix}_{q['titleSlug'].replace('-', '_')}"
+    folder = PROBLEMS / f"{prefix}_{q['titleSlug'].replace('-', '_')}"
     folder.mkdir(parents=True)
 
     stub, method, design = make_stub(q)
@@ -344,7 +317,7 @@ def cmd_add(args):
     template = DESIGN_TEST_TEMPLATE if design else TEST_TEMPLATE
     (folder / "test_solution.py").write_text(template.format(
         id=q["questionFrontendId"], title=q["title"], method=method))
-    print(f"Created {folder.relative_to(ROOT)}")
+    print(f"Created {folder.relative_to(ROOT)}. Add hints in {folder.relative_to(ROOT)}/{HINTS}.")
     cmd_index(args)
 
 
@@ -353,29 +326,23 @@ def read_problems():
     items = []
     if not PROBLEMS.exists():
         return items
-    for sec in sorted(p for p in PROBLEMS.iterdir() if p.is_dir()):
-        for p in sorted(sec.iterdir()):
-            if not (p / "solution.py").exists():
-                continue
-            head = (p / "README.md").read_text() if (p / "README.md").exists() else ""
-            m = re.search(r"^# (\S+)\. (.+)$", head, re.M)
-            d = re.search(r"^(Easy|Medium|Hard), \[LeetCode\]\(([^)]+)\)", head, re.M)
-            asked = re.search(r"^Asked at (\d+) of the (\d+) companies", head, re.M)
-            items.append({
-                "path": p, "section": sec.name,
-                "id": m.group(1) if m else p.name.split("_")[0].lstrip("0"),
-                "title": m.group(2) if m else p.name,
-                "difficulty": d.group(1) if d else "",
-                "url": d.group(2) if d else "",
-                "asked": int(asked.group(1)) if asked else 0,
-            })
-    items.sort(key=lambda i: (i["section"], -i["asked"], i["path"].name))
+    for p in sorted(PROBLEMS.iterdir()):
+        if not (p / "solution.py").exists():
+            continue
+        head = (p / "README.md").read_text() if (p / "README.md").exists() else ""
+        m = re.search(r"^# (\S+)\. (.+)$", head, re.M)
+        d = re.search(r"^(Easy|Medium|Hard), \[LeetCode\]\(([^)]+)\)", head, re.M)
+        asked = re.search(r"^Asked at (\d+) of the (\d+) companies", head, re.M)
+        items.append({
+            "path": p,
+            "id": m.group(1) if m else p.name.split("_")[0].lstrip("0"),
+            "title": m.group(2) if m else p.name,
+            "difficulty": d.group(1) if d else "",
+            "url": d.group(2) if d else "",
+            "asked": int(asked.group(1)) if asked else 0,
+        })
+    items.sort(key=lambda i: (-i["asked"], i["path"].name))
     return items
-
-
-def section_order(items):
-    keys = {i["section"] for i in items}
-    return [k for k in SECTIONS if k in keys] + sorted(keys - set(SECTIONS))
 
 
 def short(text):
@@ -386,16 +353,14 @@ def short(text):
 
 def cmd_index(_args=None):
     items = read_problems()
-    lines = [f"{len(items)} LeetCode problems. The Companies column shows how many of the 54 tracked "
-             "companies ask each one (LeetCode company tags, October 2026), and each section lists the most "
-             "asked first.", ""]
-    for sec in section_order(items):
-        lines += [f"### {section_title(sec)}", "", "| # | Problem | Difficulty | Companies | |", "|---|---|---|---|---|"]
-        for i in (x for x in items if x["section"] == sec):
-            rel = i["path"].relative_to(ROOT).as_posix()
-            lines.append(f"| {i['id']} | [{i['title']}]({rel}/README.md) | {i['difficulty']} "
-                         f"| {i['asked'] or ''} | [code]({rel}/solution.py) |")
-        lines.append("")
+    lines = [f"{len(items)} LeetCode problems, most asked first. The Companies column shows how many of the 54 "
+             "tracked companies ask each one (LeetCode company tags, October 2026).", "",
+             "### LeetCode", "", "| # | Problem | Difficulty | Companies | |", "|---|---|---|---|---|"]
+    for i in items:
+        rel = i["path"].relative_to(ROOT).as_posix()
+        lines.append(f"| {i['id']} | [{i['title']}]({rel}/README.md) | {i['difficulty']} "
+                     f"| {i['asked'] or ''} | [code]({rel}/solution.py) |")
+    lines.append("")
     practicals = sorted(p for p in PRACTICAL.iterdir() if (p / "README.md").exists()) if PRACTICAL.exists() else []
     if practicals:
         lines += ["### Practical (build it)", "", "| Problem | Reported at | Years | Level seen | Time |", "|---|---|---|---|---|"]
@@ -422,13 +387,11 @@ def find(target):
     if target is None:
         return [PROBLEMS]
     if target.isdigit():
-        hits = list(PROBLEMS.glob(f"*/{int(target):04d}_*"))
+        hits = list(PROBLEMS.glob(f"{int(target):04d}_*"))
         if not hits:
             sys.exit(f"No problem numbered {target}.")
         return hits
-    if (PROBLEMS / target).is_dir():
-        return [PROBLEMS / target]
-    sys.exit(f"'{target}' is not a problem number or a section.")
+    sys.exit(f"'{target}' is not a problem number. Use ./lc.py practical for practical problems.")
 
 
 def cmd_test(args, extra):
@@ -456,17 +419,16 @@ def cmd_status(_args):
     with ThreadPoolExecutor(8) as pool:
         results = list(pool.map(lambda i: pytest_counts(i["path"]), items))
     solved = 0
-    print(f"{'#':>5}  {'Problem':<42} {'Section':<16} Result")
-    for sec in section_order(items):
-        for i, (passed, bad) in ((i, r) for i, r in zip(items, results) if i["section"] == sec):
-            if bad == 0 and passed > 0:
-                mark, solved = "pass", solved + 1
-            elif passed + bad == 0:
-                mark = "no test cases yet"
-            else:
-                mark = f"{passed}/{passed + bad} passing"
-            title = i["title"] if len(i["title"]) <= 42 else i["title"][:39] + "..."
-            print(f"{i['id']:>5}  {title:<42} {i['section']:<16} {mark}")
+    print(f"{'#':>5}  {'Problem':<42} {'Difficulty':<10} Result")
+    for i, (passed, bad) in zip(items, results):
+        if bad == 0 and passed > 0:
+            mark, solved = "pass", solved + 1
+        elif passed + bad == 0:
+            mark = "no test cases yet"
+        else:
+            mark = f"{passed}/{passed + bad} passing"
+        title = i["title"] if len(i["title"]) <= 42 else i["title"][:39] + "..."
+        print(f"{i['id']:>5}  {title:<42} {i['difficulty']:<10} {mark}")
     print(f"\n{solved}/{len(items)} solved")
 
 
@@ -524,15 +486,17 @@ def cmd_practical(args, extra):
             subprocess.run([sys.executable, "-m", "pytest", str(test), *extra], cwd=ROOT)
             sys.exit(1)
         print(f"Level {n}: pass", flush=True)
-    print(f"\nAll {len(levels)} levels pass. Read the follow-up questions at the end of {rel}/README.md.")
+    print(f"\nAll {len(levels)} levels pass.")
+    after = folder / AFTER
+    if after.exists():
+        print("\n" + after.read_text().strip())
 
 
 def leetcode_results():
     items = read_problems()
     with ThreadPoolExecutor(8) as pool:
         results = list(pool.map(lambda i: pytest_counts(i["path"]), items))
-    ordered = [(i, r) for sec in section_order(items) for i, r in zip(items, results) if i["section"] == sec]
-    return ordered
+    return list(zip(items, results))
 
 
 def solved(result):
@@ -548,12 +512,12 @@ def cmd_next(_args):
     for item, result in leetcode_results():
         if not solved(result):
             rel = item["path"].relative_to(ROOT)
-            print(f"Next: {item['id']}. {item['title']} ({section_title(item['section'])})")
+            print(f"Next: {item['id']}. {item['title']} ({item['difficulty']})")
             print(f"  read   {rel}/README.md")
             print(f"  write  {rel}/solution.py")
             print(f"  test   ./lc.py test {item['id']}")
             return
-    print("Every LeetCode problem passes. Add more with ./lc.py add <slug> -s <section>.")
+    print("Every LeetCode problem passes. Add more with ./lc.py add <slug>.")
 
 
 def cmd_home(_args):
@@ -562,10 +526,10 @@ def cmd_home(_args):
     with ThreadPoolExecutor(8) as pool:
         prog = list(pool.map(practical_progress, folders))
     print("LeetCode problems")
-    for sec in dict.fromkeys(i["section"] for i, _ in lc):
-        rows = [r for i, r in lc if i["section"] == sec]
-        done = sum(solved(r) for r in rows)
-        print(f"  {section_title(sec):<26} {done}/{len(rows)}")
+    for level in DIFFICULTIES:
+        rows = [r for i, r in lc if i["difficulty"] == level]
+        if rows:
+            print(f"  {level:<26} {sum(solved(r) for r in rows)}/{len(rows)}")
     total = sum(solved(r) for _, r in lc)
     print(f"  {'Total':<26} {total}/{len(lc)}")
     print("\nPractical problems")
@@ -598,7 +562,7 @@ def code_paths(folder):
 
 def find_problem(target):
     if target.isdigit():
-        hits = list(PROBLEMS.glob(f"*/{int(target):04d}_*"))
+        hits = list(PROBLEMS.glob(f"{int(target):04d}_*"))
         if hits:
             return hits[0]
     elif (PRACTICAL / target / "tests").is_dir():
@@ -628,7 +592,57 @@ def cmd_reset(args):
             shutil.copytree(original, target, ignore=shutil.ignore_patterns("__pycache__"))
         else:
             shutil.copy2(original, target)
-    print(f"Reset {folder.relative_to(ROOT)}.")
+    progress = load_hint_progress()
+    keys = [k for k in progress if k == folder.name or k.startswith(folder.name + ":")]
+    for k in keys:
+        del progress[k]
+    if keys:
+        HINT_PROGRESS.write_text(json.dumps(progress, indent=2, sort_keys=True) + "\n")
+    print(f"Reset {folder.relative_to(ROOT)}" + (" and its hints." if keys else "."))
+
+
+def load_hint_progress():
+    try:
+        return json.loads(HINT_PROGRESS.read_text())
+    except (FileNotFoundError, json.JSONDecodeError):
+        return {}
+
+
+def split_hints(text):
+    """Numbered items ("1. ...") from a hints file, each possibly several lines long."""
+    parts = re.split(r"^\d+\.\s+", text.strip(), flags=re.M)
+    return [" ".join(p.split()) for p in parts[1:] if p.strip()]
+
+
+def level_hints(text, level):
+    m = re.search(rf"^## Level {level}\s*$(.*?)(?=^## Level |\Z)", text, re.M | re.S)
+    return split_hints(m.group(1)) if m else []
+
+
+def cmd_hint(args):
+    folder = find_problem(args.target)
+    rel = folder.relative_to(ROOT)
+    text = (folder / HINTS).read_text() if (folder / HINTS).exists() else ""
+    if folder.parent == PRACTICAL:
+        level = args.level or practical_progress(folder)[0]
+        if level is None:
+            sys.exit(f"Every level of {folder.name} passes. Use ./lc.py hint {folder.name} <level> to see a level's hints.")
+        hints, key, label = level_hints(text, level), f"{folder.name}:{level}", f"{folder.name}, level {level}"
+    else:
+        hints, key, label = split_hints(text), folder.name, folder.name
+    if not hints:
+        sys.exit(f"No hints written for {label} yet ({rel}/{HINTS}).")
+    progress = load_hint_progress()
+    shown = min(progress.get(key, 0) + 1, len(hints))
+    progress[key] = shown
+    HINT_PROGRESS.write_text(json.dumps(progress, indent=2, sort_keys=True) + "\n")
+    print(f"Hints for {label}\n")
+    for n, hint in enumerate(hints[:shown], 1):
+        print(f"{n} of {len(hints)}. {hint}\n")
+    if shown < len(hints):
+        print("Run the same command again for the next hint.")
+    else:
+        print("That was the last hint.")
 
 
 def main():
@@ -636,9 +650,7 @@ def main():
     sub = ap.add_subparsers(dest="cmd")
     a = sub.add_parser("add", help="scaffold a problem from a LeetCode link or slug")
     a.add_argument("target")
-    a.add_argument("-s", "--section", required=True)
-    a.add_argument("--new-section", action="store_true", help="allow a section that does not exist yet")
-    t = sub.add_parser("test", help="run tests for one problem, one section, or everything")
+    t = sub.add_parser("test", help="run tests for one problem, or everything")
     t.add_argument("target", nargs="?")
     sub.add_parser("status", help="pass/fail table for every LeetCode problem")
     sub.add_parser("index", help="rebuild the README index")
@@ -646,6 +658,9 @@ def main():
     r = sub.add_parser("reset", help="put a problem back to its starting code")
     r.add_argument("target")
     r.add_argument("-y", "--yes", action="store_true", help="do not ask first")
+    h = sub.add_parser("hint", help="show the next hint for a problem, one at a time")
+    h.add_argument("target")
+    h.add_argument("level", nargs="?", type=int, help="practical problems only: which level (default: the one you are on)")
     p = sub.add_parser("practical", help="build-it problems: runs levels in order, stops at the first failing one")
     p.add_argument("name", nargs="?")
     p.add_argument("level", nargs="?", type=int)
@@ -657,7 +672,8 @@ def main():
         return
     elif extra:
         ap.error(f"unrecognized arguments: {' '.join(extra)}")
-    {None: cmd_home, "add": cmd_add, "status": cmd_status, "index": cmd_index, "next": cmd_next, "reset": cmd_reset}[args.cmd](args)
+    {None: cmd_home, "add": cmd_add, "status": cmd_status, "index": cmd_index, "next": cmd_next, "reset": cmd_reset,
+     "hint": cmd_hint}[args.cmd](args)
 
 
 if __name__ == "__main__":
