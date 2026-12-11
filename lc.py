@@ -663,9 +663,12 @@ def print_calendar():
     solves = sum(1 for s in history.load()["solves"]
                  if 0 <= (today - dt.date.fromisoformat(s["date"])).days < history.SPAN)
     current, longest = history.streaks(days, today)
-    print(f"Past {history.SPAN} days: {solves} solved, {len(recent)} active day{'s' * (len(recent) != 1)}, "
-          f"streak {current} day{'s' * (current != 1)} (longest {longest})\n")
-    print(history.calendar(days, today, color=history.use_color()))
+    color = history.use_color()
+    num = lambda n: history.paint(str(n), history.GREEN, color)
+    plural = lambda n, word: f"{num(n)} {word}{'s' * (n != 1)}"
+    print(history.paint(f"Past {history.SPAN} days", history.BOLD, color) + f"   {num(solves)} solved   "
+          f"{plural(len(recent), 'active day')}   streak {plural(current, 'day')} (longest {longest})\n")
+    print(history.calendar(days, today, color=color))
 
 
 def cmd_calendar(_args):

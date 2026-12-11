@@ -173,8 +173,11 @@ def streaks(days, today):
 
 
 SPAN = 30
-GREENS = (238, 22, 28, 34, 46)
-PLAIN = ("·", "░", "▒", "▓", "█")
+# GitHub's dark-theme shades: empty, then light to dark green.
+GREENS = ((45, 51, 59), (14, 68, 41), (0, 109, 50), (38, 166, 65), (57, 211, 83))
+GREENS_256 = (237, 22, 28, 34, 46)
+PLAIN = ("··", "░░", "▒▒", "▓▓", "██")
+GREEN, BOLD, DIM = GREENS[4], "1", "2"
 
 
 def level(n, top):
@@ -184,11 +187,28 @@ def level(n, top):
 
 
 def use_color(stream=sys.stdout):
-    return stream.isatty() and "NO_COLOR" not in os.environ and os.environ.get("TERM") != "dumb"
+    if "NO_COLOR" in os.environ or os.environ.get("TERM") == "dumb":
+        return False
+    return stream.isatty() or "FORCE_COLOR" in os.environ
+
+
+def truecolor():
+    return os.environ.get("COLORTERM") in ("truecolor", "24bit")
+
+
+def paint(text, style, color):
+    """style is an (r, g, b) foreground color, or an SGR code such as BOLD or DIM."""
+    if not color:
+        return text
+    if isinstance(style, tuple):
+        code = f"38;2;{style[0]};{style[1]};{style[2]}" if truecolor() else f"38;5;{GREENS_256[GREENS.index(style)]}"
+    else:
+        code = style
+    return f"\033[{code}m{text}\033[0m"
 
 
 def cell(lvl, color):
-    return f"\033[38;5;{GREENS[lvl]}m■\033[0m" if color else PLAIN[lvl]
+    return paint("██", GREENS[lvl], color) if color else PLAIN[lvl]
 
 
 def calendar(days, today=None, color=False):
@@ -199,23 +219,23 @@ def calendar(days, today=None, color=False):
     weeks = (today - start).days // 7 + 1
     top = max((n for d, n in days.items() if first <= d <= today), default=0)
 
-    months = [" "] * (2 * weeks + 2)
+    months = [" "] * (3 * weeks + 3)
     last = None
     for w in range(weeks):
         day = max(start + dt.timedelta(days=7 * w), first)
         if day.month != last:
             label = day.strftime("%b")
-            if w == 0 or months[2 * w - 1] == " ":
-                months[2 * w:2 * w + 3] = label
+            if w == 0 or months[3 * w - 1] == " ":
+                months[3 * w:3 * w + 3] = label
             last = day.month
-    lines = ["     " + "".join(months).rstrip()]
+    lines = ["     " + paint("".join(months).rstrip(), DIM, color)]
     for row in range(7):
         name = {1: "Mon", 3: "Wed", 5: "Fri"}.get(row, "")
         cells = []
         for w in range(weeks):
             d = start + dt.timedelta(days=7 * w + row)
-            cells.append(cell(level(days.get(d, 0), top), color) if first <= d <= today else " ")
-        lines.append(f"{name:<4} " + " ".join(cells).rstrip())
+            cells.append(cell(level(days.get(d, 0), top), color) if first <= d <= today else "  ")
+        lines.append(paint(f"{name:<4}", DIM, color) + " " + " ".join(cells).rstrip())
     legend = " ".join(cell(i, color) for i in range(5))
-    lines.append(f"     Less {legend} More")
+    lines.append("     " + paint("Less", DIM, color) + f" {legend} " + paint("More", DIM, color))
     return "\n".join(lines)

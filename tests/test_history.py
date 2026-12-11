@@ -75,9 +75,9 @@ def test_calendar_grid_covers_30_days():
     grid = history.calendar(days, DAY)
     lines = grid.splitlines()
     assert len(lines) == 9  # months, 7 weekdays, legend
-    cells = "".join(line[5:] for line in lines[1:8]).replace(" ", "")
+    cells = " ".join(line[5:] for line in lines[1:8]).split()
     assert len(cells) == 30
     wednesday, thursday, friday = (line[5:] for line in lines[4:7])
-    assert thursday.split()[-1] == "█"  # the busiest day is darkest; the 9 from 40 days ago is not shown
-    assert wednesday.split()[-1] == "░"
+    assert thursday.split()[-1] == "██"  # the busiest day is darkest; the 9 from 40 days ago is not shown
+    assert wednesday.split()[-1] == "░░"
     assert len(friday.split()) == len(thursday.split()) - 1  # tomorrow is not drawn
