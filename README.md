@@ -18,10 +18,10 @@ and no hint names the technique.
 ```bash
 cd ~/projects/leetcode-practice
 ./lc.py              # home screen: your progress and what to do next
-./lc.py next         # shows the suggested problem and its files
+./lc.py next         # your day in the study plan and the next problem in it
 ```
 
-1. Follow the [20-day plan](docs/study-plan.md), or take the problem `./lc.py next` suggests.
+1. Follow the [20-day plan](docs/study-plan.md). `./lc.py next` shows which day you are on and the next problem.
 2. Read its `README.md`, write your code in `solution.py` and run its tests. If you are stuck, run `./lc.py hint <number>`.
 3. Read the failure, fix it and run again. Write what you learned under Notes in its README.
 
@@ -47,7 +47,7 @@ Requires Python 3.10+ and pytest. No other dependencies.
 | Command | What it does |
 |---|---|
 | `./lc.py` | home screen, with progress for both kinds of problems and a suggestion |
-| `./lc.py next` | the first unsolved LeetCode problem in index order |
+| `./lc.py next` | the next unfinished problem in the study plan, with the rest of that day |
 | `./lc.py test 78` | run one LeetCode problem by number (`-x` and other pytest flags work) |
 | `./lc.py test` | run every test |
 | `./lc.py status` | pass/fail table for every LeetCode problem |

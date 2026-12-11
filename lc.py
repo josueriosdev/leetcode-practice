@@ -7,7 +7,7 @@
   ./lc.py index                                     rebuild the index in README.md
   ./lc.py practical [name] [level]                  build-it problems, one level at a time
   ./lc.py                                           home screen: progress and what to do next
-  ./lc.py next                                      the next unsolved LeetCode problem
+  ./lc.py next                                      the next unfinished problem in the study plan
   ./lc.py reset <number | practical name>           put a problem back to its starting code
   ./lc.py hint <number | practical name>            show the next hint, one at a time
   ./lc.py calendar                                  activity grid for the past 30 days, like GitHub's
@@ -33,6 +33,7 @@ ROOT = Path(__file__).resolve().parent
 PROBLEMS = ROOT / "problems"
 PRACTICAL = ROOT / "practical"
 README = ROOT / "README.md"
+PLAN = ROOT / "docs" / "study-plan.md"
 START, END = "<!-- INDEX:START -->", "<!-- INDEX:END -->"
 START_DIR = ".start"
 HINT_PROGRESS = ROOT / ".hint-progress.json"
@@ -517,16 +518,73 @@ def practical_folders():
     return sorted(p for p in PRACTICAL.iterdir() if (p / "tests").is_dir()) if PRACTICAL.exists() else []
 
 
+def read_plan():
+    """Days of docs/study-plan.md in order: (day label, [(folder, levels needed or None)], extra text)."""
+    days = []
+    link = r"\]\(\.\./((?:problems|practical)/[^/)]+)/README\.md\)"
+    text = PLAN.read_text() if PLAN.exists() else ""
+    for line in text.splitlines():
+        row = re.match(r"^\| (\d+) \|(.*)\|(.*)\|$", line)
+        if row:
+            items = [(ROOT / m, None) for m in re.findall(link, row.group(2))]
+            also = row.group(3).strip()
+            for m in re.findall(link, also):
+                upto = re.search(r"levels 1 to (\d+)", also)
+                items.append((ROOT / m, int(upto.group(1)) if upto else None))
+            extra = re.sub(r"\[`?([^`\]]+)`?\]\([^)]*\),?", "", also).strip(" ,")
+            days.append((f"Day {row.group(1)}", items, extra))
+    after = text.split("## After the 20 days", 1)
+    if len(after) == 2:
+        days.append(("After the 20 days", [(ROOT / m, None) for m in re.findall(link, after[1])], ""))
+    return days
+
+
+def plan_done(folder, upto=None):
+    if folder.parent == PRACTICAL:
+        level, _, _, total = practical_progress(folder)
+        return total > 0 and (level is None or (upto is not None and level > upto))
+    return solved(pytest_counts(folder))
+
+
+def plan_label(folder):
+    if folder.parent == PRACTICAL:
+        return folder.name
+    item = next((i for i in read_problems() if i["path"] == folder), None)
+    return f"{item['id']}. {item['title']} ({item['difficulty']})" if item else folder.name
+
+
+def next_in_plan(done=plan_done):
+    """The first unfinished problem in study-plan order, with its day and how that day's problems stand."""
+    for day, items, extra in read_plan():
+        items = [(f, upto) for f, upto in items if f.exists()]
+        for i, (folder, upto) in enumerate(items):
+            if not done(folder, upto):
+                status = [(f, True) for f, _ in items[:i]] + [(folder, False)]
+                status += [(f, done(f, u)) for f, u in items[i + 1:]]
+                return day, folder, status, extra
+    return None
+
+
 def cmd_next(_args):
-    for item, result in leetcode_results():
-        if not solved(result):
-            rel = item["path"].relative_to(ROOT)
-            print(f"Next: {item['id']}. {item['title']} ({item['difficulty']})")
-            print(f"  read   {rel}/README.md")
-            print(f"  write  {rel}/solution.py")
-            print(f"  test   ./lc.py test {item['id']}")
-            return
-    print("Every LeetCode problem passes. Add more with ./lc.py add <slug>.")
+    found = next_in_plan()
+    if not found:
+        print("You have finished everything in docs/study-plan.md. Add more with ./lc.py add <slug>.")
+        return
+    day, target, today, extra = found
+    rel = target.relative_to(ROOT)
+    print(f"{day} of docs/study-plan.md")
+    for folder, done in today:
+        print(f"  {'done' if done else '    '}  {plan_label(folder)}")
+    if extra:
+        print(f"  also  {extra}")
+    print(f"\nNext: {plan_label(target)}")
+    print(f"  read   {rel}/README.md")
+    if target.parent == PRACTICAL:
+        print(f"  run    ./lc.py practical {target.name}")
+    else:
+        num = target.name.split("_")[0].lstrip("0")
+        print(f"  write  {rel}/solution.py")
+        print(f"  test   ./lc.py test {num}")
 
 
 def cmd_home(_args):
@@ -555,9 +613,16 @@ def cmd_home(_args):
                 started = folder.name
         print(f"  {folder.name:<26} {mark}")
     print("\nWhat next")
-    nxt = next((i for i, r in lc if not solved(r)), None)
-    if nxt:
-        print(f"  LeetCode:  {nxt['id']}. {nxt['title']}  (./lc.py test {nxt['id']})")
+    passing = {i["path"]: solved(r) for i, r in lc}
+    finished = {f: lvl is None and total > 0 for f, (lvl, _, _, total) in zip(folders, prog)}
+    reached = {f: lvl for f, (lvl, _, _, _) in zip(folders, prog)}
+    found = next_in_plan(lambda f, upto: passing.get(f, False) if f.parent == PROBLEMS
+                         else finished.get(f) or (upto is not None and (reached.get(f) or 0) > upto))
+    if found:
+        day, target, _, _ = found
+        cmd = f"./lc.py practical {target.name}" if target.parent == PRACTICAL else \
+            f"./lc.py test {target.name.split('_')[0].lstrip('0')}"
+        print(f"  Study plan: {day}, {plan_label(target)}  ({cmd})")
     if started:
         print(f"  Practical: keep going on {started}  (./lc.py practical {started})")
     print("  Plan and habits: docs/study-plan.md, docs/practical-rounds.md")
@@ -725,7 +790,7 @@ def main():
     t.add_argument("target", nargs="?")
     sub.add_parser("status", help="pass/fail table for every LeetCode problem")
     sub.add_parser("index", help="rebuild the README index")
-    sub.add_parser("next", help="the next unsolved LeetCode problem")
+    sub.add_parser("next", help="the next unfinished problem in the study plan")
     r = sub.add_parser("reset", help="put a problem back to its starting code")
     r.add_argument("target")
     r.add_argument("-y", "--yes", action="store_true", help="do not ask first")
