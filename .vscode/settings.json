@@ -19,6 +19,7 @@
     "problems",
     "practical"
   ],
+  "problems.visibility": false,
   "markdown.preview.breaks": false,
   "workbench.iconTheme": "material-icon-theme"
 }
