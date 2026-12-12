@@ -15,11 +15,15 @@ it, run `herdr pane list` and take the pane in your tab (same `tab_id` as
 `$HERDR_PANE_ID`) whose `cwd` is this repo and that has no agent. Read what I
 ran with `herdr pane read <pane_id>` instead of asking me to paste it.
 
+If no pane has this repo as its `cwd`, use the plain shell pane (no agent)
+in your tab and `cd ~/projects/leetcode-practice &&` before the command.
+
 When you run tests or other commands for my problem, run them in that pane
 with `herdr pane run <pane_id> "<command>"` so I see the output there, and
-only when it is sitting at an empty prompt. Then read the output and give me
-a short summary of the errors: what failed, on which line, and the error
-type. Do not tell me the fix. Do not type anything else into the pane.
+only when it is sitting at an empty prompt. Leave the output there. Then read
+it and give me a short summary of the errors: what failed, on which line, and
+the error type. Do not tell me the fix. Do not type anything else into the
+pane.
 
 ## When I finish a question
 
@@ -52,6 +56,11 @@ Use this layout, and leave out any section I gave nothing for:
 
 **What I used:** ...
 
+**Key code:**
+```python
+# a few lines from my solution that show the main idea
+```
+
 **Time and space:** ...
 
 ### Extra: how I got there (optional)
@@ -70,3 +79,15 @@ bugs and errors I hit and what changed. One short bullet each. Leave out
 the whole Extra section if nothing came up.
 
 Keep each part to a few short sentences or bullets.
+
+Write **My approach** as a paragraph or as numbered steps, whichever reads
+more easily for that problem (steps suit approaches with several separate
+checks or branches; a paragraph suits short ones).
+
+Add short code snippets wherever they make a note clearer: small inline
+snippets in **My approach** (like `seen.remove(s[left])` next to the step it
+does), **Key code** with
+the few lines from my final solution that carry the idea, and small
+before/after snippets in the Extra section for bugs and Python questions.
+Copy my code as it is (only dropping my comments); never write a better or
+different solution into the notes.
