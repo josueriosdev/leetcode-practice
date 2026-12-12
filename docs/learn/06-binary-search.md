@@ -12,6 +12,66 @@ Keep a range `[lo, hi)` that is guaranteed to contain the answer. Look at the mi
 
 The loop is correct because of one promise, called the invariant. Before and after every step, the answer is inside `[lo, hi)`. Every move must keep that promise. If `a[mid] < x`, then `mid` and everything left of it are too small, so `lo = mid + 1` is safe. Otherwise `a[mid]` might be the answer, so `hi = mid` keeps it in range. The loop ends when `lo == hi`, and that position is the answer.
 
+### Two ways to write the loop
+
+There are two common shapes. Pick one by asking what you are looking for, then keep every line of that shape together. Most bugs come from taking half of one and half of the other.
+
+| | Exact value | Boundary (first true) |
+|---|---|---|
+| Use it when | you look for one value and can return the moment you see it | there is no exact match to stop on, and you narrow down to one position |
+| Start | `lo, hi = 0, len(a) - 1` | `lo, hi = 0, len(a)` (or `len(a) - 1` if the answer is surely inside) |
+| Loop | `while lo <= hi` | `while lo < hi` |
+| Why that test | when `lo == hi`, one item is still unchecked | when `lo == hi`, that position is the answer |
+| Found it | `return mid` | there is no early return |
+| Go right | `lo = mid + 1` | `lo = mid + 1` |
+| Go left | `hi = mid - 1`, because `mid` was already checked | `hi = mid`, because `mid` might be the answer |
+| After the loop | the value is not there, return `-1` | return `lo` |
+
+Quick way to pick:
+
+- "Return the index of `x`, or -1": exact value.
+- "Is `x` in this sorted list or grid?": exact value.
+- "First or last position of `x`": boundary.
+- "Where would `x` be inserted?": boundary.
+- "First item that is bad / big enough / true": boundary.
+- "Smallest speed, time or size that works": boundary, over the answer range.
+- "Smallest value or turning point in a shifted list": boundary.
+
+```python
+# exact value
+lo, hi = 0, len(a) - 1
+while lo <= hi:
+    mid = (lo + hi) // 2
+    if a[mid] == x:
+        return mid
+    elif a[mid] < x:
+        lo = mid + 1
+    else:
+        hi = mid - 1
+return -1
+
+# boundary: first index where test(mid) is true
+lo, hi = 0, len(a)
+while lo < hi:
+    mid = (lo + hi) // 2
+    if test(mid):
+        hi = mid
+    else:
+        lo = mid + 1
+return lo
+```
+
+How to compute `mid` depends on which side keeps it:
+
+| The moves are | Use | Why |
+|---|---|---|
+| `lo = mid + 1` and `hi = mid` (or `hi = mid - 1`) | `mid = (lo + hi) // 2`, rounds down | both moves shrink the range |
+| `lo = mid` and `hi = mid - 1` | `mid = (lo + hi + 1) // 2`, rounds up | with two items left, rounding down gives `mid == lo`, so `lo = mid` never moves and the loop never ends |
+
+`lo + (hi - lo) // 2` gives the same value as `(lo + hi) // 2`. It avoids integer overflow in Java and C++. Python integers do not overflow, so either is fine there.
+
+Before running, trace the loop on a one-item and a two-item range. If the range does not get smaller at every step, the loop never ends.
+
 ### First and last position
 
 The safest way to write binary search is to never ask "is this the target?" Instead, ask a yes or no question that is false for a while and then true for the rest, and find the first true.
@@ -60,6 +120,19 @@ Now `lo == hi == 12`, so 12 minutes is the answer. When `ok(mid)` is true, `mid`
 ## Code
 
 ```python
+def find_exact(a, x):                  # index of x in sorted a, or -1
+    lo, hi = 0, len(a) - 1
+    while lo <= hi:
+        mid = (lo + hi) // 2
+        if a[mid] == x:
+            return mid
+        elif a[mid] < x:
+            lo = mid + 1
+        else:
+            hi = mid - 1
+    return -1
+
+
 def lower_bound(a, x):                 # first index with a[i] >= x, or len(a)
     lo, hi = 0, len(a)
     while lo < hi:
@@ -111,7 +184,7 @@ Each step halves the range, so a range of size n takes about log2(n) steps, whic
 
 ## Mistakes to watch for
 
-- Mixing range conventions. If `hi` is exclusive (`len(a)`), loop on `lo < hi` and set `hi = mid`. If `hi` is inclusive (`len(a) - 1`) and you look for an exact match, loop on `lo <= hi` and set `hi = mid - 1`. Mixing them causes infinite loops or skipped items.
+- Mixing range conventions. If `hi` is exclusive (`len(a)`), loop on `lo < hi` and set `hi = mid`. If `hi` is inclusive (`len(a) - 1`) and you look for an exact match, loop on `lo <= hi` and set `hi = mid - 1`. Mixing them causes infinite loops or skipped items. See [Two ways to write the loop](#two-ways-to-write-the-loop).
 - Writing `lo = mid` instead of `lo = mid + 1`. With `mid = (lo + hi) // 2`, a range of two items keeps `mid == lo` forever and the loop never ends.
 - Choosing answer bounds that do not contain the answer. Check that `ok(hi)` is surely true, or the search returns `hi` when nothing works.
 - Using a check that is not monotonic. If `ok` can go true, false, true, binary search silently returns a wrong value.
