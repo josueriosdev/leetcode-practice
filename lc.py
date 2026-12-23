@@ -381,7 +381,7 @@ def cmd_index(_args=None):
             rel = p.relative_to(ROOT).as_posix()
             lines.append(f"| [{title.group(1) if title else p.name}]({rel}/README.md) "
                          f"| {short(where.group(1)) if where else ''} | {short(years.group(1)) if years else ''} "
-                         f"| {short(level.group(1)) if level else ''} | {re.split(r"[.,]", time.group(1))[0] if time else ''} |")
+                         f"| {short(level.group(1)) if level else ''} | {re.split(r'[.,]', time.group(1))[0] if time else ''} |")
         lines.append("")
     text = README.read_text()
     if START not in text or END not in text:
