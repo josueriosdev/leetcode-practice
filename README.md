@@ -16,7 +16,7 @@ and no hint names the technique.
 ## Start here
 
 ```bash
-cd ~/projects/leetcode-practice
+cd leetcode-practice
 ./lc.py              # home screen: your progress and what to do next
 ./lc.py next         # your day in the study plan and the next problem in it
 ```
