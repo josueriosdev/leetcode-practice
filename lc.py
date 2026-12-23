@@ -602,7 +602,7 @@ def cmd_home(_args):
     print(f"  {'Total':<26} {total}/{len(lc)}")
     print("\nPractical problems")
     started = None
-    for folder, (level, passed, bad, levels) in zip(folders, prog):
+    for folder, (level, _, _, levels) in zip(folders, prog):
         if levels == 0:
             mark = "no tests yet"
         elif level is None:
